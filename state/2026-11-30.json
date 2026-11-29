@@ -1,0 +1,606 @@
+{
+  "date": "2026-11-30",
+  "status": "story_ready",
+  "items": {},
+  "story": {
+    "title": "सुनसान सड़क का साया | जासूस विक्रम Ep 16",
+    "description": "1923 के देहरादून में जंगल की सुनसान सड़क पर हर शनिवार एक जवान संगीत शिक्षिका का पीछा करता है एक रहस्यमयी साया। जब वह रुकती है तो वह रुक जाता है, और पास जाने पर ग़ायब हो जाता है। क्या यह कोई शैतानी साया है या किसी ख़तरनाक साज़िश का हिस्सा? जासूस विक्रम और डॉक्टर सावित्री के साथ सुलझाइए यह सनसनीखेज़ रहस्य। #JasoosVikram #HindiKahaniya #SuspenseThriller #MysteryStories #IndianDetective\n\nआर्थर कॉनन डॉयल की कहानी \"The Adventure of the Solitary Cyclist\" से प्रेरित (public domain). सभी पात्र काल्पनिक हैं।",
+    "tags": [
+      "जासूस विक्रम",
+      "Jasoos Vikram",
+      "Hindi Stories",
+      "Hindi Suspense Story",
+      "Detective Vikram Ep 16",
+      "Dehradun Mystery",
+      "Solitary Cyclist Hindi",
+      "Suspense Thriller Hindi",
+      "Black Lotus Mystery"
+    ],
+    "logline": "In 1923 Dehradun, a solitary young music teacher is stalked along an empty forest road by a mysterious bearded cyclist, drawing Detective Vikram into a deadly conspiracy over an African inheritance.",
+    "thumbnail_text": "सुनसान सड़क का साया",
+    "thumbnail_shot": 2,
+    "thumbnail_prompt": "A young woman on a 1920s bicycle on a misty forest road looking back in fear at a distant bearded cyclist silhouette, deep red accent.",
+    "characters": [
+      {
+        "id": "vikram",
+        "name": "जासूस विक्रम",
+        "look": "Lean Indian man in his mid-30s, sharp intelligent eyes, neatly trimmed black moustache, short side-parted hair, dark navy bandhgala coat over a white kurta, grey wool shawl over one shoulder, black cane with a brass handle, carrying an oil lantern."
+      },
+      {
+        "id": "savitri",
+        "name": "डॉक्टर सावित्री",
+        "look": "Indian woman in her late 20s, intelligent kind face, hair in a low bun, small round spectacles, simple cotton sari with a dark border, brown leather doctor's bag, holding a small brass Kodak box camera."
+      },
+      {
+        "id": "vasudha",
+        "name": "वसुधा",
+        "look": "Graceful Indian woman in her early 20s, gentle but anxious face, long black braid, wearing a light peach handloom cotton saree, riding a black vintage bicycle."
+      },
+      {
+        "id": "kashinath",
+        "name": "किशननाथ",
+        "look": "Slender, soft-spoken Indian gentleman in his late 30s, sorrowful gentle eyes, clean-shaven refined face, wearing an elegant light brown sherwani; when disguised, he wears an oversized dark tweed coat, cap, and a bushy false black beard."
+      },
+      {
+        "id": "bhanu_pratap",
+        "name": "भानु प्रताप",
+        "look": "Burly, heavy-set Indian man in his early 40s, brutish aggressive expression, thick unkempt moustache, wearing a ruffled colonial hunting jacket and riding boots."
+      },
+      {
+        "id": "raghunandan",
+        "name": "रघुनंदन",
+        "look": "Sly, nervous Indian man in his 50s, receding grey hair, wearing saffron priest robes with sacred ash on his forehead, clutching counterfeit ritual scrolls."
+      },
+      {
+        "id": "inspector_bhairav",
+        "name": "इंस्पेक्टर भैरव पांडे",
+        "look": "Heavy-set Indian police inspector in his late 40s, thick curled moustache, 1920s khaki police uniform with a red-and-khaki pagri turban, leather belt, short wooden baton."
+      },
+      {
+        "id": "black_lotus",
+        "name": "काला कमल",
+        "look": "A shadowy figure wrapped in a long dark overcoat and wide-brimmed felt hat, face obscured in heavy shadows, wearing dark leather gloves."
+      }
+    ],
+    "scenes": [
+      {
+        "narration": "देहरादून की वह सुनसान और धुंध भरी सड़क जंगल के बीच से होकर गुज़रती थी। हर शनिवार वसुधा उस सड़क पर साइकिल चलाकर स्टेशन जाती थी। हर शनिवार उसके पीछे एक और साइकिल चलती थी।",
+        "shots": [
+          {
+            "prompt": "Wide shot of a misty, unpaved forest road flanked by tall Sal trees in 1923 Dehradun, morning fog clinging to the damp ground, Vasudha pedaling an antique bicycle in the foreground.",
+            "characters": [
+              "vasudha"
+            ]
+          },
+          {
+            "prompt": "Low-angle tracking shot from behind Vasudha pedaling away, with the distant, eerie silhouette of another cyclist emerging through the thick morning mist far behind her.",
+            "characters": [
+              "vasudha"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "उस साइकिल पर काली दाढ़ी वाला एक चुप आदमी होता था, जो हमेशा उतनी ही दूरी बनाए रखता था। वसुधा रुकती, तो वह भी रुक जाता था, और जब वह मुड़कर उसकी तरफ़ जाती, तो वह ग़ायब हो जाता था। उस सुनसान सड़क पर हर शनिवार वही साया उसका पीछा करता था।",
+        "shots": [
+          {
+            "prompt": "Medium shot of Kashinath disguised in a heavy black beard, dark cap, and oversized coat riding a black bicycle, his intense eyes fixed forward through the mist.",
+            "characters": [
+              "kashinath"
+            ]
+          },
+          {
+            "prompt": "Eye-level shot of Vasudha halting her bicycle on the gravel road and looking back nervously over her shoulder, clutching her handlebars tightly.",
+            "characters": [
+              "vasudha"
+            ]
+          },
+          {
+            "prompt": "Long shot from Vasudha's perspective showing the bearded cyclist standing frozen with one foot on the pedal at a constant distance under overarching tree boughs.",
+            "characters": [
+              "kashinath"
+            ]
+          },
+          {
+            "prompt": "Wide shot of Vasudha turning her bicycle around to confront him, only to find the empty forest road shrouded in swirling fog and drifting autumn leaves.",
+            "characters": [
+              "vasudha"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "वसुधा एक जवान संगीत शिक्षिका थी, जो साल बागान नाम की एक जागीर में एक बच्ची को पियानो सिखाती थी। जब वह जासूस विक्रम और डॉक्टर सावित्री के पास आई, तो वह डरी हुई कम और परेशान ज़्यादा थी।",
+        "shots": [
+          {
+            "prompt": "Interior medium shot of Vasudha sitting upright in a wooden chair inside Vikram's warm, book-filled room, her hands folded in her lap, speaking with urgent anxiety.",
+            "characters": [
+              "vasudha"
+            ]
+          },
+          {
+            "prompt": "Medium close-up of Vikram listening intently, leaning forward over his wooden desk with his brass-handled cane resting against his knee, lantern light reflecting in his sharp eyes.",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Over-the-shoulder shot from behind Savitri as she takes down notes in her leather-bound diary, observing Vasudha's distressed expression with quiet empathy.",
+            "characters": [
+              "savitri",
+              "vasudha"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "उसने बताया कि कुछ महीने पहले अख़बार में उसके नाम एक इश्तहार छपा था, क्योंकि उसके एक चाचा अफ़्रीका में गुज़र गए थे। फिर अफ़्रीका से लौटे दो अजनबी, किशननाथ और भानु प्रताप, उससे मिले। दोनों ने ख़ुद को उसके चाचा का दोस्त बताया।",
+        "shots": [
+          {
+            "prompt": "Close-up shot of an aged 1920s newspaper clipping held in Vasudha's slender fingers, showing faint printed columns of legal notices in period print.",
+            "characters": [
+              "vasudha"
+            ]
+          },
+          {
+            "prompt": "Flashback medium shot of gentle Kashinath in a neat brown sherwani standing beside the burly, stern Bhanu Pratap on the veranda of a colonial bungalow, introducing themselves.",
+            "characters": [
+              "kashinath",
+              "bhanu_pratap"
+            ]
+          },
+          {
+            "prompt": "Flashback wide shot of Vasudha bowing politely to both men outside her modest house, looking surprised and curious.",
+            "characters": [
+              "vasudha",
+              "kashinath",
+              "bhanu_pratap"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "किशननाथ ने उसे अपनी बेटी को पढ़ाने की नौकरी दी, जिसकी तनख़्वाह बहुत अच्छी थी। किशननाथ एक भले और चुप रहने वाले आदमी थे। लेकिन भानु प्रताप मोटा और गुस्सैल था, और वह बार-बार वसुधा से शादी की बात करता था।",
+        "shots": [
+          {
+            "prompt": "Flashback interior shot of Vasudha seated at an upright wooden piano inside a grand estate living room, showing a young girl basic chords while Kashinath observes gently from the doorway.",
+            "characters": [
+              "vasudha",
+              "kashinath"
+            ]
+          },
+          {
+            "prompt": "Flashback close-up of Kashinath standing quietly by the window with a soft, melancholy expression on his face.",
+            "characters": [
+              "kashinath"
+            ]
+          },
+          {
+            "prompt": "Flashback dramatic medium shot of burly Bhanu Pratap cornering Vasudha in the estate hallway, his aggressive stance frightening her as she backs away against a wood-paneled wall.",
+            "characters": [
+              "bhanu_pratap",
+              "vasudha"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "विक्रम ने कहा, \"चाचा की मौत, दो अजनबी, अच्छी तनख़्वाह और शादी की ज़िद, ये सब बातें एक साथ क्यों हो रही हैं?\" फिर वह बोले, \"सावित्री, इस शनिवार तुम उस सड़क पर जाओगी।\"",
+        "shots": [
+          {
+            "prompt": "Medium close-up of Vikram tapping his fingers thoughtfully on the dark wooden table, his gaze sharp and calculating beneath his side-parted hair.",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Two-shot of Vikram turning to Savitri to give precise instructions, while Savitri looks up with determination, nodding and closing her notebook.",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "शनिवार की सुबह सावित्री जंगल वाली सड़क के किनारे झाड़ियों में छिपकर बैठ गईं, जहाँ ठंड, धुंध और सन्नाटा था। थोड़ी देर में वसुधा की साइकिल आई। कुछ ही पलों बाद उसके पीछे वह दाढ़ी वाला आदमी भी आ गया।",
+        "shots": [
+          {
+            "prompt": "Low-angle shot from inside dense forest ferns and wild bushes showing Savitri crouching quietly, her round spectacles reflecting the dim grey morning light.",
+            "characters": [
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Eye-level tracking shot of Vasudha riding past rapidly on her bicycle along the misty gravel forest road, unaware of Savitri in the bushes.",
+            "characters": [
+              "vasudha"
+            ]
+          },
+          {
+            "prompt": "Medium shot of the bearded cyclist pedaling silently through the chilly fog a short distance behind Vasudha, watchful and vigilant.",
+            "characters": [
+              "kashinath"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "वसुधा अचानक मुड़ी, तो वह आदमी तुरंत अपनी साइकिल घुमाकर भागा। सावित्री झाड़ियों से बाहर निकलीं और उन्होंने देखा कि वह साल बागान जागीर के फाटक के अंदर मुड़कर ग़ायब हो गया।",
+        "shots": [
+          {
+            "prompt": "Dynamic shot of the bearded cyclist sharply swerving his bicycle around on the damp forest road as Vasudha turns her head in the distance.",
+            "characters": [
+              "kashinath"
+            ]
+          },
+          {
+            "prompt": "Wide shot of Savitri stepping out from the roadside bushes, watching the distant cyclist vanish through the ornate rusted iron gates of the Sal Bagan estate.",
+            "characters": [
+              "savitri"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "सावित्री ने यह बात विक्रम को बताई, तो वह बोले, \"तुमने यह तो देखा कि वह कहाँ गया, लेकिन यह नहीं देखा कि वह कौन है।\" सावित्री झेंप गईं। उसी हफ़्ते देहरादून की एक गली में उन्होंने देखा कि इंस्पेक्टर भैरव लंबे काले कोट वाले एक आदमी से छिपकर बात कर रहे थे।",
+        "shots": [
+          {
+            "prompt": "Interior two-shot of Vikram smiling faintly with dry humour as Savitri reports her findings in their temporary Dehradun quarters, looking slightly sheepish.",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Flashback wide shot of a shadowy narrow alley in Dehradun town under dim streetlamps, wet cobblestones glistening.",
+            "characters": []
+          },
+          {
+            "prompt": "Flashback over-the-shoulder shot of Savitri peeking from around a brick corner, watching two figures conversing in the deep shadows.",
+            "characters": [
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Flashback medium shot of Inspector Bhairav in full khaki uniform leaning in to confer quietly with the mysterious figure in a long black overcoat and wide-brimmed hat.",
+            "characters": [
+              "inspector_bhairav",
+              "black_lotus"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "सावित्री ने अपने नए कोडक कैमरे से चुपचाप उनकी एक तस्वीर ले ली। बाद में विक्रम ने वह तस्वीर देखी, लेकिन वह कुछ नहीं बोले। उन्होंने बस उसे अपनी डायरी में रख लिया।",
+        "shots": [
+          {
+            "prompt": "Close-up shot of Savitri's hands secretly raising a compact brass-and-leather Kodak box camera from behind a wooden cart, pressing the shutter button.",
+            "characters": [
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Close-up of Vikram studying the freshly developed monochrome photograph showing Inspector Bhairav and the cloaked figure, then slipping it into his personal leather journal with a grim expression.",
+            "characters": [
+              "vikram"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "यहाँ एक पल रुककर सोचिए। एक साया था, जो कभी पास नहीं आता था, और एक मोटा आदमी था, जो शादी की ज़िद करता था। इन सबके पीछे अफ़्रीका से आई एक विरासत थी। आपको क्या लगता है कि वह साया वसुधा का दुश्मन था या कुछ और?",
+        "shots": [
+          {
+            "prompt": "Dramatic split composition showing the menacing, shadowy silhouette of the bearded cyclist on one side and the sneering face of burly Bhanu Pratap on the other.",
+            "characters": [
+              "kashinath",
+              "bhanu_pratap"
+            ]
+          },
+          {
+            "prompt": "Close-up shot of an African colonial probate document and gold sovereign coins laid out on a dark teak table, representing the hidden fortune.",
+            "characters": []
+          },
+          {
+            "prompt": "Front-facing medium shot of Vikram holding his brass-tipped cane, looking directly toward the viewer with an inviting, analytical gaze in candlelit darkness.",
+            "characters": [
+              "vikram"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "अगले शनिवार विक्रम ख़ुद वहाँ गए, लेकिन वे देर से पहुँचे। सड़क पर वसुधा की ख़ाली साइकिल पड़ी थी और पास में ताँगे के पहियों के निशान थे। तभी पीछे से वह दाढ़ी वाला साइकिल सवार तूफ़ान की तरह आया।",
+        "shots": [
+          {
+            "prompt": "Wide shot of Vikram in his dark navy bandhgala and wool shawl standing on the empty forest road, looking down at Vasudha's overturned bicycle lying in the mud.",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Close-up of Vikram bending down with his cane, examining deep fresh wooden tonga wheel ruts imprinted violently into the wet forest earth.",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Action shot of the bearded cyclist pedaling furiously down the forest road toward Vikram, his face full of panic and frantic desperation.",
+            "characters": [
+              "kashinath",
+              "vikram"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "उसने उन्हें देखा और चीखकर कहा, \"भानु उसे उठाकर ले गया है!\" उसकी आवाज़ में गुस्सा भी था और डर भी था। विक्रम बोले, \"तुम उसके दुश्मन नहीं, बल्कि उसके रखवाले हो।\" फिर वे सब जंगल की ओर भागे।",
+        "shots": [
+          {
+            "prompt": "Medium close-up of the disguised cyclist breathlessly yelling at Vikram, gesturing frantically toward the dense wilderness with wild, fearful eyes.",
+            "characters": [
+              "kashinath"
+            ]
+          },
+          {
+            "prompt": "Two-shot of Vikram calmly holding out a hand to steady the trembling cyclist, speaking with authoritative clarity.",
+            "characters": [
+              "vikram",
+              "kashinath"
+            ]
+          },
+          {
+            "prompt": "Low-angle wide shot of Vikram, Savitri, and the bearded cyclist sprinting together off the road into the overgrown Sal forest, pushing through thorny branches.",
+            "characters": [
+              "vikram",
+              "savitri",
+              "kashinath"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "जंगल की एक खुली जगह पर भानु प्रताप वसुधा का हाथ पकड़े खड़ा था। सामने रघुनंदन नाम का एक नक़ली पंडित जल्दी-जल्दी मंत्र पढ़ रहा था। वसुधा के मुँह पर कपड़ा बँधा था और उसकी ज़बरदस्ती शादी करवाई जा रही थी।",
+        "shots": [
+          {
+            "prompt": "Wide shot of a small forest clearing beneath towering trees where a sacred fire pit smolders weakly on the ground, creating pale blue smoke.",
+            "characters": [
+              "bhanu_pratap",
+              "vasudha",
+              "raghunandan"
+            ]
+          },
+          {
+            "prompt": "Medium shot of Bhanu Pratap gripping the struggling Vasudha's wrist violently, while a cloth gag covers her mouth and tears stream down her terrified face.",
+            "characters": [
+              "bhanu_pratap",
+              "vasudha"
+            ]
+          },
+          {
+            "prompt": "Close-up of the fake priest Raghunandan chanting frantically with trembling lips, clutching a red wedding garland in his trembling hands.",
+            "characters": [
+              "raghunandan"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "दाढ़ी वाले आदमी ने पिस्तौल निकाली और गोली चला दी, जिससे भानु प्रताप कंधा पकड़कर गिर पड़ा। पंडित भागने लगा, लेकिन विक्रम ने उसे अपनी छड़ी से गिरा दिया।",
+        "shots": [
+          {
+            "prompt": "Dynamic medium action shot of the bearded cyclist raising a vintage revolver, gunsmoke bursting from the barrel as Bhanu Pratap clutches his bleeding shoulder and collapses onto the leaf-strewn ground.",
+            "characters": [
+              "kashinath",
+              "bhanu_pratap"
+            ]
+          },
+          {
+            "prompt": "Action shot of Vikram stepping forward and sweeping his heavy brass-handled cane neatly between the fleeing fake priest's feet, sending Raghunandan tumbling onto the dirt.",
+            "characters": [
+              "vikram",
+              "raghunandan"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "फिर उस आदमी ने अपनी नक़ली दाढ़ी उतार दी। वह वसुधा के मालिक किशननाथ थे। उन्होंने कहा, \"मैं उससे प्यार करता हूँ, विक्रम बाबू। मैं हर शनिवार इसलिए उसके पीछे चलता था, ताकि भानु उसे अकेले में न पकड़ ले।\"",
+        "shots": [
+          {
+            "prompt": "Medium close-up of the cyclist peeling off the bushy false black beard and cap, revealing the refined, sorrowful face of Kashinath, his eyes moist with tears.",
+            "characters": [
+              "kashinath"
+            ]
+          },
+          {
+            "prompt": "Medium shot of Savitri gently untying the gag from Vasudha's face while Vasudha stares in complete shock and disbelief at Kashinath.",
+            "characters": [
+              "savitri",
+              "vasudha",
+              "kashinath"
+            ]
+          },
+          {
+            "prompt": "Over-the-shoulder shot from behind Vikram looking at Kashinath standing broken and confessing his secret love, his hands shaking as he drops the false beard.",
+            "characters": [
+              "vikram",
+              "kashinath"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "किशननाथ ने सारी बात बताई। अफ़्रीका में वसुधा के चाचा बहुत अमीर होकर मरे थे और अपनी सारी दौलत वसुधा के नाम छोड़ गए थे। किशननाथ और भानु यह बात जानते थे। दोनों ने तय किया था कि उनमें से एक उससे शादी करेगा और वे दौलत आपस में बाँट लेंगे।",
+        "shots": [
+          {
+            "prompt": "Flashback wide shot of a mining office in colonial South Africa where Kashinath and Bhanu Pratap inspect official inheritance ledgers piled on a mahogany desk.",
+            "characters": [
+              "kashinath",
+              "bhanu_pratap"
+            ]
+          },
+          {
+            "prompt": "Flashback medium shot of Bhanu Pratap slamming his fist onto a map on the desk, striking a sinister pact with a hesitant Kashinath under a flickering oil lamp.",
+            "characters": [
+              "bhanu_pratap",
+              "kashinath"
+            ]
+          },
+          {
+            "prompt": "Medium close-up of Vasudha in the forest clearing looking overwhelmed with mixed shock, grief, and revelation as the full truth unfolds.",
+            "characters": [
+              "vasudha"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "किशननाथ बोले, \"लेकिन मैं उससे सचमुच प्यार करने लगा, और भानु ने ज़बरदस्ती का रास्ता चुन लिया। मैं उसके सामने नहीं आ सकता था, इसलिए दाढ़ी लगाकर उसके पीछे-पीछे चलता रहा।\"",
+        "shots": [
+          {
+            "prompt": "Close-up shot of Kashinath speaking earnestly with raw emotion, looking toward Vasudha with deep remorse and vulnerability.",
+            "characters": [
+              "kashinath"
+            ]
+          },
+          {
+            "prompt": "Two-shot of Vasudha turning her face away in emotional conflict while Savitri holds her shoulder reassuringly in the tranquil forest clearing.",
+            "characters": [
+              "vasudha",
+              "savitri"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "विक्रम ने पंडित की जेब से उसका प्रमाणपत्र निकाला और कहा, \"यह पंडित नहीं, एक ढोंगी है, इसलिए यह शादी कोई शादी नहीं है।\" वसुधा अब आज़ाद भी थी और अमीर भी। उसने किशननाथ की तरफ़ देखा, लेकिन कुछ नहीं कहा।",
+        "shots": [
+          {
+            "prompt": "Close-up of Vikram's hands pulling a folded official certificate from the trembling priest's silk pouch, unfolding it with calm authority.",
+            "characters": [
+              "vikram",
+              "raghunandan"
+            ]
+          },
+          {
+            "prompt": "Medium shot of Vikram speaking authoritatively to the gathering, pointing his cane at the fraudulent paper as Bhanu Pratap groans in pain on the grass nearby.",
+            "characters": [
+              "vikram",
+              "bhanu_pratap"
+            ]
+          },
+          {
+            "prompt": "Medium close-up of Vasudha gazing silently at Kashinath with unreadable, bittersweet emotion, free of fear but deeply shaken.",
+            "characters": [
+              "vasudha",
+              "kashinath"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "विक्रम बोले, \"वह साया कभी पास नहीं आया, और यही उसकी सच्चाई थी। सच हमेशा छोटी चीज़ों में छिपा होता है।\"",
+        "shots": [
+          {
+            "prompt": "Medium close-up of Vikram smiling gently, leaning on his brass-headed cane as dappled afternoon sunlight filters through the Sal canopy, capturing his signature calm wisdom.",
+            "characters": [
+              "vikram"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "पंडित का नक़ली प्रमाणपत्र एक मंदिर कोष के नाम से बना था। उसके नीचे 'पंकज सेवा सदन मंदिर कोष' की मुहर लगी थी। विक्रम ने उसे ऐसे देखा, जैसे किसी ने उनका कोई पुराना ज़ख़्म छू लिया हो।",
+        "shots": [
+          {
+            "prompt": "Macro close-up of the lower corner of the forged paper, highlighting a stamped purple ink seal bearing the distinct Hindi words 'पंकज सेवा सदन मंदिर कोष'.",
+            "characters": []
+          },
+          {
+            "prompt": "Close-up of Vikram's eyes narrowing sharply as his fingers trace the seal, a chill of recognition spreading across his expression.",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Over-the-shoulder shot of Savitri noticing Vikram's sudden tense demeanor as he stares down at the purple emblem in silence.",
+            "characters": [
+              "savitri",
+              "vikram"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "रात को उन्होंने सावित्री की खींची हुई वह तस्वीर फिर निकाली, जिसमें भैरव और काले कोट वाला आदमी थे। उन्होंने पूछा, \"सावित्री, भैरव उस दिन देहरादून में क्या कर रहे थे?\" सावित्री के पास इसका कोई जवाब नहीं था। क्या आपके पास इसका जवाब है? अपना जवाब कमेंट में लिखिए।",
+        "shots": [
+          {
+            "prompt": "Interior close-up of Vikram's wooden desk lit by a single kerosene lamp at night, looking down at the monochrome photograph showing Inspector Bhairav talking to the cloaked Black Lotus figure.",
+            "characters": []
+          },
+          {
+            "prompt": "Two-shot of Vikram seated at the table looking up at Savitri, his face etched in solemn contemplation amidst deep room shadows.",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Dramatic final shot of Vikram's silhouette against a foggy night window in Dehradun, holding the photograph as temple bells chime faintly in the distance.",
+            "characters": [
+              "vikram"
+            ]
+          }
+        ]
+      }
+    ],
+    "clips": [
+      {
+        "start_scene": 1,
+        "end_scene": 2,
+        "hook_text": "हर शनिवार वही साया",
+        "title": "सुनसान जंगल की सड़क पर हर शनिवार पीछा करता एक साया | जासूस विक्रम",
+        "end_question": "वो कौन है?"
+      },
+      {
+        "start_scene": 7,
+        "end_scene": 8,
+        "hook_text": "फाटक के अंदर ग़ायब",
+        "title": "झाड़ियों में छिपकर देखा... और साया फाटक में ग़ायब हो गया | जासूस विक्रम",
+        "end_question": "ग़ायब कैसे हुआ?"
+      },
+      {
+        "start_scene": 12,
+        "end_scene": 14,
+        "hook_text": "जंगल में ज़बरदस्ती की शादी",
+        "title": "ख़ाली साइकिल, और जंगल में ज़बरदस्ती के फेरे... | जासूस विक्रम",
+        "end_question": "क्या वसुधा बच पाएगी?"
+      },
+      {
+        "start_scene": 3,
+        "end_scene": 6,
+        "hook_text": "अफ़्रीका की रहस्यमयी विरासत",
+        "title": "चाचा की मौत और दो अजनबी का खौफ़नाक जाल | जासूस विक्रम",
+        "end_question": "क्या आप साज़िश समझ पाए?"
+      },
+      {
+        "start_scene": 20,
+        "end_scene": 22,
+        "hook_text": "काले कमल का नया सुराग",
+        "title": "पंकज सेवा सदन की मुहर और भैरव की तस्वीर! | जासूस विक्रम",
+        "end_question": "भैरव देहरादून में क्या कर रहे थे?"
+      }
+    ],
+    "episode": 16,
+    "episode_title": "सुनसान सड़क का साया"
+  },
+  "active_clips": [
+    0,
+    1,
+    2
+  ],
+  "next_clip": 3,
+  "batch": null
+}
