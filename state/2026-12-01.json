@@ -1,0 +1,581 @@
+{
+  "date": "2026-12-01",
+  "status": "story_ready",
+  "items": {},
+  "story": {
+    "title": "मुर्दा जो ज़िंदा था | जासूस विक्रम Ep 17",
+    "description": "बंबई के बांद्रा में एक जलते हुए गोदाम से कुछ हड्डियाँ मिलती हैं और एक नौजवान पर हत्या का इल्ज़ाम लग जाता है। क्या वाकई सेठ भाटिया की मौत हुई थी या इसके पीछे कोई गहरा षड्यंत्र था? जानिए कैसे जासूस विक्रम ने एक गुप्त कमरे की मदद से इस केस की पूरी सच्चाई सामने ला दी।\n\n#JasoosVikram #HindiHorror #HindiMystery #SuspenseStories #DetectiveStories\n\nआर्थर कॉनन डॉयल की कहानी \"The Adventure of the Norwood Builder\" से प्रेरित (public domain). सभी पात्र काल्पनिक हैं।",
+    "tags": [
+      "Jasoos Vikram",
+      "Detective Vikram",
+      "Hindi Stories",
+      "Mystery Story",
+      "Hindi Thriller",
+      "1920s Detective",
+      "Norwood Builder Hindi"
+    ],
+    "logline": "In 1923 Bombay, a young lawyer is framed for the murder of an eccentric builder whose burnt bones are found in a timber yard, but Detective Vikram uncovers a hidden room and a bitter vendetta.",
+    "thumbnail_text": "मुर्दा जो ज़िंदा था",
+    "thumbnail_shot": 40,
+    "thumbnail_prompt": "A hidden wooden wall panel creaking open in a smoke-filled corridor, an old man's glaring eyes peering out, a shocked woman doctor holding a lantern, deep red accent.",
+    "characters": [
+      {
+        "id": "vikram",
+        "name": "जासूस विक्रम",
+        "look": "Lean Indian man in his mid-30s, sharp intelligent eyes, neatly trimmed black moustache, short side-parted hair, dark navy bandhgala coat over a white kurta, grey wool shawl over one shoulder, black cane with a brass handle, often carries an oil lantern."
+      },
+      {
+        "id": "savitri",
+        "name": "डॉक्टर सावित्री",
+        "look": "Indian woman in her late 20s, intelligent kind face, hair in a low bun, small round spectacles, cotton sari with a dark border, brown leather doctor's bag, small notebook."
+      },
+      {
+        "id": "inspector_bhairav",
+        "name": "इंस्पेक्टर भैरव पांडे",
+        "look": "Heavy-set Indian police inspector in his late 40s, thick curled moustache, 1920s khaki police uniform with a red-and-khaki pagri turban, leather belt, short wooden baton."
+      },
+      {
+        "id": "rajiv",
+        "name": "राजीव मेहता",
+        "look": "Young Indian lawyer in his late 20s, slim frame, nervous pale face, wearing a 1920s formal black lawyer coat over a white shirt and trousers, round wire spectacles."
+      },
+      {
+        "id": "bhatia",
+        "name": "सेठ ईश्वरदास भाटिया",
+        "look": "Elderly Indian builder in his early 60s, sharp sly eyes, thin grey hair, thick white moustache, wearing a rich silk kurta and embroidered jacket."
+      },
+      {
+        "id": "housekeeper",
+        "name": "सेठ की देखरेख करने वाली",
+        "look": "Elderly Indian housekeeper woman in her late 50s, solemn face, wearing a plain grey cotton sari with keys tied at her waist."
+      }
+    ],
+    "scenes": [
+      {
+        "narration": "एक नौजवान वकील हाँफता हुआ जासूस विक्रम के कमरे में घुसा और दरवाज़ा बंद करके उससे टिक गया। उसने कहा, \"मुझे बचाइए! मुझ पर उस आदमी के क़त्ल का इल्ज़ाम है, जिससे मैं ज़िंदगी में सिर्फ़ एक बार मिला हूँ!\"",
+        "shots": [
+          {
+            "prompt": "Medium shot of young lawyer Rajiv leaning frantically against a heavy wooden door inside a dimly lit room, gasping for breath with wide terrified eyes.",
+            "characters": [
+              "rajiv"
+            ]
+          },
+          {
+            "prompt": "Over-the-shoulder shot from behind Vikram as Rajiv pleads with trembling hands in front of him.",
+            "characters": [
+              "vikram",
+              "rajiv"
+            ]
+          },
+          {
+            "prompt": "Close-up shot of Vikram watching Rajiv calmly from his armchair, oil lantern glowing on the desk beside him.",
+            "characters": [
+              "vikram"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "बंबई के बांद्रा में बूढ़े बिल्डर सेठ ईश्वरदास भाटिया के लकड़ी के गोदाम में रात को आग लगी थी और राख में कुछ जली हुई हड्डियाँ मिली थीं। उसी शाम सेठ ने अपनी सारी दौलत की वसीयत इसी नौजवान के नाम कर दी थी।",
+        "shots": [
+          {
+            "prompt": "Wide shot of a smoky 1920s Bombay timber yard in Bandra with charred wooden planks and glowing embers, police lanterns illuminating the site.",
+            "characters": []
+          },
+          {
+            "prompt": "Close-up of charred human-like bone fragments resting in ash inside a burned wooden shed.",
+            "characters": []
+          },
+          {
+            "prompt": "Detail shot of a parchment legal will document signed with violet ink, resting on a mahogany desk.",
+            "characters": []
+          }
+        ]
+      },
+      {
+        "narration": "उन दिनों विक्रम और डॉक्टर सावित्री बंबई में थे। इंस्पेक्टर भैरव भी ट्रेनिंग के लिए बंबई आए हुए थे और यह मामला उन्हीं को मिला था। उस नौजवान का नाम राजीव मेहता था, और भैरव उसे गिरफ़्तार करने के लिए दरवाज़े पर खड़े थे।",
+        "shots": [
+          {
+            "prompt": "Medium wide shot of Vikram standing near a grand window in a Bombay guest house with Savitri holding her notebook.",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Medium shot of Inspector Bhairav in his full khaki uniform stepping into the room with a firm stern face.",
+            "characters": [
+              "inspector_bhairav"
+            ]
+          },
+          {
+            "prompt": "Over-the-shoulder shot of Bhairav reaching out handcuffs toward a terrified Rajiv standing near Vikram.",
+            "characters": [
+              "inspector_bhairav",
+              "rajiv",
+              "vikram"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "राजीव ने बताया कि उस शाम सेठ भाटिया ख़ुद उसके दफ़्तर आए थे। सेठ ने कहा था, \"मेरा कोई वारिस नहीं है, बेटा, और मैं तुम्हारी माँ को बरसों पहले जानता था।\" यह कहकर उन्होंने अपनी वसीयत राजीव के नाम कर दी और उसे रात को अपने बंगले पर बुलाया।",
+        "shots": [
+          {
+            "prompt": "Flashback close-up of old builder Seth Bhatia speaking slyly across a lawyer desk, smiling darkly.",
+            "characters": [
+              "bhatia"
+            ]
+          },
+          {
+            "prompt": "Flashback medium shot of Bhatia handing a folded paper to young lawyer Rajiv inside a quiet office.",
+            "characters": [
+              "bhatia",
+              "rajiv"
+            ]
+          },
+          {
+            "prompt": "Low angle shot of Bhatia pointing outside toward a grand wooden bungalow under twilight sky.",
+            "characters": [
+              "bhatia"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "राजीव बंगले पर गया, वहाँ कुछ काग़ज़ों पर बात हुई और वह अपनी छड़ी वहीं भूलकर लौट आया। सुबह उसे पता चला कि सेठ ग़ायब हैं, गोदाम जल चुका है और उसकी छड़ी पर गहरे धब्बे मिले हैं।",
+        "shots": [
+          {
+            "prompt": "Flashback shot of Rajiv walking down a dark hallway of a timber bungalow, holding a wooden walking cane.",
+            "characters": [
+              "rajiv"
+            ]
+          },
+          {
+            "prompt": "Close-up of a dark wooden walking stick left leaning against an ornate desk, stained with dark brown spots.",
+            "characters": []
+          },
+          {
+            "prompt": "Medium shot of Rajiv reading a morning newspaper headline in shock, clutching his forehead.",
+            "characters": [
+              "rajiv"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "भैरव बोले, \"सबसे बड़ा सबूत हॉल की दीवार पर मिला इसके अँगूठे का निशान है। क़ातिल ने लाश घसीटते हुए दीवार को छुआ था।\" राजीव का चेहरा सफ़ेद पड़ गया, क्योंकि अँगूठे का वह निशान सचमुच उसी का था।",
+        "shots": [
+          {
+            "prompt": "Close-up shot of Inspector Bhairav gesturing dramatically with his wooden baton.",
+            "characters": [
+              "inspector_bhairav"
+            ]
+          },
+          {
+            "prompt": "Extreme close-up of a dark bloody thumbprint on a pale plastered wall inside a hallway.",
+            "characters": []
+          },
+          {
+            "prompt": "Medium shot of Rajiv looking in horror at his own stained thumb, trembling violently.",
+            "characters": [
+              "rajiv"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "विक्रम ने वसीयत का काग़ज़ देखा और कहा, \"यह बड़ी दिलचस्प बात है कि लिखावट कहीं साफ़ है और कहीं बुरी तरह काँपी हुई है। यह वसीयत चलती ट्रेन में लिखी गई है। साफ़ हिस्से तब लिखे गए थे, जब ट्रेन स्टेशनों पर रुकी थी।\"",
+        "shots": [
+          {
+            "prompt": "Close-up of Vikram carefully examining the handwritten document through a small magnifying lens.",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Detail shot of handwritten Hindi script on yellow parchment showing sudden shaky squiggles alternating with neat calligraphy.",
+            "characters": []
+          },
+          {
+            "prompt": "Medium shot of Savitri leaning in close to inspect the paper beside Vikram as he explains.",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "विक्रम बोले, \"कोई इतनी बड़ी वसीयत ट्रेन में जल्दबाज़ी में तभी लिखेगा, जब उसके लिए वह वसीयत नहीं, बल्कि एक हथियार हो।\" फिर उन्होंने राजीव से पूछा, \"क्या तुम्हारी माँ ने कभी सेठ भाटिया का ज़िक्र किया था?\"",
+        "shots": [
+          {
+            "prompt": "Medium shot of Vikram pacing slowly across the room, dark shawl over his shoulder, tapping his brass cane.",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Over-the-shoulder shot of Vikram addressing Rajiv, who sits nervously on a chair under light from a window.",
+            "characters": [
+              "vikram",
+              "rajiv"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "राजीव ने याद करके बताया, \"माँ बताती थीं कि जवानी में एक आदमी ने उनसे शादी का प्रस्ताव रखा था। माँ ने मना कर दिया था, क्योंकि वह बहुत गुस्सैल और कीनाखोर था।\" विक्रम मुस्कराकर बोले, \"वही आदमी सेठ भाटिया था।\"",
+        "shots": [
+          {
+            "prompt": "Close-up of Rajiv speaking thoughtfully, looking up into memory.",
+            "characters": [
+              "rajiv"
+            ]
+          },
+          {
+            "prompt": "Flashback scene of a young angry Bhatia standing in a traditional courtyard, glaring with clenched fists.",
+            "characters": [
+              "bhatia"
+            ]
+          },
+          {
+            "prompt": "Medium shot of Vikram smiling subtly with sharp knowing eyes, nodding slowly.",
+            "characters": [
+              "vikram"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "फिर सावित्री ने एक ऐसी बात बताई, जो उन्होंने ख़ुद देखी थी। उन्होंने कहा, \"विक्रम, कल दोपहर मैं भैरव के साथ उस हॉल में गई थी। उस दीवार पर तब कोई निशान नहीं था और यह मैंने अपनी आँखों से देखा था।\"",
+        "shots": [
+          {
+            "prompt": "Medium shot of Dr. Savitri speaking firmly, pointing to her small leather notebook.",
+            "characters": [
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Flashback shot of Savitri examining a completely clean hallway wall yesterday under bright sunlight.",
+            "characters": [
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Close-up of Inspector Bhairav scratching his head in utter confusion.",
+            "characters": [
+              "inspector_bhairav"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "यहाँ एक पल रुककर सोचिए। अँगूठे का एक निशान था, जो कल नहीं था और आज मौजूद है। एक वसीयत थी, जो ट्रेन में जल्दबाज़ी में लिखी गई थी, और एक ठुकराया हुआ आशिक़ था। आपको क्या लगता है कि सेठ भाटिया कहाँ है?",
+        "shots": [
+          {
+            "prompt": "Dramatic close-up of Vikram looking directly at the camera with an intense inquiring gaze, warm lantern light casting soft shadows.",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Wide shot of the mystery assembly inside the bungalow hallway, everyone frozen in deep thought.",
+            "characters": [
+              "vikram",
+              "savitri",
+              "inspector_bhairav",
+              "rajiv"
+            ]
+          },
+          {
+            "prompt": "Silhouette shot of the dark wooden bungalow standing mysteriously against a stormy night sky.",
+            "characters": []
+          }
+        ]
+      },
+      {
+        "narration": "विक्रम बंगले में गए और ऊपर के गलियारे को क़दमों से नापने लगे। फिर उन्होंने उसके ठीक नीचे वाला कमरा भी नापा। उन्होंने कहा, \"सावित्री, ऊपर का गलियारा नीचे के कमरे से छह फ़ुट छोटा है। इसका मतलब है कि कहीं छह फ़ुट की जगह छिपी हुई है।\"",
+        "shots": [
+          {
+            "prompt": "Wide shot of Vikram measuring steps along a upper wooden corridor of the bungalow, holding a measuring tape.",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Medium shot of Vikram looking at the ceiling of the ground floor room below, calculating distance with his cane.",
+            "characters": [
+              "vikram",
+              "inspector_bhairav"
+            ]
+          },
+          {
+            "prompt": "Close-up of Vikram pointing his cane at a solid-looking teak wood wall panel at the end of the corridor.",
+            "characters": [
+              "vikram"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "विक्रम ने भैरव से गीली घास-फूस मँगवाई और उसे गलियारे में सुलगा दिया, जिससे वहाँ धुआँ भरने लगा। फिर उन्होंने सबसे कहा, \"अब आप सब ज़ोर से चिल्लाइए कि आग लग गई है!\"",
+        "shots": [
+          {
+            "prompt": "Medium shot of Inspector Bhairav laying damp straw on an iron tray while thick grey smoke begins to rise in the hallway.",
+            "characters": [
+              "inspector_bhairav",
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Wide shot of smoke spreading thick along the tight wooden corridor, dim oil lamps glowing through the haze.",
+            "characters": [
+              "vikram",
+              "savitri",
+              "inspector_bhairav"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "सब लोग एक साथ चीखने लगे कि आग लग गई है। धुआँ गलियारे की दीवारों से टकरा रहा था। तभी लकड़ी की एक दीवार में कुछ चरमराया और एक छिपा हुआ तख़्ता काँपने लगा।",
+        "shots": [
+          {
+            "prompt": "Medium wide shot of Vikram, Savitri, and Bhairav shouting frantically in the smoke-filled hallway.",
+            "characters": [
+              "vikram",
+              "savitri",
+              "inspector_bhairav"
+            ]
+          },
+          {
+            "prompt": "Close-up of a seam in the wooden paneling vibrating as smoke seeps into hidden cracks.",
+            "characters": []
+          }
+        ]
+      },
+      {
+        "narration": "वह तख़्ता भड़ाक से खुला और खाँसता हुआ एक बूढ़ा आदमी बाहर आ गिरा। वह सेठ ईश्वरदास भाटिया था और वह ज़िंदा था। जिसे सब मुर्दा समझ रहे थे, वह ज़िंदा निकला, और भैरव का मुँह खुला का खुला रह गया।",
+        "shots": [
+          {
+            "prompt": "Action shot of a secret wooden panel bursting open and Seth Bhatia tumbling out onto the floor, coughing violently in the smoke.",
+            "characters": [
+              "bhatia"
+            ]
+          },
+          {
+            "prompt": "Close-up of old Seth Bhatia on his hands and knees, eyes wide with terror and anger, surrounded by smoke.",
+            "characters": [
+              "bhatia"
+            ]
+          },
+          {
+            "prompt": "Medium shot of Inspector Bhairav staring with jaw dropped in total disbelief while Savitri holds up her lantern.",
+            "characters": [
+              "inspector_bhairav",
+              "savitri"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "सेठ ने गुर्राकर विक्रम को देखा। विक्रम ने पूछा, \"आपने राख में क्या जलाया था, सेठ जी?\" सेठ चुप रहा। बाद में पता चला कि गोदाम में एक मरे हुए जानवर की हड्डियाँ जलाई गई थीं।",
+        "shots": [
+          {
+            "prompt": "Close-up of Seth Bhatia glaring maliciously up at Vikram from the floor.",
+            "characters": [
+              "bhatia"
+            ]
+          },
+          {
+            "prompt": "Medium shot of Vikram looking down at Bhatia with cool calm authority, cane resting in his hand.",
+            "characters": [
+              "vikram",
+              "bhatia"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "विक्रम ने समझाया, \"सेठ पर भारी कर्ज़ था और वह दुनिया से ग़ायब होना चाहता था। साथ ही वह उस औरत से बदला लेना चाहता था, जिसने उसे ठुकराया था। इसके लिए वह उसके बेटे को फाँसी पर चढ़वाना चाहता था।\"",
+        "shots": [
+          {
+            "prompt": "Medium shot of Vikram addressing the gathered group in the room, explaining the plot with composed gestures.",
+            "characters": [
+              "vikram",
+              "rajiv",
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Flashback detail shot of heavy ledger books with red ink debt records stamped with high interest rates.",
+            "characters": []
+          },
+          {
+            "prompt": "Close-up of Rajiv listening with tears of relief and outrage in his eyes.",
+            "characters": [
+              "rajiv"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "उन्होंने कहा, \"उस रात सेठ ने बातों-बातों में काग़ज़ों पर लगी लाख की मुहर पर राजीव का अँगूठा दबवा लिया था। फिर कल रात उसने उसी लाख के साँचे से चुपके से दीवार पर अँगूठे का निशान छाप दिया।\"",
+        "shots": [
+          {
+            "prompt": "Flashback close-up of Bhatia pressing Rajiv's thumb onto a soft red sealing wax block under the guise of sealing paper.",
+            "characters": [
+              "bhatia",
+              "rajiv"
+            ]
+          },
+          {
+            "prompt": "Flashback shot of Bhatia at late night using the wax mold to stamp a fake thumbprint on the hallway wall.",
+            "characters": [
+              "bhatia"
+            ]
+          },
+          {
+            "prompt": "Detail shot of red sealing wax fragments and a small brass mold on a wooden table.",
+            "characters": []
+          }
+        ]
+      },
+      {
+        "narration": "विक्रम मुस्कराकर बोले, \"उससे ग़लती बस इतनी हुई कि सावित्री ने कल वही दीवार देख ली थी। यह मामला ट्रेन वाली लिखावट, छह फ़ुट के फ़र्क़ और कल तक साफ़ रही एक दीवार से सुलझा। सच हमेशा छोटी चीज़ों में छिपा होता है।\"",
+        "shots": [
+          {
+            "prompt": "Medium shot of Vikram smiling warmly at Savitri, who nods in agreement.",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Close-up of Vikram uttering his signature line with quiet confidence and sharp focus.",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Wide shot of the hallway as natural morning sunlight streams in through high windows.",
+            "characters": [
+              "vikram",
+              "savitri",
+              "inspector_bhairav",
+              "rajiv",
+              "bhatia"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "राजीव ने विक्रम के पैर छू लिए। भैरव ने सेठ भाटिया को हथकड़ी पहनाई और बड़बड़ाए, \"अब तो मुर्दे भी झूठ बोलने लगे हैं।\"",
+        "shots": [
+          {
+            "prompt": "Medium shot of young Rajiv bowing respectfully to touch Vikram's feet in gratitude.",
+            "characters": [
+              "rajiv",
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Medium shot of Inspector Bhairav snapping steel handcuffs onto Seth Bhatia's wrists while muttering angrily.",
+            "characters": [
+              "inspector_bhairav",
+              "bhatia"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "सेठ के काग़ज़ात से पता चला कि उसका कर्ज़ बंबई के एक साहूकार का था। लाख की उस मुहर के पैकेट पर एक बहुत छोटा सा काला कमल छपा हुआ था।",
+        "shots": [
+          {
+            "prompt": "Detail close-up of an old paper packet of sealing wax stamped with a tiny black lotus symbol.",
+            "characters": []
+          },
+          {
+            "prompt": "Medium shot of Savitri pointing out the tiny black lotus mark on the wrapper to Vikram.",
+            "characters": [
+              "savitri",
+              "vikram"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "विक्रम ने उस पैकेट को मुट्ठी में भींच लिया और कहा, \"हर बार यही होता है, सावित्री। हर अपराध के पीछे से यह कमल झाँक रहा है।\" क्या आपने भी सोचा था कि सेठ ज़िंदा है? अपना जवाब कमेंट में बताइए।",
+        "shots": [
+          {
+            "prompt": "Close-up of Vikram's hand tightly crushing the black lotus paper packet into his palm.",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Medium shot of Vikram and Savitri looking solemnly out of a window onto the misty streets of Bombay.",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Dramatic close-up of Vikram looking at the viewer with a mysterious question in his eyes.",
+            "characters": [
+              "vikram"
+            ]
+          }
+        ]
+      }
+    ],
+    "clips": [
+      {
+        "start_scene": 1,
+        "end_scene": 2,
+        "hook_text": "मुझ पर क़त्ल का इल्ज़ाम!",
+        "title": "जिससे सिर्फ़ एक बार मिला, उसी के क़त्ल का इल्ज़ाम | जासूस विक्रम",
+        "end_question": "सच क्या है?"
+      },
+      {
+        "start_scene": 10,
+        "end_scene": 11,
+        "hook_text": "कल नहीं था, आज है",
+        "title": "दीवार पर अँगूठे का निशान... जो कल वहाँ था ही नहीं | जासूस विक्रम",
+        "end_question": "ये कहाँ से आया?"
+      },
+      {
+        "start_scene": 13,
+        "end_scene": 14,
+        "hook_text": "आग! आग!",
+        "title": "गलियारे में धुआँ, सब चिल्लाए 'आग!'... और दीवार काँपी | जासूस विक्रम",
+        "end_question": "दीवार के पीछे कौन था?"
+      },
+      {
+        "start_scene": 11,
+        "end_scene": 15,
+        "hook_text": "छह फ़ुट की छिपी हुई जगह!",
+        "title": "कमरे के अंदर छिपा इंसान | जासूस विक्रम Ep 17",
+        "end_question": "क्या आप पकड़ पाए सुराग?"
+      },
+      {
+        "start_scene": 16,
+        "end_scene": 20,
+        "hook_text": "मुर्दे ने बोला झूठ!",
+        "title": "नकली मौत का असली पर्दाफ़ाश | जासूस विक्रम Ep 17",
+        "end_question": "क्या आपने सोचा था सेठ ज़िंदा है?"
+      }
+    ],
+    "episode": 17,
+    "episode_title": "मुर्दा जो ज़िंदा था"
+  },
+  "active_clips": [
+    0,
+    1,
+    2
+  ],
+  "next_clip": 3,
+  "batch": null
+}

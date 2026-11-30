@@ -1,5 +1,5 @@
 {
- "next": 17,
+ "next": 18,
  "done": [
   {
    "n": 1,
@@ -80,6 +80,11 @@
    "n": 16,
    "title": "सुनसान सड़क का साया",
    "summary": "In 1923 Dehradun, a solitary young music teacher is stalked along an empty forest road by a mysterious bearded cyclist, drawing Detective Vikram into a deadly conspiracy over an African inheritance."
+  },
+  {
+   "n": 17,
+   "title": "मुर्दा जो ज़िंदा था",
+   "summary": "In 1923 Bombay, a young lawyer is framed for the murder of an eccentric builder whose burnt bones are found in a timber yard, but Detective Vikram uncovers a hidden room and a bitter vendetta."
   }
  ]
 }
