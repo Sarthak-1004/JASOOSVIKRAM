@@ -1,0 +1,563 @@
+{
+  "date": "2026-12-02",
+  "status": "story_ready",
+  "items": {},
+  "story": {
+    "title": "समुंदर का शैतान | जासूस विक्रम Ep 18",
+    "description": "रत्नागिरी के समुंदर किनारे एक रिटायर्ड कप्तान की लाश मिलती है, जो अपने ही हार्पून से दीवार पर टँका था। क्या यह किसी भूत का साया था या किसी पुराने गुनाह का बदला? देखिए जासूस विक्रम की एक और रोमांचक दास्तान। #DetectiveVikram #HindiMystery #SuspenseStory #HorrorStory #ClassicMystery\n\nआर्थर कॉनन डॉयल की कहानी \"The Adventure of Black Peter\" से प्रेरित (public domain). सभी पात्र काल्पनिक हैं।",
+    "tags": [
+      "जासूस विक्रम",
+      "Detective Vikram",
+      "Hindi mystery story",
+      "suspense thriller hindi",
+      "classic Indian detective",
+      "horror mystery hindi"
+    ],
+    "logline": "Detective Vikram investigates the murder of a cruel retired sea captain pinned to his cabin wall by a harpoon, uncovering a twelve-year-old bank robbery and a sinister charity trust.",
+    "thumbnail_text": "समुंदर का शैतान",
+    "thumbnail_shot": 2,
+    "thumbnail_prompt": "A lonely wooden sea-cabin on a stormy Konkan shore at dawn, the long shadow of a harpoon on the wall through the open door, frightened fishermen with lanterns, deep red accent.",
+    "characters": [
+      {
+        "id": "vikram",
+        "name": "जासूस विक्रम",
+        "look": "Lean Indian man in his mid-30s, sharp intelligent eyes, neatly trimmed black moustache, short side-parted hair, dark navy bandhgala coat over a white kurta, grey wool shawl over one shoulder, black cane with a brass handle, often carries an oil lantern."
+      },
+      {
+        "id": "savitri",
+        "name": "डॉक्टर सावित्री",
+        "look": "Indian woman in her late 20s, intelligent kind face, hair in a low bun, small round spectacles, cotton sari with a dark border, brown leather doctor's bag, small notebook."
+      },
+      {
+        "id": "inspector_bhairav",
+        "name": "इंस्पेक्टर भैरव पांडे",
+        "look": "Heavy-set Indian police inspector in his late 40s, thick curled moustache, 1920s khaki police uniform with a red-and-khaki pagri turban, leather belt, short wooden baton."
+      },
+      {
+        "id": "bhimrao",
+        "name": "कैप्टन भीमराव जाधव",
+        "look": "Rugged, heavily built elderly Indian man with a scarred face, fierce eyes, unkempt grey beard, rough sailors' woolen jersey, heavy sea boots."
+      },
+      {
+        "id": "nilesh",
+        "name": "नीलेश शेनॉय",
+        "look": "Thin young Indian man in his early 20s, anxious expression, messy hair, simple cotton shirt and trousers, holding a worn leather satchel."
+      },
+      {
+        "id": "kesari",
+        "name": "केसरी",
+        "look": "Massive-shouldered, muscular Indian man in his late 30s with thick calloused hands, dark weathered skin, coarse fisherman's shirt, fierce piercing eyes."
+      },
+      {
+        "id": "butcher",
+        "name": "क़साई",
+        "look": "Middle-aged Indian butcher with a stout build, thick mustache, blood-splattered apron over a simple vest, holding a large cleaver."
+      }
+    ],
+    "scenes": [
+      {
+        "narration": "भोर के धुंधलके में रत्नागिरी के पास मछुआरों के एक गाँव के लोग समुंदर किनारे बनी लकड़ी की एक झोंपड़ी के बाहर इकट्ठा थे। झोंपड़ी का दरवाज़ा खुला था। अंदर दीवार पर एक लंबे हार्पून की परछाईं पड़ रही थी।",
+        "shots": [
+          {
+            "prompt": "Wide shot of a misty Konkan fishing village at dawn, villagers with oil lanterns gathered outside a lonely wooden sea-cabin by the crashing waves, dim blue morning light.",
+            "characters": []
+          },
+          {
+            "prompt": "Medium shot of the open wooden door of the sea-cabin, looking inside from the dark exterior, with the long silhouette of a harpoon cast upon the back wall.",
+            "characters": []
+          },
+          {
+            "prompt": "Close-up of terrified fishermen whispering anxiously outside the cabin door, holding lanterns that cast flickering yellow light on their faces.",
+            "characters": []
+          }
+        ]
+      },
+      {
+        "narration": "उसी हार्पून के साथ कैप्टन भीमराव जाधव दीवार से टिका हुआ था। लोग उसे 'काला भीम' कहते थे और उसके नाम से पूरा तट काँपता था। समुंदर का वह शैतान अपने ही हथियार से मारा गया था।",
+        "shots": [
+          {
+            "prompt": "Medium shot inside the dim sea-cabin, a rugged man pinned to the wooden wall by a heavy harpoon, dramatic chiaroscuro lighting.",
+            "characters": [
+              "bhimrao"
+            ]
+          },
+          {
+            "prompt": "Close-up of the deadly heavy harpoon piercing through thick wood, casting a long shadow, dim lantern light.",
+            "characters": []
+          },
+          {
+            "prompt": "Over-the-shoulder shot of villagers looking inside in horror at the grim sight, dark atmospheric shadows.",
+            "characters": []
+          }
+        ]
+      },
+      {
+        "narration": "काला भीम एक रिटायर्ड जहाज़ी कप्तान था, जो शराबी और ज़ालिम था। उसकी पत्नी और बेटी उससे इतना डरती थीं कि उन्होंने उसकी मौत पर एक आँसू भी नहीं बहाया। वह घर से दूर इस झोंपड़ी में अकेला रहता था, जिसे वह अपना केबिन कहता था। इस मामले की जाँच जासूस विक्रम और डॉक्टर सावित्री ने शुरू की।",
+        "shots": [
+          {
+            "prompt": "Medium shot of Detective Vikram examining the cluttered sea-cabin interior with an oil lantern, wearing his navy bandhgala and shawl, sharp focused gaze.",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Medium shot of Dr. Savitri standing near the cabin window with her small notebook and leather bag, looking around with a tense expression.",
+            "characters": [
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Wide shot of the desolate sea-cabin exterior perched on rocky cliffs, gray overcast sky, rough sea below.",
+            "characters": []
+          },
+          {
+            "prompt": "Medium shot of Detective Vikram examining the cluttered sea-cabin interior with an oil lantern, wearing his navy bandhgala and shawl, sharp focused gaze. Different camera angle and framing from the previous shot.",
+            "characters": [
+              "vikram"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "झोंपड़ी में दो सुराग़ मिले। पहला तंबाकू का एक बटुआ था, जिस पर अंग्रेज़ी का अक्षर 'के' खुदा था, और दूसरा एक पुरानी नोटबुक थी, जिसमें बैंक के अजीब कोड लिखे थे। लेकिन काला भीम तो तंबाकू पीता ही नहीं था।",
+        "shots": [
+          {
+            "prompt": "Close-up of Vikram's gloved hand picking up a worn leather tobacco pouch with the embossed letter K on it.",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Close-up of an old handwritten notebook filled with strange bank codes and numbers, lit by a warm lantern.",
+            "characters": []
+          },
+          {
+            "prompt": "Medium shot of Vikram inspecting the pouch while Savitri looks on, studying the details closely inside the dusty cabin.",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "दो रात बाद पुलिस ने एक दुबले-पतले नौजवान को झोंपड़ी में चोरी से घुसते हुए पकड़ा। उसका नाम नीलेश शेनॉय था। वह काँपते हुए बोला, \"मैं बस कुछ काग़ज़ ढूँढ़ रहा था!\" लेकिन पुलिस ने उसी को क़ातिल मान लिया।",
+        "shots": [
+          {
+            "prompt": "Medium shot of Inspector Bhairav holding a frightened young man by the arm inside the dark cabin, waving his wooden baton authoritatively.",
+            "characters": [
+              "inspector_bhairav",
+              "nilesh"
+            ]
+          },
+          {
+            "prompt": "Close-up of Nilesh looking terrified and pleading, shadows flickering across his face under lantern light.",
+            "characters": [
+              "nilesh"
+            ]
+          },
+          {
+            "prompt": "Medium shot of Vikram observing Nilesh critically from the corner of the room, arms crossed over his bandhgala coat.",
+            "characters": [
+              "vikram",
+              "nilesh"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "विक्रम ने नीलेश की पतली कलाइयाँ और कमज़ोर कंधे देखे। उन्होंने कहा, \"हार्पून इतनी ताक़त से चला था कि वह लकड़ी की दीवार में धँस गया। क्या यह लड़का ऐसा कर सकता है?\"",
+        "shots": [
+          {
+            "prompt": "Close-up of Vikram's hands gently examining Nilesh's thin, frail wrists, highlighting his lack of physical strength.",
+            "characters": [
+              "vikram",
+              "nilesh"
+            ]
+          },
+          {
+            "prompt": "Medium shot of Vikram looking thoughtfully at Nilesh while Inspector Bhairav stands impatiently in the background.",
+            "characters": [
+              "vikram",
+              "nilesh",
+              "inspector_bhairav"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "अगली सुबह सावित्री विक्रम को ढूँढ़ती हुई एक क़साई की दुकान पर पहुँचीं और वहीं ठिठक गईं। विक्रम आस्तीनें चढ़ाए, हाथ में एक हार्पून लिए, दुकान में टँगे गोश्त के एक बड़े टुकड़े पर पूरी ताक़त से वार कर रहे थे। सावित्री ने पूछा, \"विक्रम, आप यह क्या कर रहे हैं?\"",
+        "shots": [
+          {
+            "prompt": "Wide shot of a rustic village butcher shop in daylight, hanging meat carcasses, with Vikram holding a heavy harpoon.",
+            "characters": [
+              "vikram",
+              "butcher"
+            ]
+          },
+          {
+            "prompt": "Medium shot of Dr. Savitri arriving at the shop entrance, stopping abruptly with a shocked expression, holding her leather bag.",
+            "characters": [
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Action shot of Vikram striking a hanging piece of meat with the harpoon, exerting intense physical effort, dust motes in sunlight.",
+            "characters": [
+              "vikram"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "विक्रम पसीना पोंछते हुए बोले, \"मैं पूरी ताक़त लगाकर भी इसे आर-पार नहीं कर पाया। यह काम किसी बहुत ताक़तवर आदमी का है, जिसने बरसों हार्पून चलाया हो, और यह नीलेश के बस का नहीं है।\" क़साई उन दोनों को ऐसे देख रहा था, जैसे वे पागल हों।",
+        "shots": [
+          {
+            "prompt": "Medium shot of Vikram wiping sweat from his forehead with a handkerchief, speaking calmly while holding the heavy harpoon.",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Medium shot of the bewildered butcher staring at Vikram and Savitri as if they had lost their minds, holding a meat cleaver.",
+            "characters": [
+              "butcher"
+            ]
+          },
+          {
+            "prompt": "Close-up of Savitri shaking her head with mild amusement and disbelief at Vikram's unconventional investigative methods.",
+            "characters": [
+              "savitri"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "नीलेश ने आख़िरकार सच बता दिया। उसने कहा, \"बारह साल पहले मेरे पिता एक बैंक चलाते थे। जब बैंक डूबा, तो वह कुछ क़ीमती काग़ज़ लेकर जहाज़ से निकले, ताकि लोगों का पैसा लौटा सकें। लेकिन वह कभी अपनी मंज़िल पर नहीं पहुँचे।\"",
+        "shots": [
+          {
+            "prompt": "Medium shot of Nilesh sitting in Vikram's temporary room, speaking with deep emotional distress and tearful eyes.",
+            "characters": [
+              "nilesh"
+            ]
+          },
+          {
+            "prompt": "Over-the-shoulder shot of Vikram listening intently, leaning forward with his cane resting against his knee.",
+            "characters": [
+              "vikram",
+              "nilesh"
+            ]
+          },
+          {
+            "prompt": "Close-up of Nilesh's trembling hands clutching his worn satchel tightly.",
+            "characters": [
+              "nilesh"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "नीलेश ने आगे बताया, \"कुछ हफ़्ते पहले मैंने बाज़ार में अपने पिता के बैंक का एक काग़ज़ बिकते हुए देखा, और उसे बेचने वाला काला भीम था। मैं उसकी झोंपड़ी में वही नोटबुक ढूँढ़ने गया था।\"",
+        "shots": [
+          {
+            "prompt": "Close-up of an old yellowed bank document with faded stamps being held up in Nilesh's hands.",
+            "characters": [
+              "nilesh"
+            ]
+          },
+          {
+            "prompt": "Medium shot of Vikram examining the document under a ray of sunlight coming through a wooden window.",
+            "characters": [
+              "vikram",
+              "nilesh"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "यहाँ एक पल रुककर सोचिए। एक हार्पून था, जिसे सिर्फ़ कोई बेहद ताक़तवर आदमी चला सकता था। एक बटुआ था, जिस पर 'के' लिखा था, और बारह साल पहले ग़ायब हुआ एक जहाज़ था। क्या आप अंदाज़ा लगा सकते हैं कि क़ातिल कौन था?",
+        "shots": [
+          {
+            "prompt": "Medium shot of Vikram standing thoughtfully by a window overlooking the sea, holding his brass-handled cane, dramatic lighting.",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Close-up of the leather tobacco pouch with the letter K lying on a wooden table beside an oil lamp.",
+            "characters": []
+          },
+          {
+            "prompt": "Medium shot of Vikram standing thoughtfully by a window overlooking the sea, holding his brass-handled cane, dramatic lighting. Different camera angle and framing from the previous shot.",
+            "characters": [
+              "vikram"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "विक्रम ने बंबई के अख़बार में एक इश्तहार दिया कि व्हेल के शिकार की एक लंबी यात्रा के लिए अनुभवी हार्पून चलाने वाले चाहिए और उन्हें अच्छी मज़दूरी मिलेगी। इसके बाद उन्होंने अपने कमरे में इंटरव्यू रखे।",
+        "shots": [
+          {
+            "prompt": "Close-up of a printed newspaper advertisement in 1920s Devanagari script about a whaling voyage, resting on a wooden desk.",
+            "characters": []
+          },
+          {
+            "prompt": "Wide shot of Vikram seated at a table in his study, waiting patiently for interviewees, a lantern and papers before him.",
+            "characters": [
+              "vikram"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "अगली सुबह तीन आदमी आए। पहला बूढ़ा और कमज़ोर था, जबकि दूसरा जवान लेकिन अनाड़ी था। तीसरा एक विशाल आदमी था, जिसके कंधे चौड़े और हाथ पत्थर जैसे थे। उसने अपना नाम केसरी बताया।",
+        "shots": [
+          {
+            "prompt": "Medium shot of three fishermen standing in a line inside Vikram's study for an interview, varying in age and build.",
+            "characters": []
+          },
+          {
+            "prompt": "Medium shot focusing on Kesari, a massive-shouldered, towering fisherman with weathered skin and intense piercing eyes, standing proudly.",
+            "characters": [
+              "kesari"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "विक्रम ने मुस्कराकर कहा, \"बैठो, केसरी, यह काग़ज़ पढ़ो और इस पर दस्तख़त करो।\" जैसे ही केसरी झुका, विक्रम ने उसकी कलाइयों में हथकड़ी डाल दी। केसरी ने ऐसा झटका दिया कि मेज़ उलट गई, और भैरव ने दो सिपाहियों के साथ मिलकर उसे क़ाबू किया।",
+        "shots": [
+          {
+            "prompt": "Medium shot of Vikram calmly sliding a paper across the desk toward Kesari, a subtle knowing smile on his face.",
+            "characters": [
+              "vikram",
+              "kesari"
+            ]
+          },
+          {
+            "prompt": "Action shot of Inspector Bhairav and constables lunging forward to snap handcuffs on Kesari as he violently overturns the wooden table.",
+            "characters": [
+              "kesari",
+              "inspector_bhairav"
+            ]
+          },
+          {
+            "prompt": "Close-up of Kesari struggling fiercely against the handcuffs with immense raw strength, wild expression.",
+            "characters": [
+              "kesari"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "केसरी गरजकर बोला, \"हाँ, मैंने उसे मारा है, लेकिन वह शैतान इसी लायक़ था!\" फिर वह शांत हुआ और बोला, \"बारह साल पहले मैं काला भीम के जहाज़ पर हार्पूनर था।\"",
+        "shots": [
+          {
+            "prompt": "Medium shot of Kesari standing defiantly in handcuffs, chest heaving, glaring angrily at Inspector Bhairav.",
+            "characters": [
+              "kesari",
+              "inspector_bhairav"
+            ]
+          },
+          {
+            "prompt": "Close-up of Vikram listening calmly, taking notes in a small book without showing any surprise.",
+            "characters": [
+              "vikram"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "केसरी ने बताया, \"एक रात समुंदर में हमें एक छोटी नाव मिली, जिसमें एक आदमी और एक बक्सा था। काला भीम ने उस आदमी को समुंदर में धकेल दिया और बक्सा अपने पास रख लिया। मैंने यह सब अपनी आँखों से देखा था।\"",
+        "shots": [
+          {
+            "prompt": "Medium shot of Kesari recalling the harrowing memory, gesturing with his handcuffed wrists, dark dramatic lighting.",
+            "characters": [
+              "kesari"
+            ]
+          },
+          {
+            "prompt": "Cinematic side-angle shot in a flashback style of a silhouette on a ship deck pushing someone into the dark sea.",
+            "characters": []
+          },
+          {
+            "prompt": "Medium shot of Kesari recalling the harrowing memory, gesturing with his handcuffed wrists, dark dramatic lighting. Different camera angle and framing from the previous shot.",
+            "characters": [
+              "kesari"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "नीलेश की आँखें भर आईं, क्योंकि वह आदमी उसके पिता थे। केसरी आगे बोला, \"बरसों बाद मुझे काला भीम मिला और मैंने उससे अपना हिस्सा माँगा। उसने मुझे मारने के लिए हार्पून उठाया, तो मैंने उसे उसके हाथ से छीनकर उसी पर चला दिया।\"",
+        "shots": [
+          {
+            "prompt": "Close-up of Nilesh's face showing deep grief and tears welling up in his eyes upon hearing the truth.",
+            "characters": [
+              "nilesh"
+            ]
+          },
+          {
+            "prompt": "Medium shot of Kesari confessing defiantly, standing tall in the center of the room surrounded by police officers.",
+            "characters": [
+              "kesari",
+              "inspector_bhairav"
+            ]
+          },
+          {
+            "prompt": "Over-the-shoulder shot of Vikram watching the emotional scene unfold with a compassionate yet professional eye.",
+            "characters": [
+              "vikram"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "वह बटुआ केसरी का था और 'के' का मतलब केसरी था। वह भागते वक़्त वहीं छूट गया था। विक्रम बोले, \"यह मामला क़साई की दुकान, एक बटुए और कंधों की चौड़ाई से सुलझा। सच हमेशा छोटी चीज़ों में छिपा होता है।\"",
+        "shots": [
+          {
+            "prompt": "Close-up of the tobacco pouch placed next to the leather handcuffs on the desk, bright natural light.",
+            "characters": []
+          },
+          {
+            "prompt": "Medium shot of Vikram speaking directly and explaining the deduction with quiet confidence, resting his hand on his cane.",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Medium shot of Dr. Savitri nodding in appreciation of Vikram's brilliant logical deduction.",
+            "characters": [
+              "savitri"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "नीलेश को उसके पिता के बैंक के काग़ज़ लौटा दिए गए। अदालत ने केसरी की कहानी सुनी और इसे आत्मरक्षा मानकर उसे कम सज़ा दी। काला भीम के लिए कोई नहीं रोया।",
+        "shots": [
+          {
+            "prompt": "Medium shot of Nilesh gratefully receiving the bundle of recovered bank papers from Inspector Bhairav, a look of closure on his face.",
+            "characters": [
+              "nilesh",
+              "inspector_bhairav"
+            ]
+          },
+          {
+            "prompt": "Wide shot of the Konkan sea coast under bright afternoon sunlight, calm waves gently hitting the shore.",
+            "characters": []
+          }
+        ]
+      },
+      {
+        "narration": "लेकिन उन काग़ज़ों में कुछ अजीब बात थी। नीलेश के पिता के बैंक के जो शेयर काला भीम ने बेचे थे, उन्हें बाद में कुछ कंपनियों ने ख़रीदा था। वे ऐसी कंपनियाँ थीं, जिनका न कोई दफ़्तर था और न कोई मालिक।",
+        "shots": [
+          {
+            "prompt": "Close-up of Vikram turning the pages of the captain's logbook in his dimly lit study, pointing at mysterious company names.",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Medium shot of Dr. Savitri leaning over the desk, examining the suspicious financial documents with a puzzled look.",
+            "characters": [
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Close-up of faded corporate registration seals on old paper, mysterious and obscure.",
+            "characters": []
+          }
+        ]
+      },
+      {
+        "narration": "विक्रम ने नोटबुक के आख़िरी पन्ने पर उन कंपनियों के असली ख़रीदार का नाम पढ़ा, जो 'पंकज सेवा सदन ट्रस्ट, बनारस' था। उन्होंने नोटबुक धीरे से बंद कर दी।",
+        "shots": [
+          {
+            "prompt": "Close-up of Vikram's finger resting on a specific name written in violet ink in the ledger: 'पंकज सेवा सदन ट्रस्ट, बनारस'.",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Medium shot of Vikram slowly closing the heavy leather notebook with a contemplative expression, lantern light casting deep shadows.",
+            "characters": [
+              "vikram"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "उस रात समुंदर के किनारे विक्रम बोले, \"सावित्री, अब मुझे उस संस्था पर शक है। लेकिन संस्था सिर्फ़ एक इमारत है, और मुझे उस इमारत के पीछे का चेहरा चाहिए।\" क्या आपको लगता है कि विक्रम सही रास्ते पर हैं? अपना जवाब कमेंट में लिखिए।",
+        "shots": [
+          {
+            "prompt": "Wide shot of Vikram and Savitri standing on a dark Konkan cliff at night, looking out at the dark restless ocean under a starry sky.",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Medium shot of Vikram holding an oil lantern, his face half-illuminated in the darkness, speaking with quiet determination.",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Close-up of Savitri listening thoughtfully against the backdrop of crashing ocean waves, night atmosphere.",
+            "characters": [
+              "savitri"
+            ]
+          }
+        ]
+      }
+    ],
+    "clips": [
+      {
+        "start_scene": 1,
+        "end_scene": 2,
+        "hook_text": "अपने ही हार्पून से मौत",
+        "title": "समुंदर का शैतान, अपने ही हार्पून से मारा गया | जासूस विक्रम",
+        "end_question": "इतनी ताक़त किसमें थी?"
+      },
+      {
+        "start_scene": 7,
+        "end_scene": 8,
+        "hook_text": "जासूस क़साई की दुकान में",
+        "title": "जासूस हार्पून लेकर क़साई की दुकान में क्या कर रहा था? | जासूस विक्रम",
+        "end_question": "विक्रम क्या साबित कर रहे थे?"
+      },
+      {
+        "start_scene": 12,
+        "end_scene": 13,
+        "hook_text": "तीन हार्पूनर, एक क़ातिल",
+        "title": "जासूस ने इश्तहार दिया... और तीन हार्पूनर आए | जासूस विक्रम",
+        "end_question": "इनमें से क़ातिल कौन?"
+      },
+      {
+        "start_scene": 15,
+        "end_scene": 18,
+        "hook_text": "बारह साल पुराना खौफनाक बदला!",
+        "title": "हार्पून का वार | जासूस विक्रम Short",
+        "end_question": "सच कैसे सामने आया?"
+      },
+      {
+        "start_scene": 20,
+        "end_scene": 22,
+        "hook_text": "इस खौफनाक ट्रस्ट के पीछे कौन है?",
+        "title": "काला सच और ट्रस्ट का जाल | जासूस विक्रम Short",
+        "end_question": "क्या विक्रम सही रास्ते पर हैं?"
+      }
+    ],
+    "episode": 18,
+    "episode_title": "समुंदर का शैतान"
+  },
+  "active_clips": [
+    0,
+    1,
+    2
+  ],
+  "next_clip": 3,
+  "batch": null
+}

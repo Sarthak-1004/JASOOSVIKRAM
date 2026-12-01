@@ -1,5 +1,5 @@
 {
- "next": 18,
+ "next": 19,
  "done": [
   {
    "n": 1,
@@ -85,6 +85,11 @@
    "n": 17,
    "title": "मुर्दा जो ज़िंदा था",
    "summary": "In 1923 Bombay, a young lawyer is framed for the murder of an eccentric builder whose burnt bones are found in a timber yard, but Detective Vikram uncovers a hidden room and a bitter vendetta."
+  },
+  {
+   "n": 18,
+   "title": "समुंदर का शैतान",
+   "summary": "Detective Vikram investigates the murder of a cruel retired sea captain pinned to his cabin wall by a harpoon, uncovering a twelve-year-old bank robbery and a sinister charity trust."
   }
  ]
 }
