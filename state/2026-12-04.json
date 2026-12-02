@@ -1,0 +1,579 @@
+{
+  "date": "2026-12-04",
+  "status": "story_ready",
+  "items": {},
+  "story": {
+    "title": "छह मिट्टी के हाथी | जासूस विक्रम Ep 19",
+    "description": "1923 कलकत्ता में एक चोर रात के अँधेरे में सिर्फ़ मिट्टी के सजावटी हाथी तोड़ रहा था। फिर एक टूटे हाथी के पास एक लाश मिली। जासूस विक्रम ने इस अजीब रहस्य की हर परत कैसे खोली? देखिए इस सनसनीखेज़ मामले का पूरा सच।\n\n#JasoosVikram #HindiKahaniya #ThrillerStories #DetectiveMystery #HindiAudioStory\n\nआर्थर कॉनन डॉयल की कहानी \"The Adventure of the Six Napoleons\" से प्रेरित (public domain). सभी पात्र काल्पनिक हैं।",
+    "tags": [
+      "Jasoos Vikram",
+      "Hindi Thriller",
+      "Detective Story",
+      "Chhah Mitti Ke Hathi",
+      "1920s India Mystery",
+      "Calcutta Mystery",
+      "Hindi Audio Books",
+      "Kahani Hindi"
+    ],
+    "logline": "In 1923 Calcutta, Detective Vikram investigates a bizarre series of break-ins where identical clay elephant statues are smashed, leading to a murder and the hunt for a stolen black pearl.",
+    "thumbnail_text": "छह मिट्टी के हाथी",
+    "thumbnail_shot": 42,
+    "thumbnail_prompt": "Shattered clay elephant statues on a dark floor, a black pearl glowing among the fragments, a hand holding a hammer, deep red accent.",
+    "characters": [
+      {
+        "id": "vikram",
+        "name": "जासूस विक्रम",
+        "look": "Lean Indian man in his mid-30s, sharp intelligent eyes, neatly trimmed black moustache, short side-parted hair, dark navy bandhgala coat over a white kurta, grey wool shawl over one shoulder, black cane with a brass handle."
+      },
+      {
+        "id": "savitri",
+        "name": "डॉक्टर सावित्री",
+        "look": "Indian woman in her late 20s, intelligent kind face, hair in a low bun, small round spectacles, cotton sari with a dark border, brown leather doctor's bag."
+      },
+      {
+        "id": "inspector_bhairav",
+        "name": "इंस्पेक्टर भैरव पांडे",
+        "look": "Heavy-set Indian police inspector in his late 40s, thick curled moustache, 1920s khaki police uniform with a red-and-khaki pagri turban, leather belt, short wooden baton."
+      },
+      {
+        "id": "bhuvan",
+        "name": "भुवन",
+        "look": "Lean Indian artisan in his late 20s, wire-muscled arms, intense nervous eyes, wearing a dusty brown cotton dhoti kurta stained with dry clay."
+      },
+      {
+        "id": "pyare_lal",
+        "name": "प्यारे लाल",
+        "look": "Medium-height Indian man in his early 30s, scruffy beard stubble, wearing a worn green jacket over a plain kurta."
+      },
+      {
+        "id": "factory_owner",
+        "name": "कारख़ाने का मालिक",
+        "look": "Elderly Bengali craftsman in his late 50s, thinning grey hair, spectacles perched on nose, wearing a simple white dhoti and waistcoat with clay smudges."
+      },
+      {
+        "id": "lakshmi",
+        "name": "लक्ष्मी",
+        "look": "Young Indian housemaid in her early 20s, quiet look, dark traditional cotton sari, silver nose ring."
+      }
+    ],
+    "scenes": [
+      {
+        "narration": "कलकत्ता में एक के बाद एक कई घरों में चोरी हो रही थी, लेकिन चोर न पैसे ले जाता था और न गहने। वह बस घर में रखा मिट्टी का एक सजावटी हाथी उठाता था और उसे बाहर गली में ले जाकर चकनाचूर कर देता था।",
+        "shots": [
+          {
+            "prompt": "Night scene in a quiet 1920s Calcutta alleyway, high angle shot showing dark brick walls and cobblestones lit by a single kerosene streetlamp.",
+            "characters": []
+          },
+          {
+            "prompt": "Medium close-up of a decorative painted clay elephant statue sitting on a wooden side table inside a dimly lit traditional living room.",
+            "characters": []
+          },
+          {
+            "prompt": "Shadowy silhouette of a man breaking a clay elephant statue on cobblestones in a dark alley, fragments scattering in dim streetlight.",
+            "characters": []
+          }
+        ]
+      },
+      {
+        "narration": "हर बार एक ही जैसा हाथी चुराया जाता था और हर बार उसके टुकड़े-टुकड़े कर दिए जाते थे। लोग हँसते थे कि यह किसी पागल का काम है। फिर एक रात एक टूटे हुए हाथी के पास एक आदमी की लाश मिली, और उसके बाद किसी को हँसी नहीं आई।",
+        "shots": [
+          {
+            "prompt": "Close-up of broken painted clay fragments of an elephant statue lying scattered on muddy dark ground.",
+            "characters": []
+          },
+          {
+            "prompt": "Wide shot of a dark courtyard night scene with a lifeless body lying on cobblestones next to smashed clay fragments under pale lantern beam.",
+            "characters": [
+              "pyare_lal"
+            ]
+          },
+          {
+            "prompt": "Low angle dramatic shot of pyare_lal lying motionless on the stone ground, scattered terracotta fragments around him, dim moonlight overhead.",
+            "characters": [
+              "pyare_lal"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "जासूस विक्रम और डॉक्टर सावित्री उन दिनों कलकत्ता में थे। इंस्पेक्टर भैरव भी वहाँ आए हुए थे और वह पूरी तरह आश्वस्त थे। उन्होंने कहा, \"विक्रम बाबू, यह कोई सनकी है, जिसे हाथियों से नफ़रत है।\" विक्रम बोले, \"कोई सनकी आदमी इतने ध्यान से हर बार एक ही तरह का हाथी नहीं चुनता।\"",
+        "shots": [
+          {
+            "prompt": "Medium shot inside a warm 1920s wooden furnished room, vikram sitting attentively in an armchair holding a wooden cane.",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Medium close-up of inspector_bhairav speaking with hand gestures, looking confident in his khaki uniform and pagri turban.",
+            "characters": [
+              "inspector_bhairav"
+            ]
+          },
+          {
+            "prompt": "Over-the-shoulder shot from behind savitri, looking at vikram as he calmly shakes his head and speaks.",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "विक्रम ने टूटे हुए हाथी का एक टुकड़ा उठाया, जिसके नीचे एक कारख़ाने की मुहर लगी थी। वे दोनों बहूबाज़ार में मिट्टी और प्लास्टर के कारख़ानों की तंग गलियों में पहुँचे। कारख़ाने के मालिक ने बताया कि उस साँचे से एक साथ सिर्फ़ छह हाथी बने थे।",
+        "shots": [
+          {
+            "prompt": "Extreme close-up of vikram's fingers holding a curved terracotta clay shard, revealing a faint circular workshop seal stamped into the clay.",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Wide shot of a narrow congested street in Bowbazar Calcutta, 1923, lined with clay pottery workshops and drying pots under overcast sky.",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Medium shot inside a clay workshop filled with plaster molds, factory_owner talking to vikram and savitri while pointing at a shelf.",
+            "characters": [
+              "factory_owner",
+              "vikram",
+              "savitri"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "मालिक ने कहा, \"वे छहों हाथी अलग-अलग दुकानों पर बिके और फिर अलग-अलग घरों में गए।\" विक्रम ने पूछा, \"जिस दिन ये हाथी बने, क्या उस दिन कारख़ाने में कुछ अजीब हुआ था?\" मालिक ने याद करके बताया, \"हाँ, अगले ही दिन पुलिस ने हमारे एक कारीगर भुवन को गिरफ़्तार कर लिया था।\"",
+        "shots": [
+          {
+            "prompt": "Medium close-up of factory_owner gesturing with dust-covered hands, explaining with a thoughtful expression.",
+            "characters": [
+              "factory_owner"
+            ]
+          },
+          {
+            "prompt": "Close-up of vikram listening intently, his eyes sharp and focused as he absorbs the information.",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Flashback style shot inside the dusty clay workshop, young bhuvan looking panicked as sunlight streams through a high window.",
+            "characters": [
+              "bhuvan"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "उसने आगे बताया, \"पुलिस उसके पीछे भागती हुई आई थी। वह दौड़ता हुआ कारख़ाने में घुसा, कुछ देर रुका और फिर पकड़ा गया। उसे एक साल की सज़ा हुई थी और वह अभी पिछले हफ़्ते ही छूटा है।\" यह सुनकर विक्रम की आँखें चमक उठीं।",
+        "shots": [
+          {
+            "prompt": "Wide shot flashback of bhuvan sprinting past rows of wet clay statues into the dark back room of the workshop.",
+            "characters": [
+              "bhuvan"
+            ]
+          },
+          {
+            "prompt": "Medium flashback shot of colonial policemen apprehending bhuvan inside the workshop full of wet terracotta molds.",
+            "characters": [
+              "bhuvan"
+            ]
+          },
+          {
+            "prompt": "Close-up shot of vikram's face lighting up with keen realization in the present workshop setting.",
+            "characters": [
+              "vikram"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "मरे हुए आदमी की पहचान भुवन के पुराने साथी प्यारे लाल के रूप में हुई। उसकी जेब में भुवन की एक तस्वीर मिली थी। विक्रम बोले, \"दोनों मिलकर कुछ ढूँढ़ रहे थे और फिर किसी बात पर दोनों में झगड़ा हो गया।\"",
+        "shots": [
+          {
+            "prompt": "Close-up of a worn black-and-white portrait photograph of bhuvan resting on a dark wooden table surface.",
+            "characters": []
+          },
+          {
+            "prompt": "Medium shot of inspector_bhairav showing the photograph to vikram and savitri inside a dimly lit office room.",
+            "characters": [
+              "inspector_bhairav",
+              "vikram",
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Medium close-up of savitri examining the photograph closely through her round spectacles.",
+            "characters": [
+              "savitri"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "विक्रम ने अपनी डायरी में उन छह घरों की सूची बनाई, जिनमें से चार हाथी टूट चुके थे। उन्होंने कहा, \"अभी दो हाथी बाक़ी हैं, सावित्री, और भुवन उन तक पहुँचे बिना नहीं रुकेगा।\"",
+        "shots": [
+          {
+            "prompt": "Close-up of vikram's hands writing in a leather-bound notebook with a fountain pen, listing addresses in cursive script.",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Medium shot of vikram looking up at savitri while pointing to the notebook list under golden lamp light.",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "एक हाथी बालीगंज की एक कोठी में था और दूसरा एक बूढ़ी विधवा के घर में था। विक्रम ने कहा, \"भुवन अगली रात बालीगंज जाएगा और हम वहाँ पहले से मौजूद होंगे।\"",
+        "shots": [
+          {
+            "prompt": "Exterior wide shot of a grand colonial mansion in Ballygunge Calcutta at dusk, surrounded by lush garden trees.",
+            "characters": []
+          },
+          {
+            "prompt": "Medium shot of vikram, savitri, and inspector_bhairav standing together conferring near a horse-drawn carriage in late evening twilight.",
+            "characters": [
+              "vikram",
+              "savitri",
+              "inspector_bhairav"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "यहाँ एक पल रुककर सोचिए। छह हाथी एक ही दिन बने थे और उसी दिन पुलिस से भागता हुआ एक कारीगर कारख़ाने में घुसा था। अब जेल से छूटते ही वह उन्हीं हाथियों को तोड़ रहा है। आप बताइए कि वह क्या ढूँढ़ रहा है?",
+        "shots": [
+          {
+            "prompt": "Medium shot of vikram looking directly towards the viewer with a thoughtful, curious expression, oil lantern in hand.",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Close-up shot of a decorative wet clay elephant statue sitting on a workbench in a shadow-filled room.",
+            "characters": []
+          },
+          {
+            "prompt": "Medium shot of savitri turning to vikram with an inquiring look in her eyes.",
+            "characters": [
+              "savitri",
+              "vikram"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "उस रात सावित्री, विक्रम और भैरव बालीगंज की कोठी के अँधेरे बगीचे की झाड़ियों में छिपे थे। आधी रात के बाद एक फुर्तीली परछाईं दीवार फाँदकर आई और उसने खिड़की खोली। कुछ ही पलों में वह एक हाथी लेकर बाहर निकल आई।",
+        "shots": [
+          {
+            "prompt": "Night shot, low angle, showing dark silhouettes of vikram, savitri, and inspector_bhairav crouching behind thick garden bushes near a mansion.",
+            "characters": [
+              "vikram",
+              "savitri",
+              "inspector_bhairav"
+            ]
+          },
+          {
+            "prompt": "Wide night shot of a dark shadowy figure scaling a high stone garden wall under misty moonlight.",
+            "characters": [
+              "bhuvan"
+            ]
+          },
+          {
+            "prompt": "Medium night shot of bhuvan climbing out of a ground floor window carrying a clay elephant statue in both hands.",
+            "characters": [
+              "bhuvan"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "उस आदमी ने हाथी को बगीचे के पत्थर पर पटक दिया और टुकड़े बिखर गए। वह घुटनों पर बैठकर उन टुकड़ों को टटोलने लगा। तभी भैरव उस पर कूद पड़े और चिल्लाए, \"मैंने इसे पकड़ लिया!\" भुवन ने बहुत हाथ-पैर मारे, लेकिन तब तक उसे हथकड़ी लग चुकी थी।",
+        "shots": [
+          {
+            "prompt": "Action shot, low angle, clay elephant smashing onto garden stone pavers, shards flying into darkness.",
+            "characters": [
+              "bhuvan"
+            ]
+          },
+          {
+            "prompt": "Medium night action shot of bhuvan frantically searching among broken clay fragments on his knees.",
+            "characters": [
+              "bhuvan"
+            ]
+          },
+          {
+            "prompt": "Dramatic night action shot of inspector_bhairav tackling bhuvan to the grass while vikram steps forward holding a lantern.",
+            "characters": [
+              "inspector_bhairav",
+              "bhuvan",
+              "vikram"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "उस टूटे हुए हाथी में कुछ नहीं था और भुवन गुस्से से दाँत पीस रहा था। भैरव बोले, \"मामला ख़त्म हो गया, विक्रम बाबू, सनकी पकड़ा गया।\" विक्रम मुस्कराकर बोले, \"नहीं, इंस्पेक्टर साहब, यह मामला कल ख़त्म होगा।\"",
+        "shots": [
+          {
+            "prompt": "Close-up of bhuvan's furious face in handcuffs illuminated by lantern light, glaring angrily.",
+            "characters": [
+              "bhuvan"
+            ]
+          },
+          {
+            "prompt": "Medium shot of inspector_bhairav proudly dusting off his uniform next to the bound culprit bhuvan.",
+            "characters": [
+              "inspector_bhairav",
+              "bhuvan"
+            ]
+          },
+          {
+            "prompt": "Close-up of vikram smiling calmly and shaking his head gently under warm lantern illumination.",
+            "characters": [
+              "vikram"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "अगली सुबह विक्रम उस बूढ़ी विधवा के घर गए और उन्होंने आख़िरी हाथी को उसकी असली क़ीमत से दस गुना ज़्यादा में ख़रीद लिया। विधवा ख़ुशी से रो पड़ी। विक्रम हाथी को कपड़े में लपेटकर घर ले आए।",
+        "shots": [
+          {
+            "prompt": "Daylight shot inside a modest old house, vikram handing shiny silver coins to an elderly Indian woman sitting on a charpoy.",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Medium shot of the elderly woman smiling with tears of relief, holding silver rupees in her hands.",
+            "characters": []
+          },
+          {
+            "prompt": "Medium shot of vikram carefully wrapping the sixth intact clay elephant statue in a dark velvet cloth.",
+            "characters": [
+              "vikram"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "शाम को उन्होंने सावित्री, भैरव और कारख़ाने के मालिक को अपने कमरे में बुलाया। उन्होंने मेज़ पर एक सफ़ेद कपड़ा बिछाया और हाथी को उस पर रख दिया। फिर उन्होंने एक हथौड़ा उठाया।",
+        "shots": [
+          {
+            "prompt": "Medium wide shot of a brightly lit room in Calcutta, savitri, inspector_bhairav, and factory_owner standing around a central table covered with a white sheet.",
+            "characters": [
+              "savitri",
+              "inspector_bhairav",
+              "factory_owner",
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Medium close-up of vikram raising a heavy wooden-handled iron hammer high in his right hand over the clay elephant statue.",
+            "characters": [
+              "vikram"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "हथौड़े के एक ही वार से मिट्टी का हाथी टुकड़े-टुकड़े हो गया। उन टुकड़ों के बीच लालटेन की रोशनी में कुछ चमक उठा। वह एक बड़ा, गोल और काला मोती था।",
+        "shots": [
+          {
+            "prompt": "Action close-up of hammer striking the clay elephant, shattering it instantly into small pieces across the white cloth.",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Macro shot of a large lustrous black pearl glistening among grey clay fragments under bright yellow lantern light.",
+            "characters": []
+          }
+        ]
+      },
+      {
+        "narration": "विक्रम बोले, \"यह रतनपुर की रानी का मशहूर काला मोती है, जो एक साल पहले चोरी हुआ था।\" यह सुनकर भैरव कुर्सी से गिरते-गिरते बचे।",
+        "shots": [
+          {
+            "prompt": "Close-up of vikram picking up the glistening black pearl carefully between his index finger and thumb.",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Medium reaction shot of inspector_bhairav stumbling backward against a chair in total shock, eyes wide open.",
+            "characters": [
+              "inspector_bhairav",
+              "savitri"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "विक्रम ने समझाया, \"भुवन रानी की एक नौकरानी लक्ष्मी से प्यार करता था और उसी की मदद से उसने मोती चुराया। जब पुलिस पीछे पड़ी, तो वह कारख़ाने में घुस गया। वहाँ गीली मिट्टी के छह हाथी सूख रहे थे और उसने मोती एक हाथी के अंदर दबा दिया।\"",
+        "shots": [
+          {
+            "prompt": "Flashback medium shot of maid lakshmi secretly passing a velvet pouch to bhuvan near a royal haveli gate at dusk.",
+            "characters": [
+              "lakshmi",
+              "bhuvan"
+            ]
+          },
+          {
+            "prompt": "Flashback close-up shot of bhuvan pushing a black pearl deep into the soft damp back of a wet clay elephant statue.",
+            "characters": [
+              "bhuvan"
+            ]
+          },
+          {
+            "prompt": "Medium shot in present day room of vikram explaining calmly while gesturing with the black pearl in hand.",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "उन्होंने कहा, \"फिर वह पकड़ा गया और एक साल जेल में रहा। छूटते ही उसने उन छह हाथियों को ढूँढ़ना शुरू कर दिया। प्यारे लाल ने उसे धोखा देकर मोती ख़ुद हड़पना चाहा, इसलिए भुवन ने उसे मार डाला।\"",
+        "shots": [
+          {
+            "prompt": "Flashback shot of bhuvan looking through iron jail cell bars with a grim determined face.",
+            "characters": [
+              "bhuvan"
+            ]
+          },
+          {
+            "prompt": "Flashback night shot of bhuvan arguing heatedly with pyare_lal in a dark alley over a smashed statue.",
+            "characters": [
+              "bhuvan",
+              "pyare_lal"
+            ]
+          },
+          {
+            "prompt": "Medium shot of savitri nodding in comprehension as vikram finishes his explanation.",
+            "characters": [
+              "savitri",
+              "vikram"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "विक्रम ने कहा, \"यह मामला कारख़ाने की मुहर, एक गिरफ़्तारी की तारीख़ और छह की गिनती से सुलझा। सच हमेशा छोटी चीज़ों में छिपा होता है।\"",
+        "shots": [
+          {
+            "prompt": "Medium shot of vikram resting both hands on his brass-handled cane, looking calmly at the gathered listeners.",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Close-up of the clay seal stamp fragment sitting next to the glittering black pearl on the white cloth.",
+            "characters": []
+          }
+        ]
+      },
+      {
+        "narration": "लेकिन भुवन की जेब से एक और चीज़ मिली थी। वह एक कार्ड था, जिस पर काले कमल का निशान था और लिखा था, \"हम मोती का इंतज़ार कर रहे हैं।\" इसका मतलब था कि भुवन के पास पहले से एक ख़रीदार था।",
+        "shots": [
+          {
+            "prompt": "Close-up of a crisp white caller card on the table, bearing a stamped black lotus logo and violet handwritten Indian ink script.",
+            "characters": []
+          },
+          {
+            "prompt": "Medium shot of inspector_bhairav looking unnerved at the black lotus card on the table.",
+            "characters": [
+              "inspector_bhairav",
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Close-up of savitri picking up the black lotus card gently with her fingers to inspect it.",
+            "characters": [
+              "savitri"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "सावित्री ने वह कार्ड उठाकर सूँघा, तो उसमें से फिर केवड़े की ख़ुशबू आई। उन्होंने कहा, \"हर बार केवड़ा ही मिलता है, विक्रम, और यह इत्तफ़ाक़ नहीं हो सकता।\" विक्रम ने उनकी तरफ़ देखकर कहा, \"मुझे पता है, सावित्री।\" आपको क्या लगता है कि यह ख़ुशबू किसकी है? अपना जवाब कमेंट में लिखिए।",
+        "shots": [
+          {
+            "prompt": "Close-up of savitri lifting the black lotus card near her nose, a look of sudden tense awareness on her face.",
+            "characters": [
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Medium close-up of vikram looking steadily at savitri, his face stern and thoughtful in the warm oil lamp light.",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Dramatic close-up of the black lotus card resting on the wooden desk beside an oil lamp flame, shadowy room background.",
+            "characters": []
+          }
+        ]
+      }
+    ],
+    "clips": [
+      {
+        "start_scene": 1,
+        "end_scene": 2,
+        "hook_text": "हर रात टूटते हाथी",
+        "title": "चोर न पैसे ले जाता, न गहने... बस मिट्टी के हाथी तोड़ता | जासूस विक्रम",
+        "end_question": "उस आदमी को किसने मारा?"
+      },
+      {
+        "start_scene": 4,
+        "end_scene": 6,
+        "hook_text": "छह हाथी, एक राज़",
+        "title": "छह हाथी एक ही दिन बने... और उसी दिन एक कारीगर पकड़ा गया | जासूस विक्रम",
+        "end_question": "दोनों का कनेक्शन क्या है?"
+      },
+      {
+        "start_scene": 14,
+        "end_scene": 15,
+        "hook_text": "आख़िरी हाथी पर हथौड़ा",
+        "title": "जासूस ने आख़िरी हाथी दस गुना दाम में ख़रीदा... और हथौड़ा उठाया | जासूस विक्रम",
+        "end_question": "अंदर क्या था?"
+      },
+      {
+        "start_scene": 11,
+        "end_scene": 13,
+        "hook_text": "रात के अंधेरे का हमला",
+        "title": "बालीगंज की कोठी का चोर | जासूस विक्रम",
+        "end_question": ""
+      },
+      {
+        "start_scene": 20,
+        "end_scene": 22,
+        "hook_text": "केवड़े की खुशबू का राज़",
+        "title": "काले कमल का अगला सुराग | जासूस विक्रम",
+        "end_question": ""
+      }
+    ],
+    "episode": 19,
+    "episode_title": "छह मिट्टी के हाथी"
+  },
+  "active_clips": [
+    0,
+    1,
+    2
+  ],
+  "next_clip": 3,
+  "batch": null
+}
