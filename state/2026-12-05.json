@@ -1,0 +1,583 @@
+{
+  "date": "2026-12-05",
+  "status": "story_ready",
+  "items": {},
+  "story": {
+    "title": "राज़ों का सौदागर | जासूस विक्रम Ep 20",
+    "description": "कलकत्ता में 1923 की सर्दी में एक ख़तरनाक ब्लैकमेलर सेठ मोहनलाल कपूर लोगों की इज़्ज़त का सौदा करता है। जब राजकुमारी उमा मदद के लिए आती हैं, तो विक्रम और सावित्री एक ख़तरनाक रात का सामना करते हैं। क्या कानून से बड़ा न्याय हो सकता है? जानिए इस रहस्यमयी गाथा में।\n#JasoosVikram #HindiThriller #DetectiveStories #Mystery #1920sIndia\n\nआर्थर कॉनन डॉयल की कहानी \"The Adventure of Charles Augustus Milverton\" से प्रेरित (public domain). सभी पात्र काल्पनिक हैं।",
+    "tags": [
+      "Jasoos Vikram",
+      "Hindi Thriller",
+      "Detective Story Hindi",
+      "Mystery Story",
+      "Suspense Thriller",
+      "1920s India",
+      "Blackmail Mystery",
+      "Calcutta Stories"
+    ],
+    "logline": "In 1923 Calcutta, Detective Vikram and Savitri break into the mansion of a ruthless blackmailer to destroy incriminating letters, only to witness a deadly act of vengeance.",
+    "thumbnail_text": "राज़ों का सौदागर",
+    "thumbnail_shot": 28,
+    "thumbnail_prompt": "A smiling fat seth in a silk robe sitting before an open iron safe full of letters, firelight, two masked figures hiding behind a velvet curtain, deep red accent.",
+    "characters": [
+      {
+        "id": "vikram",
+        "name": "जासूस विक्रम",
+        "look": "Lean Indian man in his mid-30s, sharp intelligent eyes, neatly trimmed black moustache, short side-parted hair, dark navy bandhgala coat over a white kurta, grey wool shawl over one shoulder, black cane with a brass handle."
+      },
+      {
+        "id": "savitri",
+        "name": "डॉक्टर सावित्री",
+        "look": "Indian woman in her late 20s, intelligent kind face, hair in a low bun, small round spectacles, cotton sari with a dark border, brown leather doctor's bag, small notebook."
+      },
+      {
+        "id": "inspector_bhairav",
+        "name": "इंस्पेक्टर भैरव पांडे",
+        "look": "Heavy-set Indian police inspector in his late 40s, thick curled moustache, 1920s khaki police uniform with a red-and-khaki pagri turban, leather belt, short wooden baton."
+      },
+      {
+        "id": "mohanlal_kapoor",
+        "name": "सेठ मोहनलाल कपूर",
+        "look": "Heavy-set wealthy Indian blackmailer in his late 40s, round face, soft deceptive smile, silk robe, gold rings on fingers, slicked dark hair."
+      },
+      {
+        "id": "rajkumari_uma",
+        "name": "राजकुमारी उमा",
+        "look": "Young aristocratic Indian woman in her early 20s, graceful, distressed expression, fine silk saree, gold jewelry, neat braided hair."
+      },
+      {
+        "id": "veiled_woman",
+        "name": "घूँघट वाली औरत",
+        "look": "Grieving Indian widow in a dark saree with a long dark veil covering her face, slender frame, intense posture."
+      }
+    ],
+    "scenes": [
+      {
+        "narration": "शहर का सबसे ख़तरनाक आदमी कोई गुंडा नहीं था और उसके हाथ में न चाकू था, न पिस्तौल। वह एक मुस्कुराता हुआ मोटा सेठ था, जिसकी तिजोरी में पूरे कलकत्ता के राज़ बंद थे। उसका नाम सेठ मोहनलाल कपूर था।",
+        "shots": [
+          {
+            "prompt": "Medium close-up shot of mohanlal_kapoor sitting at a heavy mahogany desk, smiling deceptively, warm lamp light illuminating his round face, opulent 1920s study background",
+            "characters": [
+              "mohanlal_kapoor"
+            ]
+          },
+          {
+            "prompt": "Wide shot of a massive iron safe standing in the corner of a grand dimly lit study room in a 1920s mansion",
+            "characters": []
+          }
+        ]
+      },
+      {
+        "narration": "वह पुराने प्रेम-पत्र, पुरानी ग़लतियाँ और शर्मनाक राज़ों वाले ख़त ख़रीदता था। फिर वह उन लोगों से सौदा करता था कि या तो पैसा दो या बर्बाद हो जाओ। उसकी वजह से कितने ही घर उजड़ गए थे, लेकिन क़ानून उसका कुछ नहीं बिगाड़ सकता था।",
+        "shots": [
+          {
+            "prompt": "Close-up shot of hands wearing gold rings typing or sorting tied bundles of old letters inside a velvet-lined wooden drawer",
+            "characters": [
+              "mohanlal_kapoor"
+            ]
+          },
+          {
+            "prompt": "Medium shot of a distraught Indian gentleman sitting at a table with head in hands, warm yellow light casting dramatic shadows",
+            "characters": []
+          },
+          {
+            "prompt": "Wide shot of mohanlal_kapoor standing proudly near his desk in a rich silk robe, smiling coldly while looking at documents",
+            "characters": [
+              "mohanlal_kapoor"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "उस सर्दी में राजकुमारी उमा जासूस विक्रम और डॉक्टर सावित्री के पास आईं। अगले महीने उनकी शादी थी। कपूर के पास उनके कुछ पुराने और मासूम ख़त थे, जो उन्होंने बरसों पहले किसी को लिखे थे।",
+        "shots": [
+          {
+            "prompt": "Medium shot of rajkumari_uma sitting in Vikram's study in Banaras, looking anxious, speaking with vikram and savitri standing near her",
+            "characters": [
+              "rajkumari_uma",
+              "vikram",
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Close-up shot of rajkumari_uma's hands nervously clutching a lace handkerchief on her lap",
+            "characters": [
+              "rajkumari_uma"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "राजकुमारी ने कहा, \"उन ख़तों में कुछ ग़लत नहीं है, विक्रम बाबू, लेकिन अगर वे मेरे होने वाले पति के परिवार तक पहुँचे, तो मेरी शादी टूट जाएगी।\" कपूर ने इतनी बड़ी रक़म माँगी थी, जो राजकुमारी के पास थी ही नहीं।",
+        "shots": [
+          {
+            "prompt": "Close-up shot of rajkumari_uma looking tearfully at Vikram, moonlight mixed with oil lamp glow on her face",
+            "characters": [
+              "rajkumari_uma"
+            ]
+          },
+          {
+            "prompt": "Over-the-shoulder shot from behind vikram listening attentively while leaning on his black brass-handled cane",
+            "characters": [
+              "vikram",
+              "rajkumari_uma"
+            ]
+          },
+          {
+            "prompt": "Medium shot of savitri sitting nearby with a small notebook, looking deeply sympathetic towards rajkumari_uma",
+            "characters": [
+              "savitri",
+              "rajkumari_uma"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "उसी शाम कपूर ख़ुद विक्रम से मिलने आया। उसने रेशमी कुर्ता पहना था, उसका गोल चेहरा मुस्कुरा रहा था और उसकी आवाज़ बेहद नरम थी। उसने कहा, \"विक्रम जी, मैं तो बस एक व्यापारी हूँ, जिसके पास माल है और उसका दाम है।\" उसकी मुस्कान देखकर सावित्री की रीढ़ में ठंड दौड़ गई।",
+        "shots": [
+          {
+            "prompt": "Wide shot of mohanlal_kapoor entering Vikram's sitting room, walking calmly with a polite smirking smile",
+            "characters": [
+              "mohanlal_kapoor",
+              "vikram",
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Medium close-up shot of mohanlal_kapoor sitting smoothly, hands folded, soft evil grin on his face",
+            "characters": [
+              "mohanlal_kapoor"
+            ]
+          },
+          {
+            "prompt": "Close-up shot of savitri watching mohanlal_kapoor with visible unease and disapproval through her round glasses",
+            "characters": [
+              "savitri"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "विक्रम ने कम रक़म की पेशकश की, तो कपूर हँसकर बोला, \"मैं एक पैसा कम नहीं लूँगा। और अगर आप सोच रहे हों, तो वे ख़त मेरी जेब में नहीं हैं।\" वह उठा, झुककर सलाम किया और चला गया। विक्रम बोले, \"इस आदमी से बात करने का फ़ायदा नहीं है, हमें सीधे उसकी तिजोरी तक जाना होगा।\"",
+        "shots": [
+          {
+            "prompt": "Medium shot of vikram offering a check or cash on a table, calm and steady gaze fixed on mohanlal_kapoor",
+            "characters": [
+              "vikram",
+              "mohanlal_kapoor"
+            ]
+          },
+          {
+            "prompt": "Close-up shot of mohanlal_kapoor chuckling arrogantly, shaking his head gently",
+            "characters": [
+              "mohanlal_kapoor"
+            ]
+          },
+          {
+            "prompt": "Wide shot of mohanlal_kapoor bowing slightly and walking out the doorway into the corridor",
+            "characters": [
+              "mohanlal_kapoor",
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Medium shot of vikram standing with his cane, turning to savitri with a sharp, determined look",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "अगले पूरे हफ़्ते विक्रम ग़ायब रहे। जब वह लौटे, तो उन्होंने हँसते हुए बताया, \"मैं गैस-लैंप ठीक करने वाला रामू बनकर कपूर की कोठी में काम कर रहा था, और मेरी कपूर की नौकरानी से सगाई हो गई है।\" यह सुनकर सावित्री की चाय गले में अटक गई।",
+        "shots": [
+          {
+            "prompt": "Medium shot of vikram disguised as a simple 1920s gas-lamp repairer carrying tools near a grand mansion courtyard",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Medium shot of vikram back in his normal navy bandhgala coat sitting in his study, telling the story with a dry smile",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Close-up shot of savitri coughing in shock, holding a teacup mid-air, wide-eyed look at Vikram",
+            "characters": [
+              "savitri"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "सावित्री ने कहा, \"विक्रम, यह तो धोखा है!\" विक्रम बोले, \"हाँ, सावित्री, लेकिन उसकी कोठी का नक़्शा मुझे उसी से मिला है। तुम फ़िक्र मत करो, उसका एक पुराना प्रेमी है, जो मुझसे कहीं बेहतर है।\" सावित्री को यह बात बिल्कुल पसंद नहीं आई, लेकिन उन्होंने कुछ नहीं कहा।",
+        "shots": [
+          {
+            "prompt": "Medium close-up of savitri sternly pointing out her concern to vikram",
+            "characters": [
+              "savitri",
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Close-up shot of vikram unrolling a hand-drawn blueprint of a mansion on the wooden desk, chuckling slightly",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Medium shot of savitri crossing her arms, looking unconvinced but listening intently",
+            "characters": [
+              "savitri"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "उस रात वे दोनों नक़ाब पहनकर अलीपुर की उस आलीशान कोठी में घुसे। बाहर बर्फ़ीली हवा चल रही थी और विक्रम अपने औज़ारों से काँच की खिड़की खोल रहे थे। सावित्री का दिल इतनी ज़ोर से धड़क रहा था कि उन्हें डर था कि कोई उसे सुन लेगा।",
+        "shots": [
+          {
+            "prompt": "Wide exterior shot of a magnificent 1920s Alipore mansion at night under foggy, chilly weather conditions",
+            "characters": []
+          },
+          {
+            "prompt": "Medium close-up shot of dark masked figures, vikram using small metal lock-picking tools on a glass window frame",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Close-up of savitri wearing a dark mask, looking around tensely in the dark shadows outside the window",
+            "characters": [
+              "savitri"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "कपूर के कमरे में एक बड़ी हरी तिजोरी थी, जिसे विक्रम ने बीस मिनट में खोल लिया। अंदर ख़तों के बंडल रखे थे और हर बंडल पर किसी का नाम लिखा था। तभी बाहर से क़दमों की आवाज़ आई और वे दोनों मख़मली पर्दों के पीछे छिप गए।",
+        "shots": [
+          {
+            "prompt": "Medium shot of masked vikram kneeling in front of a heavy green iron safe, turning the dial precisely",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Close-up view of the safe door swinging open to reveal organized stacks of paper bundles tied with ribbon",
+            "characters": []
+          },
+          {
+            "prompt": "Wide shot of vikram and savitri quickly stepping behind heavy dark velvet curtains as heavy footsteps approach outside",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "यहाँ एक पल रुककर सोचिए। कमरे में दो नक़ाबपोश थे, तिजोरी खुली पड़ी थी और सामने ख़ुद कपूर आ रहा था। क्या क़ानून तोड़कर किसी बेगुनाह की इज़्ज़त बचाना सही था? अगर आप विक्रम की जगह होते, तो क्या करते? अपना जवाब कमेंट में लिखिए।",
+        "shots": [
+          {
+            "prompt": "Silhouetted shot of vikram and savitri peering cautiously through a slit in the dark velvet curtains",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Wide shot of the dimly lit luxury room, open safe visible, moonlight filtering through window, low dramatic angle",
+            "characters": []
+          },
+          {
+            "prompt": "Medium shot of the doorway of the study as a shadow of a heavy-set man falls across the carpet",
+            "characters": []
+          }
+        ]
+      },
+      {
+        "narration": "कपूर अंदर आया और कुर्सी पर बैठकर उसने सिगार जलाया। वह किसी का इंतज़ार कर रहा था और पर्दे की झिरी से वे दोनों सब कुछ देख रहे थे। फिर दरवाज़ा धीरे से खुला और घूँघट में एक औरत अंदर आई।",
+        "shots": [
+          {
+            "prompt": "Medium shot of mohanlal_kapoor walking into the room, sitting at his desk and lighting a cigar with a small match flash",
+            "characters": [
+              "mohanlal_kapoor"
+            ]
+          },
+          {
+            "prompt": "Point of view shot through curtain slit showing mohanlal_kapoor puffing smoke comfortably",
+            "characters": [
+              "mohanlal_kapoor"
+            ]
+          },
+          {
+            "prompt": "Wide shot of the room door creaking open as veiled_woman enters silently wrapped in a dark saree and heavy veil",
+            "characters": [
+              "veiled_woman",
+              "mohanlal_kapoor"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "कपूर मुस्कराकर बोला, \"क्या आप अपनी मालकिन के ख़त ख़रीदने आई हैं?\" उस औरत ने अपना घूँघट उठाया, तो कपूर का चेहरा सफ़ेद पड़ गया। उसके मुँह से बस इतना निकला, \"तुम यहाँ कैसे आईं?\"",
+        "shots": [
+          {
+            "prompt": "Medium shot of mohanlal_kapoor smiling smugly from his chair, speaking towards veiled_woman",
+            "characters": [
+              "mohanlal_kapoor",
+              "veiled_woman"
+            ]
+          },
+          {
+            "prompt": "Close-up shot of veiled_woman lifting her veil, exposing a pale, determined face with fierce, tear-filled eyes, causing mohanlal_kapoor to gasp",
+            "characters": [
+              "veiled_woman",
+              "mohanlal_kapoor"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "औरत ने कहा, \"तुमने मेरे पति के ख़त छापे थे और वह शर्म से मर गए। मैं हर रोज़ उनकी तस्वीर के आगे मरती रही हूँ।\" उसके हाथ में कुछ चमका और वह बोली, \"अब तुम्हारी बारी है।\"",
+        "shots": [
+          {
+            "prompt": "Close-up shot of veiled_woman speaking with deep sorrow and cold anger, moonlight hitting her face",
+            "characters": [
+              "veiled_woman"
+            ]
+          },
+          {
+            "prompt": "Detail close-up shot of veiled_woman's hand raising a small metallic object glistening under the lamp glow",
+            "characters": [
+              "veiled_woman"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "कमरे में एक के बाद एक कई तेज़ चमकें हुईं और सावित्री ने अपनी आँखें बंद कर लीं। जब उन्होंने आँखें खोलीं, तब कपूर कुर्सी से फ़र्श पर लुढ़क चुका था। वह औरत बिना पीछे देखे वहाँ से चली गई।",
+        "shots": [
+          {
+            "prompt": "Silhouette shot behind curtains as bright flashes of light illuminate the room dark walls dramatically",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Wide shot of the study room floor with a fallen chair and low shadows, veiled_woman walking out silently through the doorway",
+            "characters": [
+              "veiled_woman"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "विक्रम पर्दे के पीछे से निकले, लेकिन उन्होंने कपूर की ओर नहीं देखा। वह सीधे तिजोरी तक गए और ख़तों के सारे बंडल उठाकर एक-एक करके जलती हुई अँगीठी में झोंक दिए। सैकड़ों लोगों के राज़ वहीं राख हो गए।",
+        "shots": [
+          {
+            "prompt": "Medium shot of masked vikram stepping out from behind curtains, walking directly to the open safe without looking down",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Close-up shot of vikram throwing stacks of letter bundles into a crackling fireplace, firelight reflecting in his sharp eyes",
+            "characters": [
+              "vikram"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "तभी पूरी कोठी जाग उठी और नौकर दौड़ते हुए आने लगे। विक्रम और सावित्री खिड़की से कूदे, बगीचे में भागे और उन्होंने दीवार फाँद ली। एक चौकीदार ने सावित्री का टख़ना पकड़ लिया, लेकिन उन्होंने झटका देकर ख़ुद को छुड़ा लिया और वे दोनों अँधेरे में ग़ायब हो गए।",
+        "shots": [
+          {
+            "prompt": "Wide shot of two masked figures jumping out of a low window into a dark misty garden area",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Action close-up of a guard hand catching savitri ankle at the brick garden wall and savitri kicking free",
+            "characters": [
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Wide shot of vikram and savitri running into the night shadows outside the estate perimeter",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "अगली सुबह इंस्पेक्टर भैरव विक्रम के कमरे में आए। उन्होंने कहा, \"विक्रम बाबू, कल रात कपूर का क़त्ल हो गया और वहाँ दो नक़ाबपोश चोर भी देखे गए। उनमें से एक का क़द बिल्कुल आपके जितना था। क्या आप इस मामले में मेरी मदद करेंगे?\"",
+        "shots": [
+          {
+            "prompt": "Medium shot of inspector_bhairav entering Vikram's Banaras room in full uniform, looking flustered and suspicious",
+            "characters": [
+              "inspector_bhairav",
+              "vikram",
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Close-up shot of inspector_bhairav measuring vikram with his eyes while speaking and holding his wooden baton",
+            "characters": [
+              "inspector_bhairav",
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Medium shot of vikram sipping tea calmly at his desk with a straight poker face",
+            "characters": [
+              "vikram"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "विक्रम ने बिल्कुल गंभीर चेहरे से कहा, \"माफ़ कीजिए, इंस्पेक्टर साहब, इस बार मेरी हमदर्दी अपराधियों के साथ है।\" भैरव कुछ समझे बिना चले गए। सावित्री ने अपनी हँसी बड़ी मुश्किल से रोकी।",
+        "shots": [
+          {
+            "prompt": "Close-up shot of vikram looking steadily at Inspector Bhairav with a grave, unblinking expression",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Medium close-up of savitri turning her face away slightly to hide a suppressed smile behind her notebook",
+            "characters": [
+              "savitri"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "विक्रम ने कहा, \"इस मामले में बस एक मुस्कान, एक तिजोरी और एक घूँघट था। कभी-कभी न्याय क़ानून से बड़ा होता है। सच हमेशा छोटी चीज़ों में छिपा होता है।\" राजकुमारी उमा की शादी धूमधाम से हुई।",
+        "shots": [
+          {
+            "prompt": "Medium shot of vikram holding his brass-handled cane, speaking thoughtfully near the window",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Wide beautiful shot of a traditional Indian wedding celebration in a brightly lit grand courtyard with decorations",
+            "characters": [
+              "rajkumari_uma"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "लेकिन एक बंडल नहीं जला था, क्योंकि विक्रम ने उसे अपनी जेब में रख लिया था। घर आकर उन्होंने उसे खोला। उसमें बैंगनी स्याही से लिखा और काले कमल की मुहर लगा हुआ एक आदेश था, जिसमें कपूर से कहा गया था कि वह विक्रम पर नज़र रखे।",
+        "shots": [
+          {
+            "prompt": "Medium shot of vikram pulling a single unburnt document from his navy coat pocket in his room",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Close-up shot of a paper written in violet ink with a distinct left-handed slant and a dark wax seal shaped like a black lotus",
+            "characters": []
+          },
+          {
+            "prompt": "Close-up of savitri leaning forward in shock as she spots the black lotus seal",
+            "characters": [
+              "savitri"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "कपूर काले कमल का जासूस था। विक्रम ने उस लिखावट को देर तक देखा और कहा, \"देखो, सावित्री, सारे अक्षर पीछे की ओर झुके हुए हैं। यह किसी बाएँ हाथ से लिखने वाले की लिखावट है।\" क्या आपको याद है कि इस कहानी में अब तक किसने बाएँ हाथ से कुछ लिखा था? अपना जवाब कमेंट में लिखिए।",
+        "shots": [
+          {
+            "prompt": "Close-up shot of vikram examining the violet handwriting closely under a bright magnifying glass",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Medium close-up of vikram pointing at the left-tilted violet letters while speaking to savitri",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Close-up of savitri looking contemplative, trying to remember previous clues",
+            "characters": [
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Mysterious atmospheric close-up shot of the violet-ink letter with the black lotus seal resting on Vikram's wooden desk under warm oil lamp lighting",
+            "characters": []
+          }
+        ]
+      }
+    ],
+    "clips": [
+      {
+        "start_scene": 1,
+        "end_scene": 2,
+        "hook_text": "शहर का सबसे ख़तरनाक आदमी",
+        "title": "न चाकू, न पिस्तौल... फिर भी शहर का सबसे ख़तरनाक आदमी | जासूस विक्रम",
+        "end_question": "क्या आपने ऐसा विलेन कभी देखा?"
+      },
+      {
+        "start_scene": 7,
+        "end_scene": 8,
+        "hook_text": "जासूस की नक़ली सगाई!",
+        "title": "केस के लिए विक्रम ने नौकरानी से सगाई कर ली! | जासूस विक्रम",
+        "end_question": "क्या ये सही था?"
+      },
+      {
+        "start_scene": 12,
+        "end_scene": 14,
+        "hook_text": "घूँघट वाली औरत",
+        "title": "पर्दे के पीछे छिपे जासूस... और कमरे में आई घूँघट वाली औरत | जासूस विक्रम",
+        "end_question": "आगे क्या हुआ?"
+      },
+      {
+        "start_scene": 16,
+        "end_scene": 19,
+        "hook_text": "सैकड़ों राज़ राख हो गए!",
+        "title": "विक्रम का अनोखा इंसाफ़ | जासूस विक्रम",
+        "end_question": "क्या विक्रम ने सही किया?"
+      },
+      {
+        "start_scene": 21,
+        "end_scene": 22,
+        "hook_text": "काले कमल का नया सुराग!",
+        "title": "बैंगनी स्याही का भयानक राज़ | जासूस विक्रम",
+        "end_question": "बाएँ हाथ से किसने लिखा था?"
+      }
+    ],
+    "episode": 20,
+    "episode_title": "राज़ों का सौदागर"
+  },
+  "active_clips": [
+    0,
+    1,
+    2
+  ],
+  "next_clip": 3,
+  "batch": null
+}

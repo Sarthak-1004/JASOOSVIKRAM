@@ -1,5 +1,5 @@
 {
- "next": 20,
+ "next": 21,
  "done": [
   {
    "n": 1,
@@ -95,6 +95,11 @@
    "n": 19,
    "title": "छह मिट्टी के हाथी",
    "summary": "In 1923 Calcutta, Detective Vikram investigates a bizarre series of break-ins where identical clay elephant statues are smashed, leading to a murder and the hunt for a stolen black pearl."
+  },
+  {
+   "n": 20,
+   "title": "राज़ों का सौदागर",
+   "summary": "In 1923 Calcutta, Detective Vikram and Savitri break into the mansion of a ruthless blackmailer to destroy incriminating letters, only to witness a deadly act of vengeance."
   }
  ]
 }
