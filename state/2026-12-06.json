@@ -1,0 +1,594 @@
+{
+  "date": "2026-12-06",
+  "status": "story_ready",
+  "items": {},
+  "story": {
+    "title": "तीन गिलासों का झूठ | जासूस विक्रम Ep 21",
+    "description": "दार्जिलिंग के एक सुनसान चाय बाग़ान के बंगले में राजा बहादुर की हत्या हो जाती है। रानी का दावा है कि तीन चोरों ने यह क़त्ल किया, लेकिन मेज़ पर रखे तीन गिलास एक अजीब राज़ बयाँ करते हैं। जासूस विक्रम कैसे सुलझाएंगे इस मर्डर मिस्ट्री को?\n\n#JasoosVikram #HindiKahaniya #ThrillerStory #DetectiveVikram #DarjeelingMystery\n\nआर्थर कॉनन डॉयल की कहानी \"The Adventure of the Abbey Grange\" से प्रेरित (public domain). सभी पात्र काल्पनिक हैं।",
+    "tags": [
+      "jasoos vikram",
+      "hindi kahaniya",
+      "hindi detective stories",
+      "suspense thriller hindi",
+      "darjeeling mystery",
+      "historical mystery",
+      "hindi audio story",
+      "crime thriller"
+    ],
+    "logline": "In a stormy Darjeeling tea bungalow, a cruel raja is murdered and his bound wife claims three burglars did it, but Detective Vikram spots a discrepancy in three wine glasses that unravels a tragic secret.",
+    "thumbnail_text": "तीन गिलासों का झूठ",
+    "thumbnail_shot": 16,
+    "thumbnail_prompt": "Three wine glasses on a dark table in a storm-lit bungalow, one glass with dark sediment, a frightened young queen tied to a carved chair in the background, deep red accent.",
+    "characters": [
+      {
+        "id": "vikram",
+        "name": "जासूस विक्रम",
+        "look": "Lean Indian man in his mid-30s, sharp intelligent eyes, neatly trimmed black moustache, short side-parted hair, dark navy bandhgala coat over a white kurta, grey wool shawl over one shoulder, carrying a black cane with a brass handle."
+      },
+      {
+        "id": "savitri",
+        "name": "डॉक्टर सावित्री",
+        "look": "Indian woman in her late 20s, intelligent kind face, hair in a low bun, small round spectacles, simple warm cotton sari with a dark border, brown leather doctor's bag."
+      },
+      {
+        "id": "narendra_singh",
+        "name": "राजा बहादुर नरेंद्र सिंह",
+        "look": "Portly Indian nobleman in his late 40s, haughty expression, heavy jaw, dark brocade achkan with untied silk collar, disheveled appearance."
+      },
+      {
+        "id": "meenakshi",
+        "name": "रानी मीनाक्षी",
+        "look": "Beautiful young Indian woman in her early 20s, pale face, terrified dark eyes, wearing an elegant emerald silk sari, faint dark bruises visible on wrists, distraught expression."
+      },
+      {
+        "id": "phoolmati",
+        "name": "फूलमती",
+        "look": "Elderly Indian nursemaid around 60, weathered wrinkled face, loyal piercing eyes, grey hair covered in a rough white cotton dupatta."
+      },
+      {
+        "id": "arvind_rao",
+        "name": "कैप्टन अरविंद राव",
+        "look": "Tall, broad-shouldered Indian mariner in his early 30s, sun-bronzed skin, rugged square jaw, clean-shaven, thick wavy black hair, wearing a dark wool naval double-breasted pea coat."
+      }
+    ],
+    "scenes": [
+      {
+        "narration": "वह एक तूफ़ानी रात थी, जब दार्जिलिंग के एक चाय बाग़ान के बंगले में राजा बहादुर नरेंद्र सिंह अँगीठी के पास मरे हुए पड़े थे। उनकी जवान रानी मीनाक्षी एक नक़्क़ाशीदार कुर्सी से रस्सी से बँधी हुई थीं।",
+        "shots": [
+          {
+            "prompt": "Colonial bungalow living room during a storm, thunder outside the tall bay window, Raja Narendra Singh lying motionless on the Persian rug beside a roaring stone fireplace, wide establishing shot, cold dramatic lighting.",
+            "characters": [
+              "narendra_singh"
+            ]
+          },
+          {
+            "prompt": "Medium shot of young Rani Meenakshi tied securely with thick cord to an ornate carved wooden armchair, her emerald sari crumpled, weeping silently in terror, warm flickering light from the fireplace.",
+            "characters": [
+              "meenakshi"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "रानी ने काँपती आवाज़ में बताया कि तीन चोर खिड़की से घुसे थे और जब राजा ने विरोध किया, तो उन्होंने अँगीठी की छड़ से उन्हें मार डाला। मेज़ पर शराब के तीन गिलास रखे थे। वहाँ तीन चोर थे, तीन गिलास थे और एक झूठ भी था।",
+        "shots": [
+          {
+            "prompt": "Close-up of Rani Meenakshi, tears streaming down her pale cheeks, speaking frantically while looking down towards the fireplace, shadows dancing across her face.",
+            "characters": [
+              "meenakshi"
+            ]
+          },
+          {
+            "prompt": "Over-the-shoulder shot from Rani Meenakshi towards the wooden dining table, where an opened wine bottle and three crystal wine glasses sit illuminated by lantern light.",
+            "characters": [
+              "meenakshi"
+            ]
+          },
+          {
+            "prompt": "Macro shot of three crystal wine glasses filled with deep red port wine standing side-by-side on dark mahogany wood, cold blue lightning flashing behind.",
+            "characters": []
+          }
+        ]
+      },
+      {
+        "narration": "उस सर्दी में जासूस विक्रम और डॉक्टर सावित्री दार्जिलिंग में थे, जब पुलिस ने विक्रम को बुलाया। आसपास के बंगलों में एक गिरोह पहले भी चोरियाँ कर चुका था, इसलिए पुलिस को कोई शक नहीं था। पुलिस वालों ने कहा, \"यह उसी गिरोह का काम है, विक्रम बाबू।\"",
+        "shots": [
+          {
+            "prompt": "Detective Vikram in his navy bandhgala and wool shawl alongside Dr Savitri holding her brown medical bag, entering the misty colonial bungalow porch as mountain rain pours down, low angle, lantern glow.",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Inside the high-ceilinged bungalow study, a local police sub-inspector in khaki uniform gesturing confidently towards the ransacked open drawers while talking to Detective Vikram, medium shot.",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Dr Savitri inspecting the scene quietly near the doorway while Vikram listens with a calm, analytical expression, soft indoor gas lamp illumination.",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "रानी की बूढ़ी और वफ़ादार दाई फूलमती ने बताया कि राजा शराबी और ज़ालिम थे। उसने कहा, \"वह रानी के गहने तक जुए में हार जाते थे और नशे में उन पर हाथ उठाते थे। आप रानी की बाँहों पर नील के निशान देख लीजिए।\" यह सुनकर रानी ने अपनी बाँहें दुपट्टे में छिपा लीं।",
+        "shots": [
+          {
+            "prompt": "Elderly maid Phoolmati in a white cotton veil standing beside Rani Meenakshi's chair, hands clenched in fierce protective anger as she speaks to the investigators, medium close-up.",
+            "characters": [
+              "phoolmati",
+              "meenakshi"
+            ]
+          },
+          {
+            "prompt": "Close-up of Rani Meenakshi's slender arm showing dark purple finger-shaped bruises against her fair skin, trembling visibly in dim room light.",
+            "characters": [
+              "meenakshi"
+            ]
+          },
+          {
+            "prompt": "Medium shot of Rani Meenakshi quickly pulling the silk pallu of her emerald sari over her bruised arm, looking away with shame and sorrow.",
+            "characters": [
+              "meenakshi"
+            ]
+          },
+          {
+            "prompt": "Detective Vikram observing the Rani's reaction with sharp, contemplative eyes while Dr Savitri watches with deep medical empathy.",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "विक्रम ने कमरा, गिलास और रस्सी देखी और फिर बोले, \"सब ठीक लगता है, यह गिरोह का ही काम है।\" इसके बाद वे दोनों स्टेशन की ओर चल पड़े। सावित्री हैरान थीं कि विक्रम इतनी जल्दी कैसे मान गए।",
+        "shots": [
+          {
+            "prompt": "Detective Vikram kneeling by the table, examining the three wine glasses and the frayed severed cord on the floor with his brass-handled cane beside him, low angle shot.",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Exterior mist-laden Darjeeling hill road, Detective Vikram and Dr Savitri walking with umbrellas towards a distant hill railway station, wide atmospheric shot.",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Medium shot of Dr Savitri looking quizzically at Detective Vikram under a black umbrella, her expression puzzled and unconvinced by his hasty conclusion.",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "ट्रेन चल पड़ी और विक्रम खिड़की से बाहर घूरते रहे। अचानक वह उठे और उन्होंने ज़ंजीर खींच दी, जिससे ट्रेन चीख़ती हुई रुक गई। उन्होंने कहा, \"सावित्री, नीचे उतरो! मैं बेवकूफ़ था, क्योंकि मैंने उन गिलासों पर ध्यान नहीं दिया!\"",
+        "shots": [
+          {
+            "prompt": "Interior of vintage 1920s narrow-gauge wooden train carriage, Detective Vikram staring pensively out of the fog-covered glass window as pine trees blur past.",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Dramatic close-up of Detective Vikram's hand reaching up and pulling the brass emergency alarm chain inside the train compartment, sudden tension.",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Medium shot of Detective Vikram grabbing his walking stick and turning urgently to startled Dr Savitri amidst escaping steam, wide-eyed realization on his face.",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "वे दोनों बंगले में लौट आए। विक्रम ने तीनों गिलास रोशनी में उठाकर कहा, \"देखो, तीनों में शराब के निशान हैं। लेकिन नीचे बैठने वाली गाद, जिसे तलछट कहते हैं, सिर्फ़ एक गिलास में है।\"",
+        "shots": [
+          {
+            "prompt": "Detective Vikram and Dr Savitri back in the bungalow study, Vikram holding up two crystal wine glasses directly against the yellow flame of an oil lamp, side view.",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Extreme close-up of the bottoms of three crystal glasses side by side: two bases are crystal clear with ruby red liquid, while one base shows thick dark grainy sediment, lit from behind.",
+            "characters": []
+          }
+        ]
+      },
+      {
+        "narration": "विक्रम ने समझाया, \"अगर तीन लोगों ने एक ही बोतल से पिया होता, तो तलछट आख़िरी गिलास में होता। यहाँ किसी ने एक गिलास की बची हुई शराब बाक़ी दो गिलासों में डाली है, ताकि ऐसा लगे कि तीन लोग पी रहे थे।\"",
+        "shots": [
+          {
+            "prompt": "Medium shot of Detective Vikram demonstrating with one glass, tilting it over another, his face intense and sharp as he explains the physical deduction to Dr Savitri.",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Close-up of Dr Savitri adjusting her small round spectacles, looking intently at the crystal glasses on the wooden table, understanding dawning on her face.",
+            "characters": [
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Overhead shot of the three glasses and the vintage wine bottle on the polished wood surface, casting long distorted shadows under candlelight.",
+            "characters": []
+          }
+        ]
+      },
+      {
+        "narration": "फिर विक्रम ने कुर्सी पर चढ़कर घंटी की रस्सी देखी, जो बहुत ऊँचाई से काटी गई थी। उन्होंने कहा, \"रस्सी काटने वाला बहुत लंबा था। इसकी गाँठ भी देखो, यह जहाज़ियों वाली गाँठ है, और ऐसी गाँठ सिर्फ़ एक मल्लाह बाँधता है।\"",
+        "shots": [
+          {
+            "prompt": "Detective Vikram standing on a sturdy wooden chair, inspecting the high ceiling beam where a severed velvet bell-pull cord hangs, medium shot looking upward.",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Close-up of Detective Vikram's fingers examining the intricate knot tied into the cut cord, showing a distinctive maritime sailor's knot, detailed object shot.",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Low angle of Detective Vikram looking down from the chair toward Dr Savitri, his cane resting against the wall, pointing at the nautical knot with certainty.",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "यहाँ एक पल रुककर सोचिए। गिलास तीन थे, लेकिन तलछट सिर्फ़ एक में था। रस्सी ऊँचाई से कटी थी और उस पर एक मल्लाह की गाँठ लगी थी। क्या आपने गड़बड़ पकड़ ली? रानी झूठ क्यों बोल रही थीं?",
+        "shots": [
+          {
+            "prompt": "Split screen or montage frame: on the left, the three wine glasses with differing sediment; on the right, the high-cut cord with the sailor's knot, atmospheric sepia-toned lighting.",
+            "characters": []
+          },
+          {
+            "prompt": "Cinematic close-up of Detective Vikram turning his gaze directly toward the camera, one eyebrow raised in analytical challenge, shadowy room background.",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Silhouette shot of Rani Meenakshi sitting motionless in her chair through a frosted glass door, mystery and suspense implied.",
+            "characters": [
+              "meenakshi"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "विक्रम ने कलकत्ता तार भेजा, जिसका जवाब जल्दी ही आ गया। कुछ दिन पहले एक जहाज़ का अफ़सर, कैप्टन अरविंद राव, दार्जिलिंग आया था, जो लंबा और ताक़तवर था। बरसों पहले, जब रानी मीनाक्षी कुँवारी थीं, तब वह उनसे प्यार करता था।",
+        "shots": [
+          {
+            "prompt": "A Darjeeling telegraph office counter, brass telegraph key in operation, paper ticker tape streaming through clerk's hands, 1920s period setting, medium shot.",
+            "characters": []
+          },
+          {
+            "prompt": "Detective Vikram reading an open telegram slip under a street lamp in the fog, Dr Savitri standing nearby holding her umbrella, close-up.",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "A warm nostalgic flashback portrait frame: handsome young Captain Arvind Rao in merchant navy uniform standing near young Rani Meenakshi in a garden, soft edges and gentle sepia lighting.",
+            "characters": [
+              "arvind_rao",
+              "meenakshi"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "विक्रम और सावित्री ने कैप्टन अरविंद को एक छोटे होटल में ढूँढ़ निकाला। उसने विक्रम को देखा और बिना डरे कहा, \"आप सब जानते हैं। मुझे पता था कि कोई न कोई ज़रूर जान जाएगा।\" उसकी आवाज़ में कोई पछतावा नहीं था।",
+        "shots": [
+          {
+            "prompt": "Narrow wooden corridor of a modest hillside inn, Detective Vikram and Dr Savitri confronting tall, broad-shouldered Captain Arvind Rao standing in the open doorway, medium shot.",
+            "characters": [
+              "vikram",
+              "savitri",
+              "arvind_rao"
+            ]
+          },
+          {
+            "prompt": "Close-up of Captain Arvind Rao in his dark naval coat, calm and unyielding expression, steady unflinching dark eyes, soft lantern glow on his rugged face.",
+            "characters": [
+              "arvind_rao"
+            ]
+          },
+          {
+            "prompt": "Over-the-shoulder shot from behind Captain Arvind Rao looking at Detective Vikram, who stands relaxed with both hands resting on his brass-handled cane.",
+            "characters": [
+              "arvind_rao",
+              "vikram"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "अरविंद ने बताया, \"उस रात मैं बस मीनाक्षी को एक बार देखने आया था और फूलमती ने मुझे अंदर आने दिया। तभी राजा शराब में धुत्त होकर आ गया और उसने मेरे सामने मीनाक्षी पर हाथ उठाया। फिर वह अपनी छड़ी लेकर मुझ पर झपटा।\"",
+        "shots": [
+          {
+            "prompt": "Flashback scene: Captain Arvind Rao entering the dim bungalow study through French doors, met quietly by elderly Phoolmati, dramatic shadows.",
+            "characters": [
+              "arvind_rao",
+              "phoolmati"
+            ]
+          },
+          {
+            "prompt": "Flashback scene: Drunken Raja Narendra Singh barging into the room with an enraged expression, raising a heavy silver-topped walking cane menacingly, dynamic low angle.",
+            "characters": [
+              "narendra_singh"
+            ]
+          },
+          {
+            "prompt": "Flashback scene: Raja Narendra Singh striking Rani Meenakshi across the shoulder as Captain Arvind steps forward between them with clenched fists, high tension.",
+            "characters": [
+              "narendra_singh",
+              "meenakshi",
+              "arvind_rao"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "उसने कहा, \"मैंने अँगीठी की छड़ उठाई और अपने बचाव में बस एक वार किया। वह गिरा और फिर नहीं उठा। मैं ख़ुद पुलिस के पास जाता, विक्रम बाबू, लेकिन मीनाक्षी ने कहा कि रस्सी बाँधो, गिलास सजाओ और चोरों की कहानी बना दो।\"",
+        "shots": [
+          {
+            "prompt": "Flashback: Captain Arvind Rao in a desperate struggle gripping a heavy iron fireplace poker to parry the Raja's blow, shadowy silhouette action against the glowing fireplace.",
+            "characters": [
+              "arvind_rao",
+              "narendra_singh"
+            ]
+          },
+          {
+            "prompt": "Flashback: Raja Narendra Singh falling onto the thick rug beside the hearth, while horrified Rani Meenakshi clings desperately to Captain Arvind's arm, pleading with him.",
+            "characters": [
+              "narendra_singh",
+              "meenakshi",
+              "arvind_rao"
+            ]
+          },
+          {
+            "prompt": "Back in the hotel room, Captain Arvind Rao sitting on a plain wooden chair, hands clasped together, recounting the night with solemn honesty, medium close-up.",
+            "characters": [
+              "arvind_rao"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "अरविंद बोला, \"मैंने रस्सी काटी, उन्हें बाँधा और अपनी आदत वाली गाँठ लगा दी। गिलास फूलमती ने सजाए और फिर मैं वहाँ से चला गया।\" कमरे में सन्नाटा था और बाहर बारिश हो रही थी।",
+        "shots": [
+          {
+            "prompt": "Flashback detail: Captain Arvind's weathered hands hurriedly securing Rani Meenakshi to the carved chair with the distinct knotted nautical rope, her eyes filled with frantic love.",
+            "characters": [
+              "arvind_rao",
+              "meenakshi"
+            ]
+          },
+          {
+            "prompt": "Quiet hotel room scene, Detective Vikram, Dr Savitri, and Captain Arvind sitting in tense silence as rain patters heavily against the glass windowpane, wide shot.",
+            "characters": [
+              "vikram",
+              "savitri",
+              "arvind_rao"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "विक्रम बहुत देर तक चुप रहे और फिर बोले, \"सावित्री, आज तुम जूरी हो और अदालत यहीं लगेगी। अभियुक्त ने एक ज़ालिम आदमी को अपने बचाव में और एक औरत की रक्षा के लिए मारा है। तुम्हारा फ़ैसला क्या है?\"",
+        "shots": [
+          {
+            "prompt": "Detective Vikram pacing slowly across the room, stopping to face Dr Savitri, gesturing with quiet gravity toward Captain Arvind, medium shot.",
+            "characters": [
+              "vikram",
+              "savitri",
+              "arvind_rao"
+            ]
+          },
+          {
+            "prompt": "Close-up of Dr Savitri, her round spectacles reflecting warm lamp glow, looking deeply conflicted and thoughtful as she contemplates her verdict.",
+            "characters": [
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Over-the-shoulder shot looking from Dr Savitri toward Captain Arvind Rao, who sits motionless, accepting whatever judgment she delivers.",
+            "characters": [
+              "savitri",
+              "arvind_rao"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "सावित्री ने अरविंद को देखा और फिर उन्हें रानी की बाँहों के नीले निशान याद आए। उन्होंने कहा, \"यह निर्दोष है।\" विक्रम मुस्कराकर बोले, \"जनता की आवाज़ ही भगवान की आवाज़ होती है। कैप्टन, आप आज़ाद हैं।\"",
+        "shots": [
+          {
+            "prompt": "Close-up of Dr Savitri speaking with firm moral conviction, raising her head with gentle determination, warm side lighting.",
+            "characters": [
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Medium shot of Detective Vikram smiling faintly, extending an open hand toward Captain Arvind Rao, signaling release and justice, relaxed atmosphere.",
+            "characters": [
+              "vikram",
+              "arvind_rao"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "विक्रम ने कहा, \"आप एक साल के लिए विदेश चले जाइए और फिर लौट आइए। उसके बाद अगर रानी चाहें, तो आप उनसे मिल सकते हैं।\" यह सुनकर अरविंद की आँखें भर आईं।",
+        "shots": [
+          {
+            "prompt": "Close-up of Captain Arvind Rao's rugged face, eyes glistening with emotional tears and profound relief, bowing his head in gratitude.",
+            "characters": [
+              "arvind_rao"
+            ]
+          },
+          {
+            "prompt": "Detective Vikram offering a comforting pat on Captain Arvind's shoulder as Dr Savitri packs her medical bag in the background, medium two-shot.",
+            "characters": [
+              "vikram",
+              "arvind_rao",
+              "savitri"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "विक्रम बोले, \"यह मामला एक गिलास के तलछट और एक मल्लाह की गाँठ से सुलझा। सच हमेशा छोटी चीज़ों में छिपा होता है, और कभी-कभी सच जानकर भी चुप रहना पड़ता है।\"",
+        "shots": [
+          {
+            "prompt": "Detective Vikram standing by the window of the hotel room looking out into the misty Darjeeling hills, leaning on his brass-handled cane, silhouette profile shot.",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Close-up of Detective Vikram's calm, thoughtful face, wise eyes looking into the distance as he delivers his philosophy, warm ambient light.",
+            "characters": [
+              "vikram"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "लेकिन जिस गिरोह के नाम पर रानी ने वह झूठ गढ़ा था, वह गिरोह असली था। पुलिस की फ़ाइल में उसका निशान दर्ज था। वह निशान एक छोटा सा कमल था।",
+        "shots": [
+          {
+            "prompt": "High angle close-up of an open brown police dossier on a desk, a handwritten case report stamped with a distinct black wax seal shaped like an eight-petaled black lotus.",
+            "characters": []
+          },
+          {
+            "prompt": "Detective Vikram's hand gently picking up the police file, his index finger tracing the black lotus seal with a sudden frown of concern.",
+            "characters": [
+              "vikram"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "उस रात होटल की बालकनी में विक्रम ने पहली बार सावित्री से वह बात कही, जो वह बहुत दिनों से सोच रहे थे। उन्होंने कहा, \"सावित्री, काला कमल हमारे बहुत क़रीब है। वह हमें जानता है और हमारी हर चाल देखता है।\"",
+        "shots": [
+          {
+            "prompt": "Exterior night shot of the wooden hotel balcony overlooking foggy Darjeeling valley, Detective Vikram and Dr Savitri leaning on the railing, moonlit mist.",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Medium close-up of Detective Vikram turning to Dr Savitri, his tone serious and tense, low key lighting enhancing the ominous mood.",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Dr Savitri looking at Vikram with sudden apprehension, her shawl wrapped tightly against the mountain chill, eyes wide with questions.",
+            "characters": [
+              "savitri"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "सावित्री ने पूछा, \"वह कितना क़रीब है?\" विक्रम ने कोई जवाब नहीं दिया और बस बादलों में छिपी कंचनजंघा को देखते रहे। अब आप जूरी हैं और आपको बताना है कि कैप्टन अरविंद दोषी हैं या निर्दोष। अपना फ़ैसला कमेंट में लिखिए।",
+        "shots": [
+          {
+            "prompt": "Medium shot of Dr Savitri searching Detective Vikram's quiet face for answers, Vikram staring mutely into the misty mountain night.",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Wide majestic shot of the moon breaking through heavy storm clouds to reveal the snow-capped peak of Kanchenjunga far in the distance above dark pine hills.",
+            "characters": []
+          },
+          {
+            "prompt": "Final dramatic shot of the wooden balcony, Detective Vikram and Dr Savitri seen from behind looking out into the vast Himalayan abyss under drifting fog.",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          }
+        ]
+      }
+    ],
+    "clips": [
+      {
+        "start_scene": 1,
+        "end_scene": 2,
+        "hook_text": "तीन चोर, तीन गिलास",
+        "title": "राजा की लाश, बँधी हुई रानी, और मेज़ पर तीन गिलास | जासूस विक्रम",
+        "end_question": "क्या रानी सच बोल रही थीं?"
+      },
+      {
+        "start_scene": 7,
+        "end_scene": 9,
+        "hook_text": "तलछट सिर्फ़ एक गिलास में",
+        "title": "तीन गिलास, पर तलछट सिर्फ़ एक में... और मल्लाह की गाँठ | जासूस विक्रम",
+        "end_question": "आपने गड़बड़ पकड़ी?"
+      },
+      {
+        "start_scene": 16,
+        "end_scene": 16,
+        "hook_text": "आप हैं जूरी",
+        "title": "जासूस ने यहीं अदालत लगाई... जूरी आप हैं | जासूस विक्रम",
+        "end_question": "दोषी या निर्दोष? कमेंट करें।"
+      },
+      {
+        "start_scene": 1,
+        "end_scene": 3,
+        "hook_text": "चाय बाग़ान में राजा का क़त्ल",
+        "title": "तूफ़ानी रात का ख़ौफ़नाक मर्डर | Hindi Mystery Shorts | जासूस विक्रम",
+        "end_question": "क्या यह चोरों का काम था?"
+      },
+      {
+        "start_scene": 20,
+        "end_scene": 22,
+        "hook_text": "काला कमल कितना क़रीब है?",
+        "title": "काले कमल का बढ़ता साया | Jasoos Vikram Ep 21 | जासूस विक्रम",
+        "end_question": "काला कमल कौन हो सकता है?"
+      }
+    ],
+    "episode": 21,
+    "episode_title": "तीन गिलासों का झूठ"
+  },
+  "active_clips": [
+    0,
+    1,
+    2
+  ],
+  "next_clip": 3,
+  "batch": null
+}

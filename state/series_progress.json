@@ -1,5 +1,5 @@
 {
- "next": 21,
+ "next": 22,
  "done": [
   {
    "n": 1,
@@ -100,6 +100,11 @@
    "n": 20,
    "title": "राज़ों का सौदागर",
    "summary": "In 1923 Calcutta, Detective Vikram and Savitri break into the mansion of a ruthless blackmailer to destroy incriminating letters, only to witness a deadly act of vengeance."
+  },
+  {
+   "n": 21,
+   "title": "तीन गिलासों का झूठ",
+   "summary": "In a stormy Darjeeling tea bungalow, a cruel raja is murdered and his bound wife claims three burglars did it, but Detective Vikram spots a discrepancy in three wine glasses that unravels a tragic secret."
   }
  ]
 }
