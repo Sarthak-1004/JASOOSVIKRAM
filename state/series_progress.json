@@ -1,5 +1,5 @@
 {
- "next": 23,
+ "next": 24,
  "done": [
   {
    "n": 1,
@@ -110,6 +110,11 @@
    "n": 22,
    "title": "बर्फ़ में खुरों के निशान",
    "summary": "In snow-laden 1924 Mussoorie, a Maharaja's young heir is abducted from a prestigious boarding school, leading Detective Vikram to solve a trail of bizarre cloven hoofprints left by disguised horses."
+  },
+  {
+   "n": 23,
+   "title": "रातों-रात ख़ाली हवेली",
+   "summary": "In 1924 Goa, a guest wakes to find an entire villa deserted and his host murdered, leading Vikram to uncover an exiled tyrant's secret signal and a crucial clue pointing to the Black Lotus."
   }
  ]
 }

@@ -1,0 +1,592 @@
+{
+  "date": "2026-12-08",
+  "status": "story_ready",
+  "items": {},
+  "story": {
+    "title": "रातों-रात ख़ाली हवेली | जासूस विक्रम Ep 23",
+    "description": "गोवा के एक सुनसान विला में हेमंत जोशी रात को सोए, लेकिन सुबह पूरा घर ख़ाली मिला। मेज़बान की लाश मैदान में पड़ी थी और जेब से मिली एक रहस्यमयी पर्ची। जासूस विक्रम ने जब इस गुत्थी को सुलझाया, तो एक भगौड़े राजा और काले कमल का भयानक सच सामने आया।\n\n#JasoosVikram #HindiKahaniya #ThrillerStories #DetectiveMystery #GoaMystery\n\nआर्थर कॉनन डॉयल की कहानी \"The Adventure of Wisteria Lodge\" से प्रेरित (public domain). सभी पात्र काल्पनिक हैं।",
+    "tags": [
+      "Jasoos Vikram",
+      "Hindi Stories",
+      "Thriller",
+      "Detective Mystery",
+      "Hindi Kahaniya",
+      "Goa Mystery",
+      "Audio Story Hindi"
+    ],
+    "logline": "In 1924 Goa, a guest wakes to find an entire villa deserted and his host murdered, leading Vikram to uncover an exiled tyrant's secret signal and a crucial clue pointing to the Black Lotus.",
+    "thumbnail_text": "रातों-रात ख़ाली हवेली",
+    "thumbnail_shot": 3,
+    "thumbnail_prompt": "A lone man in a nightshirt holding a candle in an empty grand Goan villa hallway at dawn, every door open, curtains blowing, deep red accent.",
+    "characters": [
+      {
+        "id": "vikram",
+        "name": "जासूस विक्रम",
+        "look": "Lean Indian man in his mid-30s, sharp intelligent eyes, neatly trimmed black moustache, short side-parted hair, dark navy bandhgala coat over a white kurta, grey wool shawl over one shoulder, black cane with a brass handle, often carries an oil lantern."
+      },
+      {
+        "id": "savitri",
+        "name": "डॉक्टर सावित्री",
+        "look": "Indian woman in her late 20s, intelligent kind face, hair in a low bun, small round spectacles, cotton sari with a dark border, brown leather doctor's bag, small notebook."
+      },
+      {
+        "id": "inspector_bhairav",
+        "name": "इंस्पेक्टर भैरव पांडे",
+        "look": "Heavy-set Indian police inspector in his late 40s, thick curled moustache, 1920s khaki police uniform with a red-and-khaki pagri turban, leather belt, short wooden baton."
+      },
+      {
+        "id": "devendranath",
+        "name": "राय बहादुर देवेंद्रनाथ",
+        "look": "Distinguished Indian gentleman around 60, silver hair and neat silver beard, white achkan with gold buttons, gold-rimmed spectacles, ivory-handled walking stick."
+      },
+      {
+        "id": "black_lotus",
+        "name": "काला कमल",
+        "look": "Never shown clearly: a silhouette in a long dark coat and hat, a gloved hand, or a black lotus wax seal on a letter written in violet ink."
+      },
+      {
+        "id": "hemant",
+        "name": "हेमंत जोशी",
+        "look": "Pompous middle-aged Indian businessman in his late 40s, rounded face, slicked-back oiled black hair, thick formal mustache, wearing an expensive embroidered achkan coat and silk turban."
+      },
+      {
+        "id": "gomes",
+        "name": "सेन्योर अल्वारो गोम्स",
+        "look": "Charming Portuguese-Goan gentleman in his late 30s, olive skin, wavy dark hair, neatly groomed mustache, wearing a cream 1920s linen suit and dark waistcoat."
+      },
+      {
+        "id": "fernandes",
+        "name": "इंस्पेक्टर फ़र्नांडिस",
+        "look": "Sharp Goan police inspector in his 40s, crisp tan police uniform, mustache, sharp dark eyes, carrying a leather notebook."
+      },
+      {
+        "id": "harish",
+        "name": "मिस्टर हरीश (राजा उदयभान)",
+        "look": "Imposing middle-aged Indian man in his 50s, harsh arrogant facial features, thick dark mustache, wearing a velvet coat with gold embroidery, proud expression."
+      },
+      {
+        "id": "miss_burnet",
+        "name": "मिस बर्नेट",
+        "look": "British woman in her late 30s, fair skin, auburn hair tied back neatly, simple dark governess dress with white collar, pale resolute face."
+      }
+    ],
+    "scenes": [
+      {
+        "narration": "रात के एक बजे गोवा के उस सुनसान विला में हेमंत जोशी की नींद खुल गई। चारों तरफ़ ऐसा सन्नाटा था, जैसे पूरा घर साँस लेना भूल गया हो। उसने करवट बदली और वह फिर सो गया।",
+        "shots": [
+          {
+            "prompt": "Hemant Joshi lying awake in a dimly lit bedroom inside a colonial Goan villa at 1:00 AM, looking around at silent shadows, oil lamp flickering on table, wide shot.",
+            "characters": [
+              "hemant"
+            ]
+          },
+          {
+            "prompt": "Close-up of Hemant Joshi turning over on a wooden bed in a shadowy Portuguese-style bedroom, quiet night atmosphere.",
+            "characters": [
+              "hemant"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "सुबह जब वह जागा, तो पूरा विला ख़ाली था और वहाँ न मेज़बान था, न नौकर और न रसोइया। सारे दरवाज़े खुले पड़े थे और पर्दे हवा में उड़ रहे थे। कुछ घंटे बाद मेज़बान सेन्योर अल्वारो गोम्स की लाश पास के मैदान में मिली। हेमंत रात को एक भरे हुए घर में सोया था और सुबह पूरी हवेली ख़ाली हो चुकी थी।",
+        "shots": [
+          {
+            "prompt": "Dawn breaking over an empty Goan villa hallway, all doors wide open, white curtains billowing in the sea breeze, no people visible, wide angle.",
+            "characters": []
+          },
+          {
+            "prompt": "Interior of an empty grand dining room in the Goan villa, untouched tea cups on table, open french windows, early morning light.",
+            "characters": []
+          },
+          {
+            "prompt": "Over-the-shoulder shot of Inspector Fernandes standing near Senhor Alvaro Gomes lying motionless on grassy open field outside the villa at sunrise.",
+            "characters": [
+              "fernandes",
+              "gomes"
+            ]
+          },
+          {
+            "prompt": "Close-up of Hemant Joshi looking terrified and bewildered in the sunlit open courtyard of the deserted villa.",
+            "characters": [
+              "hemant"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "हेमंत जोशी बंबई के एक बेहद इज़्ज़तदार और अकड़ू व्यापारी थे। वह गुस्से से लाल-पीले होकर जासूस विक्रम और डॉक्टर सावित्री के पास आए। उन्होंने कहा, \"यह मेरी बेइज़्ज़ती है, विक्रम साहब, कि मुझे बुलाकर वे लोग ऐसे छोड़कर भाग गए!\"",
+        "shots": [
+          {
+            "prompt": "Hemant Joshi pacing furiously in Vikram's study, waving his hands animatedly in anger, medium shot.",
+            "characters": [
+              "hemant",
+              "vikram",
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Medium shot of Detective Vikram sitting calmly in a wooden chair, listening attentively while taking notes.",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Close-up of Dr Savitri looking concerned while listening to Hemant Joshi's heated story.",
+            "characters": [
+              "savitri"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "उन्होंने बताया कि गोम्स से उनकी दोस्ती हाल ही में बंबई में हुई थी और गोम्स ने उन्हें बड़े प्यार से गोवा के अपने विला में बुलाया था। लेकिन उस रात गोम्स बहुत बेचैन था। वह बार-बार घड़ी देखता रहा और उसने एक चिट्ठी पढ़कर उसे जला दिया।",
+        "shots": [
+          {
+            "prompt": "Flashback shot of Senhor Alvaro Gomes looking anxiously at a pocket watch in a dimly lit parlor in Bombay, night.",
+            "characters": [
+              "gomes",
+              "hemant"
+            ]
+          },
+          {
+            "prompt": "Close-up of Senhor Alvaro Gomes holding a small folded paper note over a fireplace flame, dark anxious expression.",
+            "characters": [
+              "gomes"
+            ]
+          },
+          {
+            "prompt": "Hemant Joshi speaking expressively to Detective Vikram and Savitri in a cozy veranda sitting area.",
+            "characters": [
+              "hemant",
+              "vikram",
+              "savitri"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "विक्रम और सावित्री गोवा पहुँचे, जहाँ के इंस्पेक्टर फ़र्नांडिस बेहद होशियार निकले। उनकी नज़र तेज़ थी और आवाज़ शांत थी। उन्होंने विक्रम से हाथ मिलाते हुए कहा, \"देखते हैं, बनारस वाले जासूस, कि यह मामला पहले कौन सुलझाता है।\"",
+        "shots": [
+          {
+            "prompt": "Detective Vikram and Dr Savitri arriving at a coastal Goan police post under rain-dappled coconut palms, greeted by Inspector Fernandes.",
+            "characters": [
+              "vikram",
+              "savitri",
+              "fernandes"
+            ]
+          },
+          {
+            "prompt": "Medium shot of Inspector Fernandes shaking hands with Detective Vikram with a confident smile outside a colonial building.",
+            "characters": [
+              "fernandes",
+              "vikram"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "फ़र्नांडिस ने गोम्स की जेब से मिली एक पर्ची दिखाई। उस पर लिखा था, \"हमारे रंग हरे और सफ़ेद हैं। हरा मतलब खुला है और सफ़ेद मतलब बंद है। मुख्य सीढ़ी से पहले गलियारे में जाओ, जहाँ दाहिनी ओर सातवें कमरे पर हरा परदा है। भगवान तुम्हारे साथ हो।\"",
+        "shots": [
+          {
+            "prompt": "Close-up detail of Inspector Fernandes holding a small rumpled slip of paper with hand-written green and white notes.",
+            "characters": [
+              "fernandes"
+            ]
+          },
+          {
+            "prompt": "Detective Vikram examining the handwritten slip under an oil lamp light, Savitri watching closely behind him.",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Over-the-shoulder shot of Inspector Fernandes showing the mystery note to Vikram and Savitri in a police room.",
+            "characters": [
+              "fernandes",
+              "vikram",
+              "savitri"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "विक्रम ने उस पर्ची को बार-बार पढ़ा और फिर बोले, \"हेमंत जी, गोम्स ने आपको दोस्ती के लिए नहीं, बल्कि गवाह बनाने के लिए बुलाया था। उसे बंबई का एक ऐसा इज़्ज़तदार आदमी चाहिए था, जो क़सम खाकर कहे कि गोम्स पूरी रात घर पर था।\"",
+        "shots": [
+          {
+            "prompt": "Medium shot of Detective Vikram pacing thoughtfully across the wooden floor holding the paper note.",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Close-up of Hemant Joshi looking stunned and offended as Vikram explains the setup.",
+            "characters": [
+              "hemant"
+            ]
+          },
+          {
+            "prompt": "Wide shot of Vikram, Savitri, Hemant, and Inspector Fernandes around a wooden desk in Goa, tense atmosphere.",
+            "characters": [
+              "vikram",
+              "savitri",
+              "hemant",
+              "fernandes"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "हेमंत का मुँह खुला रह गया और उन्होंने पूछा, \"इसका मतलब है कि मैं बस एक बहाना था?\" विक्रम ने सिर हिलाकर कहा, \"गोम्स उस रात कहीं और जाने वाला था, और वह कुछ बहुत ख़तरनाक करने वाला था।\"",
+        "shots": [
+          {
+            "prompt": "Close-up of Hemant Joshi with mouth slightly agape, realization dawning on his face.",
+            "characters": [
+              "hemant"
+            ]
+          },
+          {
+            "prompt": "Medium shot of Detective Vikram nodding slowly with a serious expression, holding his black brass-topped cane.",
+            "characters": [
+              "vikram"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "विला के पास ही एक आलीशान जागीर थी, जिसका मालिक 'मिस्टर हरीश' कुछ साल पहले गोवा आया था। कोई नहीं जानता था कि वह कहाँ से आया है। उसके पास बहुत दौलत और बहुत पहरेदार थे, लेकिन उसके घर मेहमान बहुत कम आते थे।",
+        "shots": [
+          {
+            "prompt": "Wide shot of a grand gated estate mansion in Goa, heavy iron gates, guards standing at entrance under overcast skies.",
+            "characters": []
+          },
+          {
+            "prompt": "Silhouette of Mr Harish standing on an upper balcony of his estate mansion, watching the surrounding forest.",
+            "characters": [
+              "harish"
+            ]
+          },
+          {
+            "prompt": "Low angle shot of guards patrolling the high stone walls of Mr Harish's estate in Goa.",
+            "characters": []
+          }
+        ]
+      },
+      {
+        "narration": "यहाँ एक पल रुककर सोचिए। एक पर्ची थी, जिसमें हरे और सफ़ेद रंग और दाहिनी ओर के सातवें कमरे का ज़िक्र था। एक मेज़बान था, जिसे गवाह चाहिए था, और पास में एक रहस्यमय अमीर आदमी रहता था। आप बताइए कि वह पर्ची किसने लिखी थी और किसके लिए लिखी थी?",
+        "shots": [
+          {
+            "prompt": "Close-up of the coded paper note resting on a dark wooden table beside a brass lantern.",
+            "characters": []
+          },
+          {
+            "prompt": "Medium shot of Detective Vikram looking directly at camera, pausing thoughtfully in contemplation.",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Silhouette of the grand neighboring estate against a twilight sky, green curtains visible in a high window frame.",
+            "characters": []
+          }
+        ]
+      },
+      {
+        "narration": "विक्रम बोले, \"यह पर्ची हरीश की जागीर के अंदर से लिखी गई है और कोई अंदर से गोम्स को इशारे कर रहा था। खिड़की पर हरे परदे का मतलब था कि रास्ता साफ़ है, और सफ़ेद परदे का मतलब ख़तरा था। दाहिनी ओर का सातवाँ कमरा वह है, जहाँ हरीश सोता है।\"",
+        "shots": [
+          {
+            "prompt": "Detective Vikram pointing towards the top window of the grand estate from a distance, explaining the code to Savitri.",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "High-angle exterior shot of the estate facade, highlighting the seventh window on the right wing with green curtains.",
+            "characters": []
+          },
+          {
+            "prompt": "Close-up of Detective Vikram's sharp eyes as he decodes the secret signal mechanism.",
+            "characters": [
+              "vikram"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "सावित्री ने हरीश के घर में काम करने वाली एक दाई से दोस्ती कर ली। उसने बताया कि घर की अंग्रेज़ गवर्नेस मिस बर्नेट कुछ दिनों से दिखाई नहीं दे रही हैं। दाई ने कहा, \"मालिक कहते हैं कि वह छुट्टी पर हैं, लेकिन उनका सामान वहीं पड़ा है।\"",
+        "shots": [
+          {
+            "prompt": "Dr Savitri conversing discreetly with a local maid near the rear service gate of the grand estate.",
+            "characters": [
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Close-up of Dr Savitri taking quick notes in her small notebook with a serious expression.",
+            "characters": [
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Interior view of an empty servant quarter room inside the estate, Miss Burnet's trunk sitting untouched.",
+            "characters": []
+          }
+        ]
+      },
+      {
+        "narration": "उस रात विक्रम और सावित्री हरीश की जागीर में घुसे। ऊपर के एक कमरे में मिस बर्नेट बेहोशी की दवा से बेसुध बँधी पड़ी थीं। सावित्री उन्हें होश में लाईं, तो उनकी पहली बात थी, \"वह भाग रहा है, उसे रोको!\"",
+        "shots": [
+          {
+            "prompt": "Detective Vikram and Dr Savitri stealthily entering a dark upper room of the estate by lantern light.",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Medium shot of Dr Savitri reviving Miss Burnet who is bound to a wooden chair in a locked room.",
+            "characters": [
+              "savitri",
+              "miss_burnet",
+              "vikram"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "मिस बर्नेट ने सारी बात बताई। मिस्टर हरीश असल में केसरगढ़ रियासत का ज़ालिम राजा उदयभान था। उसने अपनी प्रजा पर ऐसे ज़ुल्म किए थे कि लोगों ने उसे गद्दी से उतार दिया, और वह रियासत का ख़ज़ाना लेकर भाग आया था।",
+        "shots": [
+          {
+            "prompt": "Close-up of Miss Burnet speaking urgently with pale face and desperate eyes.",
+            "characters": [
+              "miss_burnet"
+            ]
+          },
+          {
+            "prompt": "Dramatic flashback shot of Mr Harish dressed in royal robes on an ornate throne in a princely state palace court.",
+            "characters": [
+              "harish"
+            ]
+          },
+          {
+            "prompt": "Wide shot of angry crowds protesting outside a palace in a princely state as Mr Harish flees in a carriage.",
+            "characters": [
+              "harish"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "मिस बर्नेट बोलीं, \"उसने मेरे पति को फाँसी दिलवाई थी और मैं बदला लेने के लिए उसकी गवर्नेस बनी थी। गोम्स और उसके साथी भी केसरगढ़ के ही लोग थे। उस रात गोम्स उससे हिसाब चुकाने आने वाला था और मैं खिड़की से इशारे कर रही थी।\"",
+        "shots": [
+          {
+            "prompt": "Medium shot of Miss Burnet telling her story to Vikram and Savitri in the dimly lit attic room.",
+            "characters": [
+              "miss_burnet",
+              "vikram",
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Flashback shot of Miss Burnet holding a candle near a high window with green curtains at midnight.",
+            "characters": [
+              "miss_burnet"
+            ]
+          },
+          {
+            "prompt": "Flashback shot of Senhor Alvaro Gomes creeping through dark palm groves towards the estate at night.",
+            "characters": [
+              "gomes"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "उन्होंने आगे कहा, \"लेकिन उदयभान को शक हो गया। उसने मुझे बंद कर दिया और गोम्स को रास्ते में ही मरवा दिया। गोम्स के डरे हुए नौकर रातों-रात भाग गए, और इसीलिए विला ख़ाली मिला।\"",
+        "shots": [
+          {
+            "prompt": "Flashback shot of Mr Harish confronting Miss Burnet with armed guards in a shadowy hallway.",
+            "characters": [
+              "harish",
+              "miss_burnet"
+            ]
+          },
+          {
+            "prompt": "Panicked servants running out of Senhor Alvaro Gomes's villa into the dark night forest, leaving doors wide open.",
+            "characters": []
+          }
+        ]
+      },
+      {
+        "narration": "वे सब बंदरगाह की ओर भागे, लेकिन तब तक देर हो चुकी थी। एक जहाज़ धुआँ छोड़ता हुआ समुंदर में जा चुका था और उदयभान उसी पर सवार था। फ़र्नांडिस ने दाँत पीसकर कहा, \"इस बार हम दोनों हार गए, विक्रम।\"",
+        "shots": [
+          {
+            "prompt": "Wide shot of Detective Vikram, Savitri, and Inspector Fernandes standing on a misty Goan dock at dawn, watching a steamship sail away.",
+            "characters": [
+              "vikram",
+              "savitri",
+              "fernandes"
+            ]
+          },
+          {
+            "prompt": "Close-up of Inspector Fernandes looking frustrated and clenching his fist near the harbor water.",
+            "characters": [
+              "fernandes"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "महीनों बाद ख़बर आई कि लिस्बन के एक होटल में किसी ने गद्दी से निकाले गए एक हिंदुस्तानी राजा को मार डाला है। केसरगढ़ के लोगों ने अपना इंसाफ़ ढूँढ़ ही लिया था। विक्रम बोले, \"यह मामला एक हरे परदे और सातवें कमरे से खुला। सच हमेशा छोटी चीज़ों में छिपा होता है।\"",
+        "shots": [
+          {
+            "prompt": "Vintage newspaper headline held in hands showing news about a fallen Indian king in Lisbon, night light.",
+            "characters": []
+          },
+          {
+            "prompt": "Medium shot of Detective Vikram sitting in his Banaras study, leaning on his black cane with a reflective look.",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Close-up of Detective Vikram's face delivering his signature insightful remark calmly.",
+            "characters": [
+              "vikram"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "लेकिन जाने से पहले फ़र्नांडिस ने विक्रम को एक काग़ज़ दिया। उन्होंने कहा, \"उदयभान के जहाज़ का टिकट और पैसा बनारस की एक संस्था ने भिजवाया था। वह 'पंकज' नाम की कोई संस्था है।\"",
+        "shots": [
+          {
+            "prompt": "Inspector Fernandes handing a folded official document to Detective Vikram before departure.",
+            "characters": [
+              "fernandes",
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Close-up detail of official bank document mentioning 'Pankaj Trust Banaras' written in dark ink.",
+            "characters": []
+          }
+        ]
+      },
+      {
+        "narration": "विक्रम वहीं रुक गए और उन्होंने धीरे से 'पंकज' शब्द दोहराया। फिर वह सावित्री की तरफ़ मुड़कर बोले, \"सावित्री, क्या तुम जानती हो कि संस्कृत में पंकज का क्या मतलब होता है? पंकज वह है, जो कीचड़ में उगता है, यानी कमल।\"",
+        "shots": [
+          {
+            "prompt": "Detective Vikram standing still in deep thought, repeating the key word to himself.",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Detective Vikram turning towards Dr Savitri with a sharp, piercing gaze on the riverside ghat steps.",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Close-up of a blooming lotus flower in dark muddy water, dramatic side lighting.",
+            "characters": []
+          }
+        ]
+      },
+      {
+        "narration": "पंकज का मतलब कमल था और पंकज सेवा सदन का मतलब कमल सेवा सदन था। यह समझते ही सावित्री के पूरे शरीर में सिहरन दौड़ गई। जिस भली संस्था का नाम हर मामले में आ रहा था, उसके नाम में ही कमल छिपा हुआ था।",
+        "shots": [
+          {
+            "prompt": "Close-up of Dr Savitri looking shocked, realization dawning as she touches her spectacles.",
+            "characters": [
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Wide shot of Banaras river mist at sunset, oil lanterns lighting up the ancient stone steps of Dashashwamedh Ghat.",
+            "characters": []
+          },
+          {
+            "prompt": "Mysterious gloved hand leaving a purple-ink letter stamped with a black lotus wax seal on a wooden desk.",
+            "characters": [
+              "black_lotus"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "लेकिन उस ट्रस्ट में बनारस के बड़े-बड़े लोग ट्रस्टी थे। उनमें इंस्पेक्टर भैरव के साले सेठ गिरधारी, राय बहादुर देवेंद्रनाथ और कई और लोग शामिल थे। विक्रम ने ख़ुद से पूछा, \"इनमें से वह कौन है?\" क्या आप पहले ही समझ गए थे कि पंकज का मतलब कमल है? अपना जवाब कमेंट में लिखिए।",
+        "shots": [
+          {
+            "prompt": "Rai Bahadur Devendranath walking with his ivory walking stick near Banaras ghats, silver hair, polite expression.",
+            "characters": [
+              "devendranath"
+            ]
+          },
+          {
+            "prompt": "Inspector Bhairav Pandey standing beside Seth Girdhari in Banaras market, looking around sternly.",
+            "characters": [
+              "inspector_bhairav"
+            ]
+          },
+          {
+            "prompt": "Detective Vikram looking directly at the viewer with a grave, inquiring expression in dark evening light.",
+            "characters": [
+              "vikram"
+            ]
+          }
+        ]
+      }
+    ],
+    "clips": [
+      {
+        "start_scene": 1,
+        "end_scene": 2,
+        "hook_text": "सुबह पूरा घर ख़ाली",
+        "title": "रात को सोया... सुबह पूरी हवेली ख़ाली, और मेज़बान की लाश | जासूस विक्रम",
+        "end_question": "सब कहाँ गए?"
+      },
+      {
+        "start_scene": 6,
+        "end_scene": 6,
+        "hook_text": "हरा खुला, सफ़ेद बंद",
+        "title": "मरे हुए आदमी की जेब में अजीब पर्ची: 'हरा खुला, सफ़ेद बंद' | जासूस विक्रम",
+        "end_question": "इसका मतलब क्या है?"
+      },
+      {
+        "start_scene": 19,
+        "end_scene": 21,
+        "hook_text": "पंकज यानी...",
+        "title": "हर केस में आया एक नाम... और आज उसका मतलब खुला | जासूस विक्रम",
+        "end_question": "क्या आप पहले ही समझ गए थे?"
+      },
+      {
+        "start_scene": 13,
+        "end_scene": 15,
+        "hook_text": "हवेली के कमरे में बँधी औरत",
+        "title": "भगौड़े राजा का भयानक सच | जासूस विक्रम",
+        "end_question": "क्या वह बच निकलेगा?"
+      },
+      {
+        "start_scene": 7,
+        "end_scene": 8,
+        "hook_text": "दोस्ती का झूठा नाटक",
+        "title": "गवाह बनाने का खतरनाक खेल | जासूस विक्रम",
+        "end_question": "क्या विक्रम गुत्थी सुलझा पाएगा?"
+      }
+    ],
+    "episode": 23,
+    "episode_title": "रातों-रात ख़ाली हवेली"
+  },
+  "active_clips": [
+    0,
+    1,
+    2
+  ],
+  "next_clip": 3,
+  "batch": null
+}
