@@ -1,5 +1,5 @@
 {
- "next": 24,
+ "next": 25,
  "done": [
   {
    "n": 1,
@@ -115,6 +115,11 @@
    "n": 23,
    "title": "रातों-रात ख़ाली हवेली",
    "summary": "In 1924 Goa, a guest wakes to find an entire villa deserted and his host murdered, leading Vikram to uncover an exiled tyrant's secret signal and a crucial clue pointing to the Black Lotus."
+  },
+  {
+   "n": 24,
+   "title": "डर से मौत",
+   "summary": "Detective Vikram investigates a series of mysterious deaths in a Rajputana village where victims are found frozen in terror, eventually uncovering the lethal use of a rare plant poison."
   }
  ]
 }
