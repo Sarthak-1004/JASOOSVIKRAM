@@ -1,5 +1,5 @@
 {
- "next": 25,
+ "next": 26,
  "done": [
   {
    "n": 1,
@@ -120,6 +120,11 @@
    "n": 24,
    "title": "डर से मौत",
    "summary": "Detective Vikram investigates a series of mysterious deaths in a Rajputana village where victims are found frozen in terror, eventually uncovering the lethal use of a rare plant poison."
+  },
+  {
+   "n": 25,
+   "title": "आख़िरी ट्रेन की लाश",
+   "summary": "Detective Vikram investigates the suspicious death of a clerk on a railway track to recover stolen cannon blueprints and exposes a corrupt conspiracy."
   }
  ]
 }

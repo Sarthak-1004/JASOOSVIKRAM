@@ -1,0 +1,562 @@
+{
+  "date": "2026-12-10",
+  "status": "story_ready",
+  "items": {},
+  "story": {
+    "title": "आख़िरी ट्रेन की लाश | जासूस विक्रम Ep 25",
+    "description": "कोहरे में डूबी कलकत्ता की एक सुबह रेल की पटरियों पर एक नौजवान की लाश मिली। उसकी जेब में देश के सबसे बड़े राज़ थे, पर रहस्य यह था कि वहाँ कोई खून नहीं था। क्या जासूस विक्रम इस जाल को खोल पाएंगे? जानिए इस रोमांचक सफर में। #JasoosVikram #Mystery #HindiThriller #DetectiveStory #Suspense\n\nआर्थर कॉनन डॉयल की कहानी \"The Adventure of the Bruce-Partington Plans\" से प्रेरित (public domain). सभी पात्र काल्पनिक हैं।",
+    "tags": [
+      "Jasoos Vikram",
+      "Detective Story",
+      "Hindi Mystery",
+      "Suspense",
+      "Thrilling"
+    ],
+    "logline": "Detective Vikram investigates the suspicious death of a clerk on a railway track to recover stolen cannon blueprints and exposes a corrupt conspiracy.",
+    "thumbnail_text": "आख़िरी ट्रेन की लाश",
+    "thumbnail_shot": 1,
+    "thumbnail_prompt": "A steam train emerging from a foggy tunnel at dawn, a man's body silhouetted on the tracks in front, a signal lamp glowing red.",
+    "characters": [
+      {
+        "id": "vikram",
+        "name": "जासूस विक्रम",
+        "look": "Lean Indian man in his mid-30s, sharp intelligent eyes, neatly trimmed black moustache, short side-parted hair, dark navy bandhgala coat over a white kurta, grey wool shawl over one shoulder, black cane with a brass handle, often carries an oil lantern."
+      },
+      {
+        "id": "savitri",
+        "name": "डॉक्टर सावित्री",
+        "look": "Indian woman in her late 20s, intelligent kind face, hair in a low bun, small round spectacles, cotton sari with a dark border, brown leather doctor's bag, small notebook."
+      },
+      {
+        "id": "raghav",
+        "name": "राघव",
+        "look": "Indian man in his mid-40s, heavier build, same sharp eyes as Vikram, grey three-piece tweed suit, pocket watch chain, round black spectacles."
+      },
+      {
+        "id": "akash",
+        "name": "आकाश बनर्जी",
+        "look": "Young man in his early 20s, slim build, short dark hair, simple clerk's white cotton shirt and trousers, nervous expression."
+      },
+      {
+        "id": "bela",
+        "name": "बेला",
+        "look": "Young Indian woman in her early 20s, traditional cotton saree, distraught facial expression, dark eyes."
+      },
+      {
+        "id": "oberoi",
+        "name": "मिस्टर ओबेरॉय",
+        "look": "Middle-aged man, sharp features, well-groomed beard, wearing a charcoal wool overcoat and fedora hat, menacing look."
+      },
+      {
+        "id": "vinay",
+        "name": "विनय",
+        "look": "Man in his 30s, disheveled hair, expensive but crumpled silk suit, looking anxious and guilty."
+      },
+      {
+        "id": "inspector_bhairav",
+        "name": "इंस्पेक्टर भैरव",
+        "look": "Heavy-set Indian police inspector in his late 40s, thick curled moustache, 1920s khaki police uniform with a red-and-khaki pagri turban, leather belt, short wooden baton."
+      }
+    ],
+    "scenes": [
+      {
+        "narration": "कोहरे में डूबी एक सुबह कलकत्ता के बाहर एक सुरंग के मुहाने पर रेल की पटरी पर एक नौजवान की लाश पड़ी थी। उसके पास कोई टिकट नहीं था। लेकिन उसकी जेब में एक गुप्त तोप के नक़्शे के सात पन्ने रखे थे।",
+        "shots": [
+          {
+            "prompt": "Wide shot of a steam train emerging from a dark foggy tunnel at dawn, body lying on the tracks, cinematic lighting",
+            "characters": []
+          },
+          {
+            "prompt": "Close-up of a young man's face lying on gravel, foggy atmosphere, dramatic shadows",
+            "characters": [
+              "akash"
+            ]
+          },
+          {
+            "prompt": "Extreme close-up of a hand reaching into a pocket, pulling out stolen blueprints",
+            "characters": [
+              "akash"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "वह नई 'अर्जुन' तोप थी, जिसके नक़्शे सरकार की सबसे सुरक्षित तिजोरी में बंद रहते थे। दस में से सात पन्ने लाश की जेब में मिले थे और बाक़ी तीन ग़ायब थे। रेल की पटरी पर एक लाश पड़ी थी और उसकी जेब में देश का सबसे बड़ा राज़ था।",
+        "shots": [
+          {
+            "prompt": "Interior shot, secret government files lying on a wooden desk, candle light",
+            "characters": []
+          },
+          {
+            "prompt": "Close-up of blueprints with military markings being handled by a hand",
+            "characters": []
+          },
+          {
+            "prompt": "Over-the-shoulder shot looking at the body on the tracks, dark ambient light",
+            "characters": [
+              "akash"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "उस सुबह बनारस में कुछ ऐसा हुआ, जो पहले कभी नहीं हुआ था। राघव, जो अपनी कुर्सी से कभी नहीं उठते थे, ख़ुद कलकत्ता से चलकर जासूस विक्रम के कमरे तक आए। डॉक्टर सावित्री समझ गईं कि मामला बहुत बड़ा है।",
+        "shots": [
+          {
+            "prompt": "Vikram's room, interior, Raghav stands looking serious, Vikram listening",
+            "characters": [
+              "vikram",
+              "raghav"
+            ]
+          },
+          {
+            "prompt": "Close-up of Savitri watching the exchange with concern",
+            "characters": [
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Medium shot of Raghav gesturing toward a map on the table",
+            "characters": [
+              "raghav",
+              "vikram"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "वह लाश आकाश बनर्जी की थी, जो तोप कारख़ाने का एक जवान, ईमानदार और देशभक्त क्लर्क था। उसकी मंगेतर बेला ने रोते हुए बताया, \"उस रात हम थिएटर जा रहे थे। अचानक आकाश ने कोहरे में किसी को देखा और बिना कुछ कहे उसके पीछे भाग गया। वह फिर कभी नहीं लौटा।\"",
+        "shots": [
+          {
+            "prompt": "Medium shot of Bela weeping, Vikram and Savitri in background",
+            "characters": [
+              "bela",
+              "vikram",
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Close-up of Bela's face, eyes filled with tears, dimly lit room",
+            "characters": [
+              "bela"
+            ]
+          },
+          {
+            "prompt": "Vikram's face, attentive and observant, candlelight shadow",
+            "characters": [
+              "vikram"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "सरकार यह मान रही थी कि आकाश ही ग़द्दार था, जो नक़्शे बेचने जा रहा था और ट्रेन से गिर पड़ा। लेकिन विक्रम ने राघव से पूछा, \"अगर वह ट्रेन से गिरा था, तो उसके पास टिकट क्यों नहीं था?\"",
+        "shots": [
+          {
+            "prompt": "Raghav gesturing with his hand, looking frustrated, dim room",
+            "characters": [
+              "raghav"
+            ]
+          },
+          {
+            "prompt": "Vikram pacing, holding a pipe, thinking deeply",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Close-up of Raghav looking surprised at Vikram's question",
+            "characters": [
+              "raghav",
+              "vikram"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "वे तीनों उस सुरंग पर पहुँचे, जहाँ विक्रम ने पटरियों को ग़ौर से देखा। उन्होंने कहा, \"पटरी पर ख़ून नहीं है, सावित्री, जबकि इतनी चोट के बाद ख़ून होना चाहिए था। इसका मतलब है कि उसकी मौत यहाँ नहीं हुई और उसकी लाश यहाँ लाई गई थी।\"",
+        "shots": [
+          {
+            "prompt": "Wide shot of the railway tunnel entrance, Vikram and Savitri inspecting tracks",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Close-up of Vikram pointing to the dry, clean track bed",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Savitri's reaction, shock and realization, morning fog",
+            "characters": [
+              "savitri"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "फिर उन्होंने देखा कि लाश ठीक उस जगह मिली थी, जहाँ पटरियाँ बदलती हैं और ट्रेन झटका खाती है। विक्रम की आँखें चमक उठीं और वह बोले, \"लाश ट्रेन के अंदर नहीं, बल्कि ट्रेन की छत पर थी, सावित्री। झटका लगने पर वह नीचे गिर गई।\"",
+        "shots": [
+          {
+            "prompt": "Close-up of Vikram looking at the points mechanism on the tracks",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "View looking up at the train tracks overhead, atmospheric haze",
+            "characters": []
+          },
+          {
+            "prompt": "Vikram explaining with a hand gesture to Savitri",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "सावित्री ने चौंककर पूछा, \"लेकिन लाश छत पर कैसे पहुँची?\" विक्रम ने नक़्शा खोलकर कहा, \"शहर में कुछ जगहें ऐसी हैं, जहाँ घरों की खिड़कियाँ ठीक पटरी के ऊपर खुलती हैं और ट्रेनें सिग्नल पर वहीं रुकती हैं।\"",
+        "shots": [
+          {
+            "prompt": "Savitri looking confused, close-up, outdoors",
+            "characters": [
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Vikram holding a map, pointing out a specific location, wide shot",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "राघव ने उन विदेशी जासूसों की एक सूची दी, जो उस वक़्त कलकत्ता में थे। उनमें से एक, मिस्टर ओबेरॉय, ठीक ऐसे ही एक घर में रहता था। उसके घर की खिड़कियाँ पटरी के ऊपर खुलती थीं।",
+        "shots": [
+          {
+            "prompt": "Close-up of a list of names written on paper, candlelight",
+            "characters": []
+          },
+          {
+            "prompt": "Wide shot of an old bungalow by the railway tracks, fog hanging low",
+            "characters": []
+          }
+        ]
+      },
+      {
+        "narration": "यहाँ एक पल रुककर सोचिए। पटरी पर कोई ख़ून नहीं था और जेब में कोई टिकट नहीं था। लाश वहीं मिली थी, जहाँ ट्रेन झटका खाती है। क्या आप समझ गए कि आकाश की मौत असल में कहाँ हुई थी? अपना जवाब कमेंट में बताइए।",
+        "shots": [
+          {
+            "prompt": "Vikram standing, looking directly into the camera, dramatic lighting",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Low angle of the railway tunnel, eerie and silent",
+            "characters": []
+          },
+          {
+            "prompt": "Close-up of a clock ticking on a wall, suggesting suspense",
+            "characters": []
+          }
+        ]
+      },
+      {
+        "narration": "उस रात विक्रम और सावित्री ओबेरॉय के घर में चोरी से घुसे। सावित्री को बाहर पहरे पर रहना था। वह अँधेरी गली में खड़ी थीं और हर आहट पर उनका दिल उछल रहा था, जबकि विक्रम खिड़की से अंदर चले गए।",
+        "shots": [
+          {
+            "prompt": "Night, dark alleyway, Savitri standing watch, looking tense",
+            "characters": [
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Vikram silhouette climbing through an open window of a house",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Wide shot of the creepy house exterior at night, shadows playing",
+            "characters": []
+          }
+        ]
+      },
+      {
+        "narration": "कुछ देर बाद विक्रम ने सावित्री को अंदर बुलाया। ऊपर के कमरे की खिड़की ठीक पटरी के ऊपर खुलती थी और उसकी चौखट पर एक काला, सूखा धब्बा था। तभी नीचे से एक ट्रेन गरजती हुई आई और ठीक खिड़की के नीचे आकर रुक गई।",
+        "shots": [
+          {
+            "prompt": "Interior, Vikram gesturing for Savitri to join him at the window",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Close-up of a dark stain on the wooden windowsill",
+            "characters": []
+          },
+          {
+            "prompt": "Low angle, heavy steam train passing right beneath the window",
+            "characters": []
+          }
+        ]
+      },
+      {
+        "narration": "विक्रम ने ओबेरॉय की मेज़ से अख़बार के कुछ कटे हुए इश्तहार निकाले। ओबेरॉय और कोई दूसरा आदमी अख़बार के इश्तहारों के ज़रिए गुप्त संदेश भेजते थे। विक्रम ने उसी अंदाज़ में एक इश्तहार छपवाया कि आज रात उसी जगह मिलना ज़रूरी है।",
+        "shots": [
+          {
+            "prompt": "Vikram examining newspapers on a desk, magnifying glass in hand",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Close-up of newspaper clippings with circled sections",
+            "characters": []
+          },
+          {
+            "prompt": "Vikram writing a note on a small piece of paper",
+            "characters": [
+              "vikram"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "रात को एक आदमी ओबेरॉय के घर आया और विक्रम, राघव और पुलिस ने उसे दबोच लिया। उसकी शक्ल देखकर राघव का चेहरा उतर गया। वह विनय था, जो तोप कारख़ाने के बड़े अफ़सर सर जगदीश का सगा भाई था।",
+        "shots": [
+          {
+            "prompt": "Vikram and Raghav grabbing a man in the dim hallway of the house",
+            "characters": [
+              "vikram",
+              "raghav",
+              "vinay"
+            ]
+          },
+          {
+            "prompt": "Close-up of Vinay's terrified face, caught off guard",
+            "characters": [
+              "vinay"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "विनय टूट गया और बोला, \"मुझ पर जुए का भारी कर्ज़ था। मैंने भाई की चाबियाँ चुराकर नक़्शे निकाले, ताकि उन्हें ओबेरॉय को बेच सकूँ। उस रात आकाश ने मुझे कोहरे में देख लिया और वह मेरे पीछे-पीछे ओबेरॉय के घर तक आ गया।\"",
+        "shots": [
+          {
+            "prompt": "Vinay confessing, sitting on a chair, looking broken",
+            "characters": [
+              "vinay"
+            ]
+          },
+          {
+            "prompt": "Vikram listening intensely, light from an oil lamp",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Flashback concept: Akash running in the fog, looking suspicious",
+            "characters": [
+              "akash"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "उसने आगे बताया, \"ओबेरॉय ने उस पर वार किया और वह वहीं ख़त्म हो गया। हम घबरा गए कि अब लाश का क्या करें। तभी नीचे एक ट्रेन आकर रुकी और ओबेरॉय ने कहा कि इसे छत पर डाल दो।\"",
+        "shots": [
+          {
+            "prompt": "Close-up of Vinay's face, sweating, recounting the horror",
+            "characters": [
+              "vinay"
+            ]
+          },
+          {
+            "prompt": "Visual of the window overlooking the tracks, dim lighting",
+            "characters": []
+          }
+        ]
+      },
+      {
+        "narration": "विनय बोला, \"उसने तीन सबसे ज़रूरी पन्ने अपने पास रख लिए और सात पन्ने आकाश की जेब में ठूँस दिए, ताकि सब उसे ग़द्दार समझें।\" यह सुनकर बेला फूट-फूटकर रो पड़ी। आकाश ग़द्दार नहीं था, बल्कि उसने देश के लिए अपनी जान दी थी।",
+        "shots": [
+          {
+            "prompt": "Bela sobbing, Savitri comforting her gently",
+            "characters": [
+              "bela",
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Vikram looking stern and pensive",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Close-up of the blue-print pages being laid out on a table",
+            "characters": []
+          }
+        ]
+      },
+      {
+        "narration": "विक्रम ने विनय से ओबेरॉय को एक आख़िरी ख़त लिखवाया कि बाक़ी पन्नों का एक अच्छा ख़रीदार मिला है और वह ग्रैंड होटल आ जाए। लालच ओबेरॉय को वहाँ खींच लाया। वह होटल के कमरे में पकड़ा गया और उसके सामान से तीनों पन्ने मिल गए।",
+        "shots": [
+          {
+            "prompt": "Vikram instructing Vinay to write a letter, intense gaze",
+            "characters": [
+              "vikram",
+              "vinay"
+            ]
+          },
+          {
+            "prompt": "Oberoi walking into a dimly lit hotel room, looking greedy",
+            "characters": [
+              "oberoi"
+            ]
+          },
+          {
+            "prompt": "Vikram confronting Oberoi, blue-prints retrieved from a coat pocket",
+            "characters": [
+              "vikram",
+              "oberoi"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "विक्रम ने कहा, \"यह मामला बिना ख़ून की पटरी, बिना टिकट की जेब और पटरी के ऊपर खुलती एक खिड़की से सुलझा। सच हमेशा छोटी चीज़ों में छिपा होता है।\" सरकार ने आकाश बनर्जी को पूरे सम्मान के साथ विदा किया।",
+        "shots": [
+          {
+            "prompt": "Vikram talking to Raghav, serious atmosphere",
+            "characters": [
+              "vikram",
+              "raghav"
+            ]
+          },
+          {
+            "prompt": "Wide shot of a peaceful memorial scene for Akash",
+            "characters": []
+          },
+          {
+            "prompt": "Close-up of a medals being placed on a table",
+            "characters": []
+          }
+        ]
+      },
+      {
+        "narration": "विनय ने एक और बात बताई कि ओबेरॉय से उसकी पहली मुलाक़ात पंकज सेवा सदन के एक चैरिटी डिनर में हुई थी। उसने कहा, \"मैंने मेज़बान को कभी नहीं देखा। बस उनका एक आदमी मुझे ओबेरॉय तक ले गया था।\"",
+        "shots": [
+          {
+            "prompt": "Vinay explaining, gesturing in an interrogation setting",
+            "characters": [
+              "vinay",
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Vikram contemplating the name Pankaj Seva Sadan",
+            "characters": [
+              "vikram"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "राघव ने चश्मा उतारा और विक्रम से अकेले में कहा, \"मुझे एक नाम पर शक है, भाई, लेकिन मेरे पास सबूत नहीं है। बिना सबूत के यह आदमी इतना ताक़तवर है कि हम दोनों को निगल जाएगा।\"",
+        "shots": [
+          {
+            "prompt": "Raghav removing his glasses, looking very tired and anxious",
+            "characters": [
+              "raghav"
+            ]
+          },
+          {
+            "prompt": "Vikram standing in shadow, reflecting on the words",
+            "characters": [
+              "vikram"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "उसी हफ़्ते बनारस से ख़बर आई कि इंस्पेक्टर भैरव के दफ़्तर की दराज़ से काले कमल की एक चिट्ठी मिली है। भैरव को नौकरी से निलंबित कर दिया गया। क्या भैरव ही काला कमल हैं, या किसी ने उन्हें फँसाया है? अपना जवाब कमेंट में लिखिए।",
+        "shots": [
+          {
+            "prompt": "Inspector Bhairav holding his head in despair in a dim police office",
+            "characters": [
+              "inspector_bhairav"
+            ]
+          },
+          {
+            "prompt": "Close-up of a mysterious black lotus seal on a letter",
+            "characters": []
+          },
+          {
+            "prompt": "Vikram looking directly at the camera with a worried expression",
+            "characters": [
+              "vikram"
+            ]
+          }
+        ]
+      }
+    ],
+    "clips": [
+      {
+        "start_scene": 1,
+        "end_scene": 2,
+        "hook_text": "पटरी पर लाश, जेब में राज़",
+        "title": "पटरी पर लाश... और जेब में देश की गुप्त तोप के नक़्शे | जासूस विक्रम",
+        "end_question": "वो यहाँ कैसे पहुँचा?"
+      },
+      {
+        "start_scene": 5,
+        "end_scene": 6,
+        "hook_text": "न टिकट, न ख़ून",
+        "title": "पटरी पर लाश, पर न टिकट, न ख़ून की एक बूँद | जासूस विक्रम",
+        "end_question": "आप बताइए, ऐसा क्यों?"
+      },
+      {
+        "start_scene": 11,
+        "end_scene": 12,
+        "hook_text": "पटरी के ठीक ऊपर खिड़की",
+        "title": "जासूस की रात की चोरी... और पटरी के ठीक ऊपर खुलती खिड़की | जासूस विक्रम",
+        "end_question": "इस खिड़की पर क्या मिला?"
+      },
+      {
+        "start_scene": 14,
+        "end_scene": 16,
+        "hook_text": "खुलासा हो गया",
+        "title": "कातिल ने सच उगला | जासूस विक्रम",
+        "end_question": "क्या यह आख़िरी सच है?"
+      },
+      {
+        "start_scene": 21,
+        "end_scene": 22,
+        "hook_text": "इंस्पेक्टर भैरव फँस गया",
+        "title": "क्या भैरव है काला कमल | जासूस विक्रम",
+        "end_question": "क्या आप पहचान पाए?"
+      }
+    ],
+    "episode": 25,
+    "episode_title": "आख़िरी ट्रेन की लाश"
+  },
+  "active_clips": [
+    0,
+    1,
+    2
+  ],
+  "next_clip": 3,
+  "batch": null
+}
