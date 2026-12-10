@@ -1,0 +1,574 @@
+{
+  "date": "2026-12-11",
+  "status": "story_ready",
+  "items": {},
+  "story": {
+    "title": "विक्रम की आख़िरी साँसें? | जासूस विक्रम Ep 26",
+    "description": "वाराणसी की एक दमघोंटू रात में क्या जासूस विक्रम अपनी आख़िरी साँसें गिन रहे हैं? सुमात्रा का एक दुर्लभ बुख़ार और हाथीदाँत का एक रहस्यमयी डिब्बा। क्या सावित्री सच का पता लगा पाएँगी? देखिए जासूस विक्रम का यह सनसनीखेज रहस्य। #HindiStories #MysteryHindi #JaasoosVikram #Thriller #SuspenseHindi\n\nआर्थर कॉनन डॉयल की कहानी \"The Adventure of the Dying Detective\" से प्रेरित (public domain). सभी पात्र काल्पनिक हैं।",
+    "tags": [
+      "Jaasoos Vikram",
+      "Hindi Thriller",
+      "Detective Mystery",
+      "Banaras Mystery",
+      "Audio Story Hindi",
+      "Suspense Story"
+    ],
+    "logline": "When Detective Vikram falls ill with a rare fatal fever, his doctor friend Savitri races to save him while a sinister planter arrives with a hidden motive.",
+    "thumbnail_text": "विक्रम की आख़िरी साँसें?",
+    "thumbnail_shot": 4,
+    "thumbnail_prompt": "Detective Vikram pale and sweating in bed in a lamp-lit room, a woman doctor in tears reaching out, a plump man's sinister shadow at the door, an ivory box on the side table, deep red accent.",
+    "characters": [
+      {
+        "id": "vikram",
+        "name": "जासूस विक्रम",
+        "look": "Lean Indian man in his mid-30s, sharp intelligent eyes, neatly trimmed black moustache, short side-parted hair, dark navy bandhgala coat over a white kurta, grey wool shawl over one shoulder, black cane with a brass handle, often carries an oil lantern."
+      },
+      {
+        "id": "savitri",
+        "name": "डॉक्टर सावित्री",
+        "look": "Indian woman in her late 20s, intelligent kind face, hair in a low bun, small round spectacles, cotton sari with a dark border, brown leather doctor's bag, small notebook."
+      },
+      {
+        "id": "inspector_bhairav",
+        "name": "इंस्पेक्टर भैरव पांडे",
+        "look": "Heavy-set Indian police inspector in his late 40s, thick curled moustache, 1920s khaki police uniform with a red-and-khaki pagri turban, leather belt, short wooden baton."
+      },
+      {
+        "id": "devendranath",
+        "name": "राय बहादुर देवेंद्रनाथ",
+        "look": "Distinguished Indian gentleman around 60, silver hair and neat silver beard, white achkan with gold buttons, gold-rimmed spectacles, ivory-handled walking stick."
+      },
+      {
+        "id": "amma_ji",
+        "name": "अम्मा जी",
+        "look": "Elderly Indian landlady around 70, white cotton sari with a thin border, silver hair in a bun, reading glasses on a string, a brass key ring at her waist."
+      },
+      {
+        "id": "kulwant_sood",
+        "name": "कुलवंत सूद",
+        "look": "Plump Indian man in his late 40s, sleek combed hair, thin moustache, wearing a tropical light linen suit, sharp dark eyes, sly deceptive smile."
+      }
+    ],
+    "scenes": [
+      {
+        "narration": "जासूस विक्रम मर रहे थे। आधी रात को विक्रम की बूढ़ी मकान-मालकिन अम्मा जी डॉक्टर सावित्री के दवाख़ाने का दरवाज़ा पीटते हुए चीखीं, \"सावित्री बिटिया, जल्दी चलो! विक्रम ने तीन दिन से कुछ नहीं खाया है और वह बुख़ार में बड़बड़ा रहे हैं!\"",
+        "shots": [
+          {
+            "prompt": "Wide shot of a narrow Banaras gali at midnight, oil lamps glowing weakly on stone walls under river mist",
+            "characters": []
+          },
+          {
+            "prompt": "Medium shot of Amma Ji frantically pounding on the wooden door of Savitri's clinic, white cotton sari, terrified expression",
+            "characters": [
+              "amma_ji"
+            ]
+          },
+          {
+            "prompt": "Close-up of Savitri opening the wooden door with a candle in hand, looking startled and worried in her cotton sari and spectacles",
+            "characters": [
+              "savitri"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "सावित्री भागती हुई वहाँ पहुँचीं। विक्रम का कमरा अँधेरा और घुटन से भरा था। वह बिस्तर पर पड़े थे, उनका चेहरा पीला था, होंठों पर पपड़ी जमी थी और आँखें धँसी हुई थीं। सावित्री उनकी तरफ़ बढ़ीं, तो वह चीखे, \"पास मत आना, यह बीमारी छूने से फैलती है!\"",
+        "shots": [
+          {
+            "prompt": "Wide shot of Vikram's stuffy, dim bedroom lit by a single flickering brass oil lamp on the bedside table",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Close-up shot of Vikram lying in bed, pale face, chapped lips, sunken eyes, sweating profusely in fever",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Over-the-shoulder shot from Savitri reaching forward as Vikram sits up in panic, shouting with a raised hand to back away",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "सावित्री एक डॉक्टर थीं, लेकिन उस रात उनका सबसे अच्छा दोस्त उन्हें अपनी नब्ज़ तक छूने नहीं दे रहा था। विक्रम ने कहा, \"यह सुमात्रा का बुख़ार है, सावित्री, जो एक दुर्लभ बीमारी है। इसका इलाज हिंदुस्तान के किसी डॉक्टर के पास नहीं है।\"",
+        "shots": [
+          {
+            "prompt": "Medium close-up of Savitri holding her leather doctor's bag, tears welling behind her round spectacles, looking helpless",
+            "characters": [
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Close-up of Vikram looking delirious on the pillow, breathing heavily, eyes glazed in the dim orange light",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Wide shot of Savitri standing frozen near the bed while Vikram lies trembling, surrounded by shadows",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "सावित्री ने ज़िद की, तो विक्रम और भड़क उठे। उन्होंने कहा, \"तुम मेरी दोस्त हो, मेरी डॉक्टर नहीं! अगर तुमने मुझे छुआ, तो मैं यह घर छोड़ दूँगा!\" सावित्री सन्न रह गईं और आँसू रोकते हुए कोने की कुर्सी पर बैठ गईं।",
+        "shots": [
+          {
+            "prompt": "Medium shot of Vikram sitting up slightly in bed, pointing an angry finger at Savitri, face flushed and desperate",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Close-up of Savitri biting her lip, tears falling down her cheeks as she steps back into the shadows",
+            "characters": [
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Wide shot of Savitri sitting down defeated on a wooden armchair in the dark corner of the bedroom",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "फिर विक्रम बड़बड़ाने लगे, \"समुंदर की सीपियाँ इतनी तेज़ी से क्यों बढ़ती हैं, सावित्री? यह दुनिया सीपियों से भर जाएगी।\" फिर अचानक वह बोले, \"मेज़ पर मेरे सिक्के ठीक से रखो।\" सावित्री का दिल बैठ गया, क्योंकि विक्रम अपना होश खो रहे थे।",
+        "shots": [
+          {
+            "prompt": "Close-up of Vikram staring blankly at the ceiling, rambling continuously, lips moving wildly in feverish delirium",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Detail shot of brass and silver coins scattered haphazardly on the wooden bedside table near a brass lamp",
+            "characters": []
+          },
+          {
+            "prompt": "Medium shot of Savitri watching Vikram from the corner chair, clutching her handkerchief in deep sorrow",
+            "characters": [
+              "savitri"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "फिर एक पल के लिए वह होश में आए और बोले, \"सावित्री, मुझे सिर्फ़ एक आदमी बचा सकता है। उसका नाम कुलवंत सूद है और वह सुमात्रा का बागान मालिक है, जो इस बीमारी को जानता है। उसे लेकर आओ और कहना कि मैं बहुत बुरी हालत में हूँ। लेकिन तुम उससे पहले यहाँ लौट आना।\"",
+        "shots": [
+          {
+            "prompt": "Close-up of Vikram suddenly looking lucid, eyes sharp for a brief second as he whispers urgently",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Medium shot of Savitri leaning forward from her chair, listening intently with a focused expression",
+            "characters": [
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Over-the-shoulder shot of Vikram instructing Savitri, pointing towards the bedroom door with urgency",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "सावित्री कुलवंत सूद के घर पहुँचीं। वह एक मोटा और मुस्कुराता हुआ आदमी था, जिसकी आँखों में एक ठंडी चमक थी। विक्रम का नाम सुनते ही उसकी मुस्कान और चौड़ी हो गई और वह बोला, \"बेचारे विक्रम! मैं अभी आता हूँ।\" उसकी उस मुस्कान ने सावित्री को डरा दिया।",
+        "shots": [
+          {
+            "prompt": "Wide shot of a wealthy bungalow interior in Banaras, tropical plants and wooden furniture lit by gas lamps",
+            "characters": [
+              "kulwant_sood"
+            ]
+          },
+          {
+            "prompt": "Medium shot of Kulwant Sood in his light linen suit, smiling sinisterly with cold sharp eyes as Savitri delivers the news",
+            "characters": [
+              "kulwant_sood",
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Close-up of Kulwant Sood's sly smile turning wicked, candlelight reflecting off his gleaming teeth",
+            "characters": [
+              "kulwant_sood"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "सावित्री जल्दी से लौट आईं। विक्रम ने उनसे कहा, \"बिस्तर के सिरहाने के पीछे छिप जाओ और चाहे जो भी हो, एक आवाज़ मत करना।\" सावित्री ने हैरानी से उन्हें देखा, लेकिन उनकी आँखों में एक अजीब सी चमक थी, इसलिए वह छिप गईं।",
+        "shots": [
+          {
+            "prompt": "Medium shot of Savitri rushing back into Vikram's dark room, out of breath and worried",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Close-up of Vikram whispering firmly to Savitri while gesturing towards the heavy wooden headboard of the bed",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Wide shot of Savitri quietly stepping behind the wooden bed headboard into deep shadow",
+            "characters": [
+              "savitri"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "बीमारी के इन्हीं दिनों में राय बहादुर देवेंद्रनाथ भी विक्रम को देखने आए थे और उनके आते ही कमरे में केवड़े की ख़ुशबू भर गई थी। उन्होंने बाएँ हाथ से मेज़ पर रखी क़लम उठाई थी। फिर उन्होंने बैंगनी स्याही से एक पर्ची पर लिखा था कि जल्दी ठीक हो जाओ।",
+        "shots": [
+          {
+            "prompt": "Medium shot of Rai Bahadur Devendranath standing by Vikram's table, elegant white achkan, silver hair, holding a fountain pen in his left hand",
+            "characters": [
+              "devendranath"
+            ]
+          },
+          {
+            "prompt": "Detail close-up shot of a left hand writing 'जल्दी ठीक हो जाओ' in bright violet ink on a small paper slip",
+            "characters": []
+          },
+          {
+            "prompt": "Close-up of Devendranath smiling benevolently, gold-rimmed spectacles glinting in lamp light",
+            "characters": [
+              "devendranath"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "यहाँ एक पल रुककर सोचिए। एक जासूस अपनी डॉक्टर दोस्त को ख़ुद को छूने नहीं दे रहा था और सीपियों और सिक्कों की बातें बड़बड़ा रहा था। वह एक ख़ास आदमी को बुलाने की ज़िद भी कर रहा था। क्या यह सचमुच विक्रम का अंत था?",
+        "shots": [
+          {
+            "prompt": "Wide shot silhouette of Vikram lying still in bed with oil lamp casting long eerie shadows on the bedroom wall",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Detail shot of an ornate small ivory box sitting ominously on the bedside table beside scattered coins",
+            "characters": []
+          },
+          {
+            "prompt": "Medium shot of Savitri peeking nervously from behind the wooden headboard, eyes wide with questions",
+            "characters": [
+              "savitri"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "सीढ़ियों पर भारी क़दमों की आवाज़ आई। कुलवंत सूद अंदर आया और उसने दरवाज़ा बंद कर दिया। वह बिस्तर के पास खड़ा होकर विक्रम को घूरता रहा और फिर एक धीमी, ज़हरीली हँसी हँसा।",
+        "shots": [
+          {
+            "prompt": "Medium shot of Kulwant Sood closing the bedroom door quietly, holding a cane, wearing a dark cloak over his suit",
+            "characters": [
+              "kulwant_sood"
+            ]
+          },
+          {
+            "prompt": "Wide shot of Kulwant Sood standing over Vikram's bed, laughing menacingly down at the motionless detective",
+            "characters": [
+              "vikram",
+              "kulwant_sood"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "सूद ने कहा, \"तो महान जासूस विक्रम मर रहा है। क्या तुम जानते हो कि यह बीमारी कहाँ से आई? मेरे भतीजे विजय को भी यही बीमारी हुई थी, क्योंकि मुझे उसकी जायदाद चाहिए थी। उसने भी ऐसे ही तड़प-तड़पकर दम तोड़ा था।\"",
+        "shots": [
+          {
+            "prompt": "Close-up of Kulwant Sood leaning down towards Vikram, whispering arrogantly with a taunting expression",
+            "characters": [
+              "kulwant_sood"
+            ]
+          },
+          {
+            "prompt": "Medium shot of Vikram lying helpless on the bed, eyes half-closed, listening to Sood's confession",
+            "characters": [
+              "vikram",
+              "kulwant_sood"
+            ]
+          },
+          {
+            "prompt": "Close-up of Savitri hiding in shadows behind the headboard, hand pressed over her mouth in shock",
+            "characters": [
+              "savitri"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "उसने आगे कहा, \"तुम विजय की मौत के बारे में बहुत सवाल पूछ रहे थे, विक्रम, इसलिए मैंने तुम्हें एक तोहफ़ा भेजा था।\" उसने मेज़ से हाथीदाँत का एक छोटा सा डिब्बा उठाया और बोला, \"इसके अंदर स्प्रिंग वाली एक सुई है, जो डिब्बा खोलते ही तुम्हें चुभ गई।\"",
+        "shots": [
+          {
+            "prompt": "Detail shot of Kulwant Sood's hands picking up the small ornate ivory box from the bedside table",
+            "characters": [
+              "kulwant_sood"
+            ]
+          },
+          {
+            "prompt": "Close-up of the small ivory box with delicate carving, showing a tiny hidden needle mechanism at the edge",
+            "characters": []
+          },
+          {
+            "prompt": "Medium shot of Kulwant Sood holding the ivory box up to the lamp light, sneering wickedly",
+            "characters": [
+              "kulwant_sood"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "सूद ने कहा, \"यह सबूत मैं अपने साथ ले जाऊँगा और तुम यहीं मरोगे।\" उसने वह डिब्बा अपनी जेब में रख लिया। सावित्री की साँस रुक गई और वह बिस्तर के पीछे से बाहर निकलना चाहती थीं।",
+        "shots": [
+          {
+            "prompt": "Medium shot of Kulwant Sood sliding the ivory box into his coat pocket with a smug look",
+            "characters": [
+              "kulwant_sood"
+            ]
+          },
+          {
+            "prompt": "Close-up of Savitri behind the bed headboard, eyes brimming with terror, ready to spring out",
+            "characters": [
+              "savitri"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "तभी विक्रम ने कमज़ोर आवाज़ में कहा, \"सूद, यहाँ बहुत अँधेरा है, गैस लैंप थोड़ा तेज़ कर दो।\" सूद ने हँसते हुए लैंप की चाबी घुमाई और रोशनी तेज़ हो गई। उसी पल दरवाज़ा भड़ाक से खुल गया।",
+        "shots": [
+          {
+            "prompt": "Close-up of Vikram speaking weakly from the pillow, pointing towards the wall gas lamp",
+            "characters": [
+              "vikram",
+              "kulwant_sood"
+            ]
+          },
+          {
+            "prompt": "Medium shot of Kulwant Sood turning the brass valve of the gas lamp, making the room bright with strong yellowish light",
+            "characters": [
+              "kulwant_sood"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "इंस्पेक्टर भैरव अंदर घुस आए। निलंबित होने के बावजूद वह विक्रम के कहने पर बाहर छिपे हुए थे, और लैंप की तेज़ रोशनी उनके लिए इशारा थी। उन्होंने कहा, \"कुलवंत सूद, तुम गिरफ़्तार हो!\" सूद ने भागने की कोशिश की, लेकिन भैरव ने उसे दबोच लिया।",
+        "shots": [
+          {
+            "prompt": "Wide shot of the bedroom door bursting open, Inspector Bhairav charging in with his wooden baton raised in khaki uniform",
+            "characters": [
+              "inspector_bhairav"
+            ]
+          },
+          {
+            "prompt": "Medium shot of Inspector Bhairav grabbing Kulwant Sood by the coat collar, tackling him against the wall",
+            "characters": [
+              "inspector_bhairav",
+              "kulwant_sood"
+            ]
+          },
+          {
+            "prompt": "Close-up of Kulwant Sood's face twisted in shock and rage as heavy iron handcuffs are slapped on his wrists",
+            "characters": [
+              "kulwant_sood",
+              "inspector_bhairav"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "इसके बाद विक्रम उठकर बैठ गए और वह बिल्कुल ठीक थे। उन्होंने कहा, \"अम्मा जी, क्या कुछ खाने को मिलेगा? मैं तीन दिन से भूखा हूँ।\" सावित्री बिस्तर के पीछे से निकलीं और बस उन्हें घूरती रह गईं।",
+        "shots": [
+          {
+            "prompt": "Medium shot of Vikram sitting up briskly in bed, smiling calmly and stretching his arms as if perfectly healthy",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Wide shot of Savitri stepping out from behind the headboard, stunned and wide-eyed, watching Vikram in disbelief",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "विक्रम ने समझाया, \"मैंने तीन दिन का उपवास रखा, आँखों में बेलाडोना की बूँदें डालीं, होंठों पर मोम लगाया, माथे पर वैसलीन मली और गालों पर थोड़ा रंग लगाया। सीपियों और सिक्कों की बातें तो बस पागलपन का नाटक थीं।\"",
+        "shots": [
+          {
+            "prompt": "Close-up of Vikram wiping white wax off his lips with a clean white handkerchief, looking sharp and energetic",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Detail shot on the table showing small glass dropper bottles of belladonna and cosmetic ointment jars",
+            "characters": []
+          }
+        ]
+      },
+      {
+        "narration": "उन्होंने कहा, \"मैंने तुम्हें पास इसलिए नहीं आने दिया, सावित्री, क्योंकि तुम डॉक्टर हो और एक बार नब्ज़ छूते ही सब समझ जातीं। सूद तक तुम्हारी असली घबराहट पहुँचनी ज़रूरी थी।\" फिर वह धीरे से बोले, \"मुझे माफ़ करना, सावित्री, क्योंकि तुम्हारे आँसू ही इस नाटक को सच बना सकते थे।\"",
+        "shots": [
+          {
+            "prompt": "Medium shot of Vikram looking apologetically at Savitri, holding out his hands in explanation",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Close-up of Savitri wiping tears off her face, emotional warmth replacing her shock",
+            "characters": [
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Wide shot of Vikram standing up from bed in his navy bandhgala, offering a sincere comforting smile to Savitri",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "सावित्री गुस्सा होना चाहती थीं, लेकिन वह एक साथ रो भी पड़ीं और हँस भी पड़ीं। विक्रम बोले, \"मैंने वह डिब्बा कभी खोला ही नहीं था, क्योंकि उसकी बनावट में कुछ अजीब था। सच हमेशा छोटी चीज़ों में छिपा होता है।\"",
+        "shots": [
+          {
+            "prompt": "Medium shot of Savitri chuckling through tears, shaking her head at Vikram fondly",
+            "characters": [
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Close-up of Vikram holding his black cane with the brass handle, uttering his signature phrase with quiet confidence",
+            "characters": [
+              "vikram"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "बाद में पता चला कि हाथीदाँत का वह डिब्बा पंकज सेवा सदन अस्पताल का एक लड़का दे गया था, और उसने उसे जल्दी ठीक होने का तोहफ़ा बताया था। यह सुनकर विक्रम के चेहरे का रंग बदल गया।",
+        "shots": [
+          {
+            "prompt": "Medium shot of Inspector Bhairav showing Vikram a delivery slip with a seal of Pankaj Seva Sadan hospital",
+            "characters": [
+              "inspector_bhairav",
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Close-up of Vikram's face instantly turning serious and grim, eyes narrowing in deep dark thought",
+            "characters": [
+              "vikram"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "उस रात जब सब चले गए, तब सावित्री ने देखा कि विक्रम मेज़ पर बैठे देवेंद्रनाथ वाली पर्ची को घूर रहे थे। उसकी स्याही बैंगनी थी और उसके अक्षर पीछे की ओर झुके हुए थे। बहुत देर बाद उन्होंने बस इतना कहा, \"अब मुझे यक़ीन हो गया है।\" विक्रम किसके बारे में सोच रहे थे? अपना जवाब कमेंट में लिखिए।",
+        "shots": [
+          {
+            "prompt": "Wide shot of Vikram sitting at his wooden desk late at night, lit by a single lantern, examining a small slip of paper",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Detail close-up of the paper note written in left-slanting violet ink reading 'जल्दी ठीक हो जाओ' beside a faint smell of kewra flower",
+            "characters": []
+          },
+          {
+            "prompt": "Medium shot of Savitri standing near the doorway in shadow, watching Vikram stare intently at the violet note",
+            "characters": [
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Close-up silhouette of Vikram's face in side profile, deep in thought as rain mist rolls outside the window",
+            "characters": [
+              "vikram"
+            ]
+          }
+        ]
+      }
+    ],
+    "clips": [
+      {
+        "start_scene": 1,
+        "end_scene": 2,
+        "hook_text": "जासूस विक्रम मर रहे हैं",
+        "title": "'पास मत आना!' - जासूस विक्रम की आख़िरी रात?",
+        "end_question": "क्या ये विक्रम का अंत है?"
+      },
+      {
+        "start_scene": 12,
+        "end_scene": 13,
+        "hook_text": "हाथीदाँत का तोहफ़ा",
+        "title": "क़ातिल ने ख़ुद बताया: वो तोहफ़ा मौत का था | जासूस विक्रम",
+        "end_question": "ये तोहफ़ा किसने भेजा?"
+      },
+      {
+        "start_scene": 14,
+        "end_scene": 15,
+        "hook_text": "लैंप तेज़ करो...",
+        "title": "मरते जासूस ने कहा: 'लैंप तेज़ कर दो'... और दरवाज़ा खुला | जासूस विक्रम",
+        "end_question": "दरवाज़े पर कौन था?"
+      },
+      {
+        "start_scene": 15,
+        "end_scene": 18,
+        "hook_text": "विक्रम का बड़ा नाटक",
+        "title": "मौत का नाटक और कातिल गिरफ्तार | जासूस विक्रम",
+        "end_question": "क्या आप सुराग पकड़ पाए?"
+      },
+      {
+        "start_scene": 21,
+        "end_scene": 22,
+        "hook_text": "काले कमल का नया सुराग",
+        "title": "बैंगनी स्याही का भयानक सच | जासूस विक्रम",
+        "end_question": "काला कमल कौन है?"
+      }
+    ],
+    "episode": 26,
+    "episode_title": "विक्रम की आख़िरी साँसें?"
+  },
+  "active_clips": [
+    0,
+    1,
+    2
+  ],
+  "next_clip": 3,
+  "batch": null
+}

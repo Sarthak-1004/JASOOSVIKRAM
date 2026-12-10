@@ -1,5 +1,5 @@
 {
- "next": 26,
+ "next": 27,
  "done": [
   {
    "n": 1,
@@ -125,6 +125,11 @@
    "n": 25,
    "title": "आख़िरी ट्रेन की लाश",
    "summary": "Detective Vikram investigates the suspicious death of a clerk on a railway track to recover stolen cannon blueprints and exposes a corrupt conspiracy."
+  },
+  {
+   "n": 26,
+   "title": "विक्रम की आख़िरी साँसें?",
+   "summary": "When Detective Vikram falls ill with a rare fatal fever, his doctor friend Savitri races to save him while a sinister planter arrives with a hidden motive."
   }
  ]
 }
