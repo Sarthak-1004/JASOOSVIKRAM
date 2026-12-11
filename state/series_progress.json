@@ -1,5 +1,5 @@
 {
- "next": 27,
+ "next": 28,
  "done": [
   {
    "n": 1,
@@ -130,6 +130,11 @@
    "n": 26,
    "title": "विक्रम की आख़िरी साँसें?",
    "summary": "When Detective Vikram falls ill with a rare fatal fever, his doctor friend Savitri races to save him while a sinister planter arrives with a hidden motive."
+  },
+  {
+   "n": 27,
+   "title": "क्या माँ चुड़ैल थी?",
+   "summary": "In 1924 Coorg, Detective Vikram unravels the dark supernatural rumors surrounding a mother caught supposedly drinking her baby's blood, discovering a tragic truth behind a poisoned dart."
   }
  ]
 }

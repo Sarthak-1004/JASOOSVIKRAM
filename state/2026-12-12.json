@@ -1,0 +1,566 @@
+{
+  "date": "2026-12-12",
+  "status": "story_ready",
+  "items": {},
+  "story": {
+    "title": "क्या माँ चुड़ैल थी? | जासूस विक्रम Ep 27",
+    "description": "1924 के कुर्ग के एक सुनसान कॉफ़ी बाग़ान के बंगले में आधी रात को एक ख़ौफ़नाक अफ़वाह फैल गई। दाई ने देखा कि जवान माँ अपने ही मासूम बच्चे की गर्दन से ख़ून चूस रही थी। क्या वह औरत सच में चुड़ैल थी, या इस ख़ौफ़नाक सच्चाई के पीछे छिपा था एक माँ का सबसे बड़ा बलिदान? जासूस विक्रम और डॉक्टर सावित्री ने कैसे इस रूह कँपा देने वाले राज़ से पर्दा उठाया, जानिए इस कड़ी में।\n\n#JasoomVikram #HindiHorrorStories #HindiThriller #DetectiveMystery #MysteryStories\n\nआर्थर कॉनन डॉयल की कहानी \"The Adventure of the Sussex Vampire\" से प्रेरित (public domain). सभी पात्र काल्पनिक हैं।",
+    "tags": [
+      "जासूस विक्रम",
+      "Hindi Thriller Stories",
+      "Detective Mysteries Hindi",
+      "Indian Gothic Horror",
+      "Coorg Coffee Estate Mystery",
+      "Suspense Stories Hindi",
+      "Jasoom Vikram Ep 27"
+    ],
+    "logline": "In 1924 Coorg, Detective Vikram unravels the dark supernatural rumors surrounding a mother caught supposedly drinking her baby's blood, discovering a tragic truth behind a poisoned dart.",
+    "thumbnail_text": "क्या माँ चुड़ैल थी?",
+    "thumbnail_shot": 1,
+    "thumbnail_prompt": "A young mother in a sari bent over a cradle in a dark lamp-lit room, a nurse screaming in the doorway, a witch-like shadow on the wall, deep red accent, no blood.",
+    "characters": [
+      {
+        "id": "vikram",
+        "name": "जासूस विक्रम",
+        "look": "Lean Indian man in his mid-30s, sharp intelligent eyes, neatly trimmed black moustache, short side-parted hair, dark navy bandhgala coat over a white kurta, grey wool shawl over one shoulder, black cane with a brass handle, often carries an oil lantern."
+      },
+      {
+        "id": "savitri",
+        "name": "डॉक्टर सावित्री",
+        "look": "Indian woman in her late 20s, intelligent kind face, hair in a low bun, small round spectacles, cotton sari with a dark border, brown leather doctor's bag, small notebook."
+      },
+      {
+        "id": "rohit",
+        "name": "रोहित करियप्पा",
+        "look": "Indian man in his early 40s, wealthy coffee planter, weathered yet handsome face, dark hair, wearing a brown tweed jacket and vest, distressed and anxious expression."
+      },
+      {
+        "id": "leela",
+        "name": "लीला",
+        "look": "Young Indian woman in her late 20s, graceful Burmese-Indian features, quiet proud demeanour, dark eyes, dark hair tied neatly, wearing a traditional silk sari."
+      },
+      {
+        "id": "jai",
+        "name": "जय",
+        "look": "15-year-old Indian boy, thin build, pale face, jealous intense eyes, walks with a slight limp, wearing a simple linen shirt and trousers."
+      },
+      {
+        "id": "dai_gangamma",
+        "name": "दाई गंगम्मा",
+        "look": "Elderly Indian nursemaid in her 60s, wrinkled face, terrified expression, white cotton sari."
+      },
+      {
+        "id": "amma_ji",
+        "name": "अम्मा जी",
+        "look": "Elderly Indian landlady around 70, white cotton sari with a thin border, silver hair in a bun, reading glasses on a string, a brass key ring at her waist."
+      }
+    ],
+    "scenes": [
+      {
+        "narration": "कुर्ग के उस बंगले में आधी रात को दाई गंगम्मा की चीख गूँज उठी। उसने दरवाज़े से देखा कि जवान माँ लीला अपने बच्चे के पालने पर झुकी हुई थी और उसके होंठ बच्चे की गर्दन से लगे थे। जब लीला ने सिर उठाया, तो उसके होंठों पर एक लाल निशान था।",
+        "shots": [
+          {
+            "prompt": "Medium shot of elderly nursemaid dai_gangamma standing at the open doorway of a dimly lit bedroom, eyes wide with sheer horror and hands covering her screaming mouth.",
+            "characters": [
+              "dai_gangamma"
+            ]
+          },
+          {
+            "prompt": "Low-angle shot inside the shadowy bedroom, young mother leela bent over a wooden cradle lit by a flickering oil lamp, her face pressed against the baby's neck.",
+            "characters": [
+              "leela"
+            ]
+          },
+          {
+            "prompt": "Dramatic close-up of leela lifting her head from the baby cradle, a red mark visible on her lips, shadowy witch-like silhouette casting against the wall behind her.",
+            "characters": [
+              "leela"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "पूरा बंगला जाग गया और नौकरों के बाद पूरा गाँव फुसफुसाने लगा। लोग कहने लगे, \"यह चुड़ैल है! दूर देश से आई यह बहू अपने ही बच्चे का ख़ून पीती है!\" लेकिन क्या वह सच में चुड़ैल थी?",
+        "shots": [
+          {
+            "prompt": "Wide shot outside a grand 1920s coffee estate bungalow at midnight, mist surrounding the wooden structure, lantern lights glowing from interior windows while servants gather in panic.",
+            "characters": []
+          },
+          {
+            "prompt": "Medium shot of villagers and servants huddled outside under rain-dripping trees, whispering fearfully to each other with worried expressions under flickering torches.",
+            "characters": []
+          }
+        ]
+      },
+      {
+        "narration": "कुर्ग के कॉफ़ी बाग़ान के मालिक रोहित करियप्पा जासूस विक्रम के कॉलेज के पुराने दोस्त थे। उन्होंने विक्रम को काँपते हाथों से एक चिट्ठी लिखी, जिसे डॉक्टर सावित्री ने भी पढ़ा। उसमें लिखा था, \"विक्रम, मुझे अपनी पत्नी को लेकर डर है कि मैं पागल हो जाऊँगा।\"",
+        "shots": [
+          {
+            "prompt": "Close-up shot of rohit writing a desperate letter at an old mahogany desk with a fountain pen, hands trembling under yellow lamp light.",
+            "characters": [
+              "rohit"
+            ]
+          },
+          {
+            "prompt": "Over-the-shoulder shot of savitri reading an open hand-written letter in Banaras, her face grave and concerned as she studies the ink text.",
+            "characters": [
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Medium shot of vikram standing near a window holding the letter, looking out intently into the morning mist of Banaras river ghats.",
+            "characters": [
+              "vikram"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "रोहित की पहली पत्नी गुज़र चुकी थीं और उनसे जय नाम का एक बेटा था। वह पंद्रह साल का बेहद भावुक लड़का था, जो बचपन में गिरने की वजह से एक पैर से लँगड़ाता था। फिर रोहित ने रंगून में पली-बढ़ी लीला से शादी की, और अब उनका एक साल का बच्चा था।",
+        "shots": [
+          {
+            "prompt": "Medium shot of 15-year-old jai standing in the garden holding a wooden walking stick, looking sullenly off-camera while leaning slightly.",
+            "characters": [
+              "jai"
+            ]
+          },
+          {
+            "prompt": "Medium close-up portrait of leela sitting gracefully in a veranda chair, looking regal yet quiet in a traditional silk sari.",
+            "characters": [
+              "leela"
+            ]
+          },
+          {
+            "prompt": "Wide shot of rohit sitting on a wooden bench in the coffee garden holding a small sleeping baby in his arms, smiling warmly.",
+            "characters": [
+              "rohit"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "रोहित बोले, \"लीला बहुत प्यार करने वाली औरत है, विक्रम, लेकिन उसने दो बार जय को बिना किसी वजह के मारा है। अब यह घटना हुई है और वह कुछ नहीं बताती। वह बस अपने कमरे में बंद रहती है।\"",
+        "shots": [
+          {
+            "prompt": "Medium shot of rohit sitting across from vikram in a rustic wood-panelled living room, gesturing anxiously while speaking.",
+            "characters": [
+              "rohit",
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Flashback shot of leela angrily slapping teenager jai across the face near a staircase, jai flinching back with malice in his eyes.",
+            "characters": [
+              "leela",
+              "jai"
+            ]
+          },
+          {
+            "prompt": "Close-up shot of a heavy dark teak door locked tight from inside, light leaking dimly from underneath the wooden threshold.",
+            "characters": []
+          }
+        ]
+      },
+      {
+        "narration": "विक्रम और सावित्री कुर्ग पहुँचे, जहाँ वह सुनसान बंगला धुंध में लिपटा हुआ था। उसकी दीवारों पर रोहित के जुटाए हुए बर्मा के पुराने हथियार टँगे थे। उनमें भाले, धनुष और ज़हर बुझे तीरों का एक तरकश भी था।",
+        "shots": [
+          {
+            "prompt": "Wide shot of a horse-drawn tonga carriage arriving at the misty Coorg bungalow estate, tall trees towering in dense fog.",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Medium shot of vikram and savitri stepping inside the dimly lit foyer, oil lamps casting long shadows across grand timber walls.",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Close-up detail shot of antique Burmese weapons hanging on a dark wooden wall: spears, a wooden bow, and an ornate woven quiver filled with arrows.",
+            "characters": []
+          }
+        ]
+      },
+      {
+        "narration": "दरवाज़े पर परिवार का बूढ़ा कुत्ता रॉकी उन्हें देखने आया, लेकिन वह अपनी पिछली टाँगें घसीटते हुए अजीब तरह से चल रहा था। रोहित बोले, \"कुछ हफ़्ते पहले इसे अचानक लकवा मार गया और डॉक्टर भी इसकी वजह नहीं समझ पाए।\"",
+        "shots": [
+          {
+            "prompt": "Low-angle shot of an old black dog limping out into the hallway, dragging its hind legs heavily across the polished wooden floorboards.",
+            "characters": []
+          },
+          {
+            "prompt": "Medium close-up of savitri crouching down towards the dog, her doctor's bag beside her as she examines the animal compassionately.",
+            "characters": [
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Medium shot of rohit standing beside vikram, looking down sorrowfully at the paralyzed pet dog.",
+            "characters": [
+              "rohit",
+              "vikram"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "विक्रम ने तरकश को ग़ौर से देखा, जिसमें से कुछ तीर ग़ायब थे। फिर वह कुत्ते के पास बैठकर उसकी गर्दन सहलाने लगे। सावित्री ने देखा कि उनकी उँगलियाँ कुत्ते की गर्दन पर एक छोटे से भरे हुए घाव पर रुक गईं।",
+        "shots": [
+          {
+            "prompt": "Close-up shot of vikram inspecting the Burmese quiver on the wall, touching the empty slots where several darts are missing.",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Medium shot of vikram kneeling on one knee beside the old dog, gently stroking its dark fur near the nape of its neck.",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Extreme close-up of vikram's fingers gently parting the dog's fur to reveal a tiny healed puncture scar on its neck, watched closely by savitri.",
+            "characters": [
+              "vikram",
+              "savitri"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "तभी जय कमरे में आया, जो एक प्यारा और विनम्र लड़का था। उसने अपने पिता को गले लगाया और बहुत प्यार से उनसे बातें करने लगा। लेकिन विक्रम उसकी बातें नहीं सुन रहे थे, वह खिड़की के काँच को देख रहे थे।",
+        "shots": [
+          {
+            "prompt": "Medium shot of 15-year-old jai entering the hall with a gentle smile, hugging his father rohit around the shoulders.",
+            "characters": [
+              "jai",
+              "rohit"
+            ]
+          },
+          {
+            "prompt": "Close-up shot of vikram standing silently in the shadows, his sharp intelligent eyes fixed not on the boy but on the glass pane of a window.",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Point-of-view shot looking toward the dark window glass reflecting the interior room lights and figures.",
+            "characters": []
+          }
+        ]
+      },
+      {
+        "narration": "यहाँ एक पल रुककर सोचिए। बर्मा के कुछ ज़हरीले तीर ग़ायब थे और एक कुत्ते को अचानक लकवा मार गया था। बच्चे की माँ सब कुछ जानकर भी चुप थी। क्या आपने पहचाना कि विक्रम ने उस खिड़की के काँच में क्या देखा था?",
+        "shots": [
+          {
+            "prompt": "Close-up of the empty slots in the wooden arrow quiver on the wall, highlighting missing small Burmese darts.",
+            "characters": []
+          },
+          {
+            "prompt": "Medium shot of the old dog lying motionless on a carpet, looking up with sad eyes.",
+            "characters": []
+          },
+          {
+            "prompt": "Medium close-up of vikram turning slowly toward the audience with an inquisitive, thoughtful look under warm lantern light.",
+            "characters": [
+              "vikram"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "खिड़की के काँच में जय की परछाईं दिख रही थी। जब वह अपने पिता से बात कर रहा था, तब उसकी नज़र बग़ल के कमरे में रखे पालने पर टिकी थी। उस नज़र में ऐसी नफ़रत थी, जिसे देखकर सावित्री का ख़ून जम गया।",
+        "shots": [
+          {
+            "prompt": "Close-up of the window glass reflection showing teenage jai's face distorted in severe hatred as he glares sideways toward the baby's cradle.",
+            "characters": [
+              "jai"
+            ]
+          },
+          {
+            "prompt": "Medium shot of savitri standing near the window, gasping slightly in shock as she notices jai's chilling expression in the glass.",
+            "characters": [
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Over-the-shoulder view from the window reflection pointing toward the wooden cradle visible through the open doorway of the adjoining nursery.",
+            "characters": []
+          }
+        ]
+      },
+      {
+        "narration": "विक्रम ने रोहित से कहा, \"मुझे लीला से मिलना है।\" लीला ने पहले दरवाज़ा नहीं खोला। फिर विक्रम ने बाहर से बस इतना कहा, \"मैं जानता हूँ कि आपने क्या किया और क्यों किया।\" यह सुनकर दरवाज़ा धीरे से खुल गया।",
+        "shots": [
+          {
+            "prompt": "Medium shot of vikram and rohit standing in the dark hallway outside the locked bedroom door, vikram speaking calmly through the wood.",
+            "characters": [
+              "vikram",
+              "rohit"
+            ]
+          },
+          {
+            "prompt": "Close-up shot of the heavy brass door handle slowly turning from inside as deadbolt locks click open.",
+            "characters": []
+          },
+          {
+            "prompt": "Medium shot of the bedroom door creaking open, revealing leela standing in the doorway framed by soft lamplight.",
+            "characters": [
+              "leela"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "लीला की आँखें रो-रोकर सूज चुकी थीं। विक्रम ने रोहित को भी अंदर बुलाया और कहा, \"रोहित, तुम्हारी पत्नी चुड़ैल नहीं है। वह इस घर की सबसे बहादुर इंसान है।\"",
+        "shots": [
+          {
+            "prompt": "Close-up of leela's swollen, tear-stained face, her expression filled with quiet dignity and deep sorrow.",
+            "characters": [
+              "leela"
+            ]
+          },
+          {
+            "prompt": "Medium shot inside the bedroom, vikram ushering an anxious rohit inside while gesturing warmly toward leela.",
+            "characters": [
+              "vikram",
+              "rohit",
+              "leela"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "विक्रम ने बताया, \"किसी ने तुम्हारे बच्चे को ज़हर बुझे तीर से चुभोया था। वह बर्मा का ऐसा ज़हर है, जो धीरे-धीरे लकवा मार देता है। लीला ने अपने बच्चे की गर्दन से वह ज़हर चूसकर निकाला, क्योंकि रंगून में पली-बढ़ी लीला यह तरीक़ा जानती थी।\"",
+        "shots": [
+          {
+            "prompt": "Medium shot of vikram explaining calmly in the room, holding his brass-headed cane as rohit looks on in stunned disbelief.",
+            "characters": [
+              "vikram",
+              "rohit"
+            ]
+          },
+          {
+            "prompt": "Dramatic flashback shot of leela desperately pressing her mouth against her infant's tiny neck in the dark nursery to suck out plant poison.",
+            "characters": [
+              "leela"
+            ]
+          },
+          {
+            "prompt": "Close-up shot of small Burmese poisoned darts sitting on a wooden table beside a medical dish.",
+            "characters": []
+          }
+        ]
+      },
+      {
+        "narration": "उन्होंने कहा, \"उसके होंठों पर जो लाल निशान था, वह उसी छोटे से घाव का था। उसने तुम्हारे बच्चे की जान बचाई है।\" रोहित ने काँपती आवाज़ में पूछा, \"लेकिन मेरे बच्चे को तीर किसने चुभोया था?\"",
+        "shots": [
+          {
+            "prompt": "Close-up shot of leela looking up at her husband, tears glistening on her cheeks under ambient warm light.",
+            "characters": [
+              "leela"
+            ]
+          },
+          {
+            "prompt": "Medium close-up of rohit, face trembling with shock and confusion as he asks the devastating question.",
+            "characters": [
+              "rohit"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "लीला ने विक्रम की तरफ़ देखकर सिर हिलाया, जैसे वह कह रही हो कि यह बात मत बताइए। लेकिन विक्रम बोले, \"मुझे माफ़ करना, रोहित, पर यह सच तुम्हें जानना ही होगा।\"",
+        "shots": [
+          {
+            "prompt": "Close-up of leela shaking her head in silent plea toward vikram, non-verbally begging him to keep the painful truth secret.",
+            "characters": [
+              "leela"
+            ]
+          },
+          {
+            "prompt": "Medium shot of vikram standing firm yet compassionate, placing a reassuring hand near rohit's shoulder.",
+            "characters": [
+              "vikram",
+              "rohit"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "विक्रम ने कहा, \"यह तुम्हारे बेटे जय ने किया है। उसे लगता है कि छोटे भाई ने उससे पिता का प्यार छीन लिया है। उसने पहले यह ज़हर कुत्ते पर आज़माया और फिर बच्चे पर। लीला ने उसे पकड़ लिया था, इसलिए उसने जय को मारा, लेकिन उसने तुमसे कुछ नहीं कहा, क्योंकि वह जानती थी कि यह सच तुम्हें तोड़ देगा।\"",
+        "shots": [
+          {
+            "prompt": "Flashback shot of jealous teenager jai sneaking up on the sleeping family dog with a miniature dart in his hand.",
+            "characters": [
+              "jai"
+            ]
+          },
+          {
+            "prompt": "Flashback shot of leela catching jai near the baby's cradle red-handed and angrily striking his shoulder to pull him away.",
+            "characters": [
+              "leela",
+              "jai"
+            ]
+          },
+          {
+            "prompt": "Medium shot of jai standing near the doorway, pale and frozen in terror as his plot is completely exposed.",
+            "characters": [
+              "jai"
+            ]
+          },
+          {
+            "prompt": "Close-up of rohit staring in utter heartbreak toward his eldest son jai standing in the dark hallway.",
+            "characters": [
+              "rohit"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "रोहित अपनी कुर्सी में ढह गए और बहुत देर तक कोई कुछ नहीं बोला। फिर रोहित उठे और लीला के सामने हाथ जोड़कर बैठ गए। उन्होंने कहा, \"मुझे माफ़ कर दो।\"",
+        "shots": [
+          {
+            "prompt": "Wide shot of rohit slumping heavily into a armchair in despair, burying his face in his hands while vikram and savitri watch in silence.",
+            "characters": [
+              "rohit",
+              "vikram",
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Medium shot of rohit kneeling before leela with folded hands, tears streaming down his face as leela gently reaches out to embrace him.",
+            "characters": [
+              "rohit",
+              "leela"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "जय को समुंदर किनारे के एक दूर के स्कूल में भेज दिया गया, जहाँ उसकी अच्छी देखभाल हो सके। बच्चा पूरी तरह ठीक हो गया और रॉकी भी धीरे-धीरे फिर से चलने लगा।",
+        "shots": [
+          {
+            "prompt": "Wide shot of a coastal boarding school building by the sea, sun breaking through soft misty clouds.",
+            "characters": []
+          },
+          {
+            "prompt": "Medium shot of leela smiling happily on the sunlit estate porch, holding her healthy baby while the old dog walks beside her.",
+            "characters": [
+              "leela"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "विक्रम बोले, \"यह मामला एक ग़ायब तीर, एक लँगड़े कुत्ते और खिड़की में दिखी एक परछाईं से सुलझा। यहाँ कोई चुड़ैल नहीं थी, बस एक माँ का प्यार था। सच हमेशा छोटी चीज़ों में छिपा होता है।\"",
+        "shots": [
+          {
+            "prompt": "Medium portrait shot of vikram standing on the estate veranda, leaning on his brass cane with a calm signature smile.",
+            "characters": [
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Close-up shot of savitri writing down the final notes of the case in her small leather notebook under daylight.",
+            "characters": [
+              "savitri"
+            ]
+          }
+        ]
+      },
+      {
+        "narration": "जब वे बनारस लौटे, तो अम्मा जी ने उन्हें एक लिफ़ाफ़ा दिया, जो उनके जाने के बाद आया था। उस पर काले कमल की मुहर थी और अंदर बैंगनी स्याही में लिखा था, \"खेल ख़त्म होने वाला है, विक्रम, और अगली चाल आख़िरी होगी।\"",
+        "shots": [
+          {
+            "prompt": "Medium shot inside Vikram's Banaras lodgings, elderly landlady amma_ji handing a thick beige envelope to vikram.",
+            "characters": [
+              "amma_ji",
+              "vikram"
+            ]
+          },
+          {
+            "prompt": "Close-up shot of the wax seal on the envelope bearing the crisp embossed emblem of a black lotus flower.",
+            "characters": []
+          },
+          {
+            "prompt": "Close-up detail of a letter written in distinctive violet ink with a pronounced left-handed slant, reading the threat clearly.",
+            "characters": []
+          }
+        ]
+      },
+      {
+        "narration": "उसी मेज़ पर राय बहादुर देवेंद्रनाथ की दावत का निमंत्रण पत्र भी रखा था। सावित्री ने दोनों काग़ज़ उठाए, तो उनमें वही बैंगनी स्याही और वही केवड़े की ख़ुशबू थी। उनके हाथ काँपने लगे। क्या आप भी वही सोच रहे हैं, जो सावित्री सोच रही थीं? अपना जवाब कमेंट में लिखिए।",
+        "shots": [
+          {
+            "prompt": "Close-up of savitri holding two letters side by side under oil light: the Black Lotus threat and Devendranath's elegant banquet invitation.",
+            "characters": [
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Tight shot of savitri's hands trembling as she notices identical violet ink hues and smells the faint kewra attar scent rising from both documents.",
+            "characters": [
+              "savitri"
+            ]
+          },
+          {
+            "prompt": "Medium close-up of savitri looking up toward the camera with wide, horrified eyes as the terrifying realization dawns on her.",
+            "characters": [
+              "savitri"
+            ]
+          }
+        ]
+      }
+    ],
+    "clips": [
+      {
+        "start_scene": 1,
+        "end_scene": 2,
+        "hook_text": "पालने पर झुकी माँ",
+        "title": "आधी रात, माँ अपने ही बच्चे की गर्दन पर झुकी थी... | जासूस विक्रम",
+        "end_question": "क्या वो सच में चुड़ैल थी?"
+      },
+      {
+        "start_scene": 7,
+        "end_scene": 8,
+        "hook_text": "कुत्ते को अचानक लकवा",
+        "title": "बूढ़े कुत्ते को अचानक लकवा... और गर्दन पर एक छोटा सा घाव | जासूस विक्रम",
+        "end_question": "कुत्ते को क्या हुआ?"
+      },
+      {
+        "start_scene": 9,
+        "end_scene": 11,
+        "hook_text": "खिड़की के काँच में",
+        "title": "जासूस बातें नहीं, खिड़की का काँच देख रहे थे... | जासूस विक्रम",
+        "end_question": "आपने भी देखा?"
+      },
+      {
+        "start_scene": 13,
+        "end_scene": 15,
+        "hook_text": "माँ के होठों पर लाल निशान",
+        "title": "जासूस विक्रम ने खोला चुड़ैल का असली सच",
+        "end_question": "क्या माँ ने जान बचाई?"
+      },
+      {
+        "start_scene": 21,
+        "end_scene": 22,
+        "hook_text": "काले कमल का ख़ौफ़नाक ख़त",
+        "title": "सावित्री ने पकड़ा काले कमल का सबसे बड़ा सुराग | जासूस विक्रम",
+        "end_question": "क्या आप पहचान पाए?"
+      }
+    ],
+    "episode": 27,
+    "episode_title": "क्या माँ चुड़ैल थी?"
+  },
+  "active_clips": [
+    0,
+    1,
+    2
+  ],
+  "next_clip": 3,
+  "batch": null
+}
